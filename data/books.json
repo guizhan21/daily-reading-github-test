@@ -5650,6 +5650,80 @@
           "durationSec": 291.480091
         }
       ]
+    },
+    {
+      "bookId": "2026-12-03_ai-consultant",
+      "title": "AI 回答太慢，該先縮短等待還是加快出字",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-03",
+      "description": "把客服窗口和夜间报告放在同一组时间记录里。听完能从首字等待、后续出字间隔和达标请求数，判断哪种提速方案值得投入。",
+      "version": 1,
+      "cover": "covers/2026-12-03_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-03_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-03-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch01",
+          "title": "同样十秒答完，为什么一份更难等",
+          "markdown": "chapters/2026-12-03_ai-consultant_ch01.md",
+          "textSha256": "99c9da93484c6c114411a80fe7ffef7d564eb14e138ddc47d8027ecbdc1e7ccf",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-03-ai-consultant-v1/2026-12-03_ai-consultant_ch01-935e924631e2.m4a",
+          "sha256": "935e924631e29e42ba5c8e68f1e900e5d83bf0ff98e446265f91039d1b9f4242",
+          "bytes": 7742124,
+          "durationSec": 594.565
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch02",
+          "title": "一批长短不一的回答，什么时候能换人进来",
+          "markdown": "chapters/2026-12-03_ai-consultant_ch02.md",
+          "textSha256": "de41cf9f7a56133380399acc7eb8a71790cd4467bff9f94ddf2cbbf724029edb",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-03-ai-consultant-v1/2026-12-03_ai-consultant_ch02-faee72731a6c.m4a",
+          "sha256": "faee72731a6cf12c7a2125dd4b804e1c094d8c420c2a872106a0ed531e1f2e89",
+          "bytes": 7661210,
+          "durationSec": 582.88
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch03",
+          "title": "两人读同一份材料，哪一段计算可以共用",
+          "markdown": "chapters/2026-12-03_ai-consultant_ch03.md",
+          "textSha256": "8d67863efb04d4829bebc6c2e6818e3ed82d7f4305f18102cd116e52f5199449",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-03-ai-consultant-v1/2026-12-03_ai-consultant_ch03-30f9ef5ae129.m4a",
+          "sha256": "30f9ef5ae12936198504950dda67bdf8cf060591abfccb8bd02ce97ebb741089",
+          "bytes": 7395869,
+          "durationSec": 566.3
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch04",
+          "title": "长文件进来，为什么正在看的回答停住了",
+          "markdown": "chapters/2026-12-03_ai-consultant_ch04.md",
+          "textSha256": "20d8bc21862c3fb9049cf480ddca5c1ac27c4b03c826bfee70d66a1d27a05273",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-03-ai-consultant-v1/2026-12-03_ai-consultant_ch04-5d6a80689c7a.m4a",
+          "sha256": "5d6a80689c7ab3ec2acff205dec5d9ade1069a4c3407f779aa4169a5cf40db57",
+          "bytes": 7460442,
+          "durationSec": 569.47
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch05",
+          "title": "把读题和写答案分开，什么时候会更慢",
+          "markdown": "chapters/2026-12-03_ai-consultant_ch05.md",
+          "textSha256": "3c4843f8b7c7b07462c7ce4c6c4e6dc1c245bc2036b73c978df8e363116c7a4a",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-03-ai-consultant-v1/2026-12-03_ai-consultant_ch05-d00e3b3de41d.m4a",
+          "sha256": "d00e3b3de41d639c1f1b890285bb57a80f330d45128705dc3bc1adf809bb3154",
+          "bytes": 7074823,
+          "durationSec": 546.14
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch06",
+          "title": "哪份测速报告能支持下一笔预算",
+          "markdown": "chapters/2026-12-03_ai-consultant_ch06.md",
+          "textSha256": "60adfdc9e34614fe609f3304cd0cff4c9b21bc5b1c54a39ebc5dae57a0347244",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-03-ai-consultant-v1/2026-12-03_ai-consultant_ch06-d9507d86cdce.m4a",
+          "sha256": "d9507d86cdcec882592dc9d02f492d687b6d080fc4df3ee3073534ba6a575edb",
+          "bytes": 7527327,
+          "durationSec": 577.86
+        }
+      ]
     }
   ]
 }

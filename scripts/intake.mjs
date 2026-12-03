@@ -65,7 +65,7 @@ if(flags.has('job')){
  const slot=flags.get('ad-hoc')?null:ledger.slots.find(s=>s.date===slotDate&&s.category===m.category);if(!flags.get('ad-hoc')&&!slot)throw Error('No matching daily slot; use --slot-date for an existing delayed daily slot or --ad-hoc');if(slot?.bookId&&slot.bookId!==m.id)throw Error('Daily slot occupied; an ad-hoc book must not consume it');
  const old=ledger.receipts.find(r=>r.bookId===m.id&&r.version===m.version);if(old&&old.zipSha256!==hash(raw)){dedup.conflict({bookId:m.id,version:m.version,previousZipSha256:old.zipSha256,candidateZipSha256:hash(raw),reason:'same_version_different_zip'});throw Error('Same book version has a different ZIP; conflict persisted for explicit review');}
  if(!old&&catalog.tables.books.some(b=>b.id===m.id&&b.version!==m.version)){dedup.conflict({bookId:m.id,version:m.version,candidateZipSha256:hash(raw),reason:'existing_id_new_version'});throw Error('Existing book ID has another version; reviewed version migration required before changing source data');}
- const admission=dedup.stage(m,parsed.chapters,{kind:flags.get('ad-hoc')?'ad_hoc':'daily',zipSha256:hash(raw)});
+ const admission=dedup.stage(m,parsed.chapters,{kind:flags.get('ad-hoc')?'ad_hoc':'daily',zipSha256:hash(raw),slotDate});
  if(!['approved','existing'].includes(admission.status)){
   ledger.dedupReviews||=[];const row={downloadJobId:job.id,bookId:m.id,version:m.version,fingerprint:admission.candidate.fingerprint,status:admission.status,matches:admission.matches||[],receivedDate,slotDate,sourcePublicationDate:m.date};
   ledger.dedupReviews=ledger.dedupReviews.filter(r=>r.downloadJobId!==job.id);ledger.dedupReviews.push(row);

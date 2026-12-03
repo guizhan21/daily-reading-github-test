@@ -46,8 +46,44 @@ test('changed review evidence cannot authorize generation',withFixture(f=>{const
 test('supplement is related and cannot consume daily new-work slot',withFixture(f=>{const i=input(),s=f.store.stage(i.book,i.chapters),p=proof(f,s,'supplement');p.relatedWorkId=f.entries[0].workId;assert.throws(()=>f.store.review(p),/ad-hoc/);}));
 test('ad-hoc revision preserves the original edition and unrelated local progress',withFixture(f=>{const progress={bookId:'old-a',positionSec:123},before=JSON.stringify(progress),i=input(),s=f.store.stage(i.book,i.chapters,{kind:'ad_hoc'}),p=proof(f,s,'revision');p.relatedWorkId=f.entries[0].workId;f.store.review(p);const accepted=f.store.assert(s.candidate);assert.equal(accepted.workId,f.entries[0].workId);assert.equal(f.store.load().entries.length,4);assert.equal(JSON.stringify(progress),before);}));
 test('accepted writes are visible after process restart',withFixture(f=>{const i=input(),s=f.store.stage(i.book,i.chapters);f.store.review(proof(f,s));assert.ok(new DedupStore(f.dir).load().entries.some(e=>e.bookId===i.book.id));}));
-test('same-day reservations use revision checks and reject identical questions',withFixture(f=>{const p={expectedRevision:1,date:'2030-01-01',proposalId:'ai',questions:Array.from({length:6},(_,i)=>'A distinct substantive question number '+i)};f.store.reserve(p);assert.throws(()=>f.store.reserve({...p,proposalId:'general'}),/CONFLICT/);assert.throws(()=>f.store.reserve({...p,expectedRevision:2,proposalId:'general'}),/DUPLICATE/);}));
-test('a distinct same-day proposal is retained beside the first',withFixture(f=>{const p={expectedRevision:1,date:'2030-01-01',proposalId:'ai',questions:Array.from({length:6},(_,i)=>'A substantive first problem number '+i)};f.store.reserve(p);f.store.reserve({...p,expectedRevision:2,proposalId:'general',questions:p.questions.map(q=>q+' and a different capability')});assert.equal(f.store.load().proposals.length,2);}));
+test('legacy reservations use revision checks and reject identical questions',withFixture(f=>{const p={expectedRevision:1,date:'2026-12-02',proposalId:'ai',questions:Array.from({length:6},(_,i)=>'A distinct substantive question number '+i)};f.store.reserve(p);assert.throws(()=>f.store.reserve({...p,proposalId:'general'}),/CONFLICT/);assert.throws(()=>f.store.reserve({...p,expectedRevision:2,proposalId:'general'}),/DUPLICATE/);}));
+test('a distinct legacy proposal is retained beside the first',withFixture(f=>{const p={expectedRevision:1,date:'2026-12-02',proposalId:'ai',questions:Array.from({length:6},(_,i)=>'A substantive first problem number '+i)};f.store.reserve(p);f.store.reserve({...p,expectedRevision:2,proposalId:'general',questions:p.questions.map(q=>q+' and a different capability')});assert.equal(f.store.load().proposals.length,2);}));
+test('future daily AI reservation follows the selected pair-plan before the ledger changes',withFixture(f=>{
+ const date='2026-11-21',series='ai-consultant',questions=Array.from({length:6},(_,i)=>'A distinct editorial question '+i);
+ const proposal={date,series,proposalId:date+'_'+series,title:'Fixture topic',coreQuestion:'Which explanation fits?',questions,expectedRevision:1};
+ const file=path.join(f.dir,'storage/codex-authoring-prep/runs',date,'pair-plan.json');
+ const chapter=f.entries[0].chapters[0];
+ const review={decision:'select',tension:'competing findings',aiDifference:'effect of exposure',changeOfMind:'a different population',bookArc:'from individual to group',
+   priorChapter:{chapterId:chapter.chapterId,sha256:chapter.rawSha256,gap:'different unit of analysis'},
+   studies:[{url:'https://example.test/study',finding:'illustrative result',limit:'fixture only'}]};
+ const plan={series,title:proposal.title,question:proposal.coreQuestion,questions,topicReview:review};
+ const before=fs.readFileSync(f.store.file);
+ const blocked=(edit,reason)=>{
+   if(edit){const copy=structuredClone(plan);edit(copy);durable(file,[copy]);}
+   assert.throws(()=>f.store.reserve(proposal),reason);
+   assert.deepEqual(fs.readFileSync(f.store.file),before);
+ };
+ blocked(null,/pair-plan/);
+ assert.throws(()=>f.store.reserve({...proposal,proposalId:'alternate-daily-ai-id'}),/original daily A/);
+ assert.deepEqual(fs.readFileSync(f.store.file),before);
+ blocked(p=>delete p.topicReview,/not selected/);
+ for(const verdict of ['hold','reject'])blocked(p=>p.topicReview.decision=verdict,/not selected/);
+ blocked(p=>p.question+=' altered',/differs/);
+ blocked(p=>p.questions.reverse(),/differs/);
+ blocked(p=>p.topicReview.priorChapter.sha256='0'.repeat(64),/prior chapter/);
+ blocked(p=>p.topicReview.studies[0].limit='',/primary study/);
+ blocked(p=>p.topicReview.aiDifference=' ',/competing answers/);
+ durable(file,[plan]);
+ const saved=f.store.reserve(proposal);
+ assert.equal(saved.result.proposalId,proposal.proposalId);
+ assert.equal(saved.ledger.events.at(-1).pairPlanAiSha256,digest(plan));
+}));
+test('old A and future general reservations retain the existing proof format',withFixture(f=>{
+ for(const [date,series] of [['2026-11-20','ai-consultant'],['2026-11-21','general-knowledge']]){
+   const proposal={date,series,proposalId:date+'_'+series,expectedRevision:f.store.load().revision,questions:Array.from({length:6},(_,i)=>'Existing reservation proof '+i)};
+   assert.equal(f.store.reserve(proposal).result.proposalId,proposal.proposalId);
+ }
+}));
 test('only frozen exact historical metadata bypasses publication review',()=>{const book=structuredClone(load('data/books.json').books[0]);assert.equal(publicationAdmission(root,{book}).historical,true);book.bookId='renamed-for-publishing';assert.throws(()=>publicationAdmission(root,{book}),/DEDUP_UNAVAILABLE|DEDUP_REVIEW/);});
 test('historical audio/metadata cannot be altered through the bypass',()=>{const book=structuredClone(load('data/books.json').books[0]);book.chapters[0].sha256='f'.repeat(64);assert.throws(()=>publicationAdmission(root,{book}),/DEDUP_UNAVAILABLE|DEDUP_REVIEW/);});
 test('same-version conflicts remain in a durable log',withFixture(f=>{f.store.conflict({bookId:'old-a',version:1,reason:'different_zip'});assert.equal(new DedupStore(f.dir).load().conflicts[0].reason,'different_zip');}));

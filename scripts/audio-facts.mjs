@@ -23,7 +23,7 @@ export function loadFacts(workspace, chapter, state) {
 export function validateFactConstraints(chapterId,source,facts){
  if(facts.chapterId!==chapterId||facts.sourceSha256!==sha(source))throw Error('Fact constraints are for a different source');
  const lines = source.toString('utf8').split(/\r?\n/);
- const bodyEnd = lines.findIndex(line => line.startsWith('## 本章實際查閱來源'));
+ const bodyEnd = lines.findIndex(line => /^## (?:本章實際查閱來源|本章实际查阅来源|参考来源|参考资料)/.test(line));
  const expected = lines.slice(0, bodyEnd < 0 ? lines.length : bodyEnd)
   .flatMap((line, index) => line.trim() && !/^\s*#/.test(line) && !/^\s{0,3}(?:-{3,}|\*{3,}|_{3,})\s*$/.test(line) &&
    !/^\s*[-*]\s+\[(?:S|R)\d+\].*https:\/\//.test(line) ? [index + 1] : []);
@@ -61,7 +61,7 @@ export function loadWebReview(workspace, chapter, state) {
   if (!nonempty(row.explanation)) throw Error('Explain each source review decision');
   if (row.status === 'not_factual') {if(row.claims?.length||row.documentaryChecks?.length)throw Error('Mixed factual claims cannot be exempted');continue;}
   if(row.documentaryChecks?.some(c=>c.status!=='CROSS_CHECKED'))throw Error('Unverified documentary assertion remains');
-  if (row.status !== 'verified' || !Array.isArray(row.claims) || !row.claims.length) throw Error('Unverified source claims cannot enter NotebookLM');
+  if (row.status !== 'verified' || !Array.isArray(row.claims) || !row.claims.length) throw Error('Unverified source claims cannot enter audio generation');
   for (const claim of row.claims) {
    if (!nonempty(claim.text) || !nonempty(claim.conclusion) || !Array.isArray(claim.sources)) throw Error('Claim-specific web evidence required');
    const publishers = new Set(), hosts = new Set();

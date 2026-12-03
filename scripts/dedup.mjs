@@ -4,11 +4,60 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {inside,lease} from './local-paths.mjs';
 
+import {firstReaderReviewDate, needsReaderSelection, readTopicPlan, checkReaderPlan} from './topic-selection.mjs';
+
 export const digest=value=>crypto.createHash('sha256').update(typeof value==='string'?value:JSON.stringify(value)).digest('hex');
 // Preserve significant code indentation, numbers and citations.
 export const normalize=text=>text.normalize('NFC').replace(/\r\n?/g,'\n');
 const validId=id=>typeof id==='string'&&/^[\w-]{1,120}$/.test(id);
 const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
+function dailyAiTopicReview(workspace,ledger,proof){
+ const file=inside(workspace,'storage/codex-authoring-prep/runs/'+proof.date+'/pair-plan.json');
+ if(!fs.existsSync(file))throw Error('AI_TOPIC_REVIEW: review the A proposal in the daily pair-plan before reserving');
+ const pair=read(file);
+ const matches=Array.isArray(pair)?pair.filter(row=>row?.series==='ai-consultant'):[];
+ if(matches.length!==1)throw Error('AI_TOPIC_REVIEW: one A proposal required in the pair-plan');
+ const [plan]=matches,review=plan.topicReview;
+ const written=value=>typeof value==='string' && value.trim()!=='';
+ if(!written(plan.title) || !written(plan.question) || proof.series!==plan.series || plan.title!==proof.title || plan.question!==proof.coreQuestion ||
+    JSON.stringify(plan.questions)!==JSON.stringify(proof.questions))throw Error('AI_TOPIC_REVIEW: reservation differs from reviewed topic');
+ if(review?.decision!=='select')throw Error('AI_TOPIC_REVIEW: topic not selected for a book');
+ if(![review.tension,review.aiDifference,review.changeOfMind,review.bookArc,review.priorChapter?.gap].every(written))
+   throw Error('AI_TOPIC_REVIEW: explain the competing answers, role of AI, deciding evidence, book progression and prior gap');
+ const prior=review.priorChapter;
+ if(!ledger.entries.some(entry=>entry.chapters.some(ch=>ch.chapterId===prior.chapterId && ch.rawSha256===prior.sha256)))
+   throw Error('AI_TOPIC_REVIEW: prior chapter does not match the reviewed catalog');
+ if(!Array.isArray(review.studies) || !review.studies.length ||
+    !review.studies.every(s=>s && URL.canParse(s.url) && ['https:','http:'].includes(new URL(s.url).protocol) && written(s.finding) && written(s.limit)))
+   throw Error('AI_TOPIC_REVIEW: record the primary study, what it found and its limits');
+ return digest(plan);
+}
+export function selectedReaderPlan(workspace,ledger,date,series) {
+ const id = date + '_' + series;
+ const proposal = ledger.proposals?.find(p => p.proposalId === id && p.date === date && p.series === series);
+ const event = ledger.events?.find(e => e.type === 'topic_reserved' && e.proposalId === id);
+ if (!proposal || !event?.readerPlanSha256) throw Error('TOPIC_RESERVATION_REQUIRED: reserve the reviewed daily topic first');
+ const plan = readTopicPlan(workspace,date,series);
+ if (digest(plan) !== event.readerPlanSha256) throw Error('TOPIC_REVIEW: selected row changed after reservation');
+ return {plan,sha256:event.readerPlanSha256};
+}
+
+export function checkPackagedTopic(workspace,ledger,candidate,slotDate) {
+ const {bookId,date,series,kind} = candidate;
+ if (kind === 'daily' && slotDate && slotDate !== date &&
+     needsReaderSelection(bookId,slotDate,series,kind)) throw Error('TOPIC_REVIEW: daily slot differs from the original date');
+ if (!needsReaderSelection(bookId,date,series,kind)) return;
+ const selected = selectedReaderPlan(workspace,ledger,date,series);
+ const file = inside(workspace,'storage/codex-authoring-prep/runs/'+date+'/'+series+'/handoff.json');
+ if (!fs.existsSync(file)) throw Error('TOPIC_PACKAGE_REQUIRED: use the validated author package');
+ const receipt = read(file);
+ if (receipt.bookId !== bookId || receipt.targetDate !== date || receipt.series !== series ||
+     receipt.status !== 'validated_for_intake' || receipt.topic?.planSha256 !== selected.sha256 ||
+     receipt.topic.fingerprint !== candidate.fingerprint || receipt.topic.descriptionSha256 !== digest(candidate.description) ||
+     (candidate.zipSha256 && receipt.sha256 !== candidate.zipSha256))
+   throw Error('TOPIC_PACKAGE_MISMATCH: original topic, description, chapter sources or ZIP changed');
+}
+
 const seal=value=>({...value,integrity:digest(value)});
 const unseal=value=>{const {integrity,...body}=value;if(integrity!==digest(body))throw Error('DEDUP_CORRUPT: ledger integrity differs');return body;};
 export function durable(file,value){
@@ -67,7 +116,9 @@ export class DedupStore{
   const candidate=candidateOf(book,chapters,extra),current=this.load();
   if(!current.completeCoverage)throw Error('DEDUP_INCOMPLETE: complete published coverage required');
   const existing=current.entries.find(e=>key(e)===key(candidate)&&e.fingerprint===candidate.fingerprint);
-  if(existing?.historical||existing?.publication)return {candidate,status:'existing',duplicate:true};
+  if((existing?.historical || existing?.publication) &&
+     (!extra.slotDate || extra.slotDate===candidate.date || extra.slotDate<firstReaderReviewDate))return {candidate,status:'existing',duplicate:true};
+  checkPackagedTopic(this.workspace,current,candidate,extra.slotDate);
   const previous=current.candidates.find(c=>c.fingerprint===candidate.fingerprint);
   if(previous&&['revision','supplement'].includes(previous.decision)&&candidate.kind==='daily')throw Error('DEDUP_RELATED: related editions cannot consume a daily slot');
   if(previous){const check=evaluate(current,candidate);if(previous.status==='approved'&&previous.coverageHash===coverage(current,candidate))return {...previous,candidate,duplicate:true};if(check.status===previous.status)return {...previous,candidate,duplicate:true};}
@@ -86,6 +137,7 @@ export class DedupStore{
  }
  review(proof){
   const current=this.load(),candidate=current.candidates.find(c=>c.fingerprint===proof.candidateFingerprint);if(!candidate)throw Error('DEDUP_REVIEW: stage candidate first');
+  checkPackagedTopic(this.workspace,current,candidate);
   if(proof.expectedRevision!==current.revision)throw Error('DEDUP_CONFLICT: stale review');
   if(!['new_work','duplicate','revision','supplement'].includes(proof.decision)||typeof proof.reason!=='string'||proof.reason.length<30||!['agent','human'].includes(proof.reviewer))throw Error('DEDUP_REVIEW: explicit substantive decision required');
   const required=shortlist(current,candidate).map(e=>e.bookId),metadata=new Set(proof.metadataReviewedBookIds||[]);
@@ -139,6 +191,7 @@ export class DedupStore{
   const ledger=this.load();if(!ledger.completeCoverage)throw Error('DEDUP_INCOMPLETE');
   const entry=ledger.entries.find(e=>key(e)===key(candidate)&&e.fingerprint===candidate.fingerprint);
   if(entry?.historical||entry?.publication)return entry;
+  checkPackagedTopic(this.workspace,ledger,{...candidate,kind:entry?.kind??candidate.kind});
   const row=ledger.candidates.find(c=>c.fingerprint===candidate.fingerprint);
   if(!entry||row?.status!=='approved'||row.coverageHash!==coverage(ledger,candidate))throw Error('DEDUP_REVIEW: missing or stale admission; no generation or publication');
   if(digest(read(inside(this.workspace,row.reviewPath)))!==row.reviewSha256)throw Error('DEDUP_EVIDENCE: changed review');return entry;
@@ -156,9 +209,36 @@ export class DedupStore{
  export(site){inside(this.workspace,site);const projection=publicProjection(this.load(),read(path.join(site,'data/books.json')).books);durable(path.join(site,'public/dedup/catalog.json'),projection);return projection;}
  reserve(proof){
   this.load();if(!/^\d{4}-\d{2}-\d{2}$/.test(proof.date||'')||!validId(proof.proposalId)||!Array.isArray(proof.questions)||proof.questions.length<6||proof.questions.some(q=>typeof q!=='string'||q.length<10))throw Error('DEDUP_PROPOSAL: 6+ substantive questions required');
-  return this.update(proof.expectedRevision,next=>{const old=next.proposals.find(p=>p.proposalId===proof.proposalId);if(old){const {acceptedAt:_acceptedAt,...previous}=old,{expectedRevision:_expectedRevision,...incoming}=proof;if(digest(previous)!==digest(incoming))throw Error('DEDUP_PROPOSAL_CONFLICT');return old;}
+  if(proof.date>=firstReaderReviewDate && proof.kind!=='ad_hoc' &&
+     (!['ai-consultant','general-knowledge'].includes(proof.series) || (proof.kind && proof.kind!=='daily')))
+    throw Error('TOPIC_REVIEW: identify the daily A or B series');
+  const daily = needsReaderSelection(proof.proposalId,proof.date,proof.series,proof.kind);
+  return this.update(proof.expectedRevision,next=>{
+   const old=next.proposals.find(p=>p.proposalId===proof.proposalId);
+   if(old){
+    const {acceptedAt:_acceptedAt,...previous}=old,{expectedRevision:_expectedRevision,...incoming}=proof;
+    if(digest(previous)!==digest(incoming))throw Error('DEDUP_PROPOSAL_CONFLICT');
+    if(daily)selectedReaderPlan(this.workspace,next,proof.date,proof.series);
+    return old;
+   }
+   let plan;
+   if(daily){
+    plan=readTopicPlan(this.workspace,proof.date,proof.series);
+    checkReaderPlan(plan,proof,next,(entry,id)=>this.text(entry,id));
+   }
    const questionHash=digest(proof.questions.map(normalize).sort());if(next.proposals.some(p=>p.date===proof.date&&digest(p.questions.map(normalize).sort())===questionHash))throw Error('DEDUP_PROPOSAL_DUPLICATE');
-   const {expectedRevision:_expectedRevision,...data}=proof,row={...data,acceptedAt:new Date().toISOString()};next.proposals.push(row);next.events.push({type:'topic_reserved',proposalId:row.proposalId});return row;
+   const event={type:'topic_reserved',proposalId:proof.proposalId};
+   if(plan){
+    event.readerPlanSha256=digest(plan);
+    if(plan.topicReview.professionalFocus)event.professionalTracks=plan.topicReview.professionalFocus.tracks;
+   }
+   const dailyAiId=proof.date+'_ai-consultant';
+   if(proof.date>='2026-11-21' && (proof.proposalId===dailyAiId || (proof.series==='ai-consultant' && (proof.kind??'daily')==='daily'))){
+    if(proof.proposalId!==dailyAiId)throw Error('AI_TOPIC_REVIEW: use the original daily A proposal identity');
+    event.pairPlanAiSha256=dailyAiTopicReview(this.workspace,next,proof);
+    if(plan && event.pairPlanAiSha256!==event.readerPlanSha256)throw Error('TOPIC_REVIEW: plan changed during reservation');
+   }
+   const {expectedRevision:_expectedRevision,...data}=proof,row={...data,acceptedAt:new Date().toISOString()};next.proposals.push(row);next.events.push(event);return row;
   });
  }
 }
@@ -169,6 +249,8 @@ export function publicationAdmission(site,input,verifiedSources=null){
  const workspace=fs.realpathSync(input.dedupWorkspace||site);inside(workspace,site);const store=new DedupStore(workspace),row=store.load().entries.find(e=>e.bookId===input.book.bookId&&e.version===input.book.version);
  if(input.sourceVersions&&(!(verifiedSources instanceof Map)||verifiedSources.size!==input.book.chapters.length))throw Error('DEDUP_WORKING_PUBLICATION: independently validated source versions required');
  if(!row||row.historical||row.chapters.length!==input.book.chapters.length||row.chapters.some(c=>!input.book.chapters.some(p=>p.chapterId===c.chapterId&&p.textSha256===(verifiedSources?.get(c.chapterId)?.textSha256||c.rawSha256)))||row.title!==input.book.title)throw Error('DEDUP_REVIEW: publication source differs from its approved baseline');
+ if(needsReaderSelection(row.bookId,row.date,row.series,row.kind) && row.description!==input.book.description)
+   throw Error('TOPIC_REVIEW: public catalog description differs from the packaged learning outcome');
  if(row.publication&&row.publication.fingerprint!==digest(input.book))throw Error('DEDUP_CONFLICT: published edition cannot be replaced');
  store.assert(row);return {store,candidate:row};
 }

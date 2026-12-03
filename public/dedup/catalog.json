@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 279,
-  "ledgerSha256": "3e34d35d4fe442a97cea0bfcb1ee00b865b8ca40d00d8a0c61ef50a3bef9467f",
+  "revision": 302,
+  "ledgerSha256": "c1095aa34704bb999c860c0870bcf004ece5bf64baa79f7137caaf67c68f8319",
   "coverage": {
-    "publishedBooks": 75,
-    "publishedChapters": 460,
+    "publishedBooks": 76,
+    "publishedChapters": 466,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 57,
+    "bodySemanticReviewedBooks": 58,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -5065,6 +5065,75 @@
             "如何用不同的真實間距、觀察條件與回應方式，分開檢驗看出前後、估量距離及手部動作？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-11-29_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-03_ai-consultant",
+      "workId": "work-800fe4c04b8e6fba858589a1",
+      "version": 1,
+      "title": "AI 回答太慢，該先縮短等待還是加快出字",
+      "subtitle": null,
+      "description": "把客服窗口和夜间报告放在同一组时间记录里。听完能从首字等待、后续出字间隔和达标请求数，判断哪种提速方案值得投入。",
+      "date": "2026-12-03",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch01",
+          "title": "同样十秒答完，为什么一份更难等",
+          "textSha256": "99c9da93484c6c114411a80fe7ffef7d564eb14e138ddc47d8027ecbdc1e7ccf",
+          "coreQuestions": [
+            "总用时相同的两份回答，该从哪几个时间点判断用户等在哪里？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-03_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch02",
+          "title": "一批长短不一的回答，什么时候能换人进来",
+          "textSha256": "de41cf9f7a56133380399acc7eb8a71790cd4467bff9f94ddf2cbbf724029edb",
+          "coreQuestions": [
+            "回答长短不同时，整批等齐和逐轮换人各会占用多少空位？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-03_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch03",
+          "title": "两人读同一份材料，哪一段计算可以共用",
+          "textSha256": "8d67863efb04d4829bebc6c2e6818e3ed82d7f4305f18102cd116e52f5199449",
+          "coreQuestions": [
+            "两次请求共享哪些开头时能少算输入，省下的时间会出现在哪里？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-03_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch04",
+          "title": "长文件进来，为什么正在看的回答停住了",
+          "textSha256": "20d8bc21862c3fb9049cf480ddca5c1ac27c4b03c826bfee70d66a1d27a05273",
+          "coreQuestions": [
+            "长输入和短对话同时到达，切开输入工作会怎样改变两边的等待？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-03_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch05",
+          "title": "把读题和写答案分开，什么时候会更慢",
+          "textSha256": "3c4843f8b7c7b07462c7ce4c6c4e6dc1c245bc2036b73c978df8e363116c7a4a",
+          "coreQuestions": [
+            "把读题和出字交给不同机器，什么传送和负载证据会改变选择？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-03_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch06",
+          "title": "哪份测速报告能支持下一笔预算",
+          "textSha256": "60adfdc9e34614fe609f3304cd0cff4c9b21bc5b1c54a39ebc5dae57a0347244",
+          "coreQuestions": [
+            "同样一笔预算，怎样按真实流量和同时达标的请求数挑方案？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-03_ai-consultant_ch06.md"
         }
       ]
     }

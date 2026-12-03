@@ -3125,6 +3125,47 @@
         }
       ],
       "contentReview": "Paragraph-level source review before generation. Audio acceptance checks identity, SHA-256, container, duration and complete decode."
+    },
+    {
+      "bookId": "2026-12-03_ai-consultant",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2026-12-03T00:40:04.177Z",
+      "basis": "User authorization in the 2026-12-03 issue to publish these two books after verified acceptance. Codex-authored 2026-12-03 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and Gemini chapter audio with role, dialogue and frame-level source proof.",
+      "coverSha256": "83a837490302b7b6d32d3528c0a30d5cd51c01e33e0e14dfce394c266aa9440c",
+      "chapters": [
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch01",
+          "textSha256": "99c9da93484c6c114411a80fe7ffef7d564eb14e138ddc47d8027ecbdc1e7ccf",
+          "audioSha256": "935e924631e29e42ba5c8e68f1e900e5d83bf0ff98e446265f91039d1b9f4242"
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch02",
+          "textSha256": "de41cf9f7a56133380399acc7eb8a71790cd4467bff9f94ddf2cbbf724029edb",
+          "audioSha256": "faee72731a6cf12c7a2125dd4b804e1c094d8c420c2a872106a0ed531e1f2e89"
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch03",
+          "textSha256": "8d67863efb04d4829bebc6c2e6818e3ed82d7f4305f18102cd116e52f5199449",
+          "audioSha256": "30f9ef5ae12936198504950dda67bdf8cf060591abfccb8bd02ce97ebb741089"
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch04",
+          "textSha256": "20d8bc21862c3fb9049cf480ddca5c1ac27c4b03c826bfee70d66a1d27a05273",
+          "audioSha256": "5d6a80689c7ab3ec2acff205dec5d9ade1069a4c3407f779aa4169a5cf40db57"
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch05",
+          "textSha256": "3c4843f8b7c7b07462c7ce4c6c4e6dc1c245bc2036b73c978df8e363116c7a4a",
+          "audioSha256": "d00e3b3de41d639c1f1b890285bb57a80f330d45128705dc3bc1adf809bb3154"
+        },
+        {
+          "chapterId": "2026-12-03_ai-consultant_ch06",
+          "textSha256": "60adfdc9e34614fe609f3304cd0cff4c9b21bc5b1c54a39ebc5dae57a0347244",
+          "audioSha256": "d9507d86cdcec882592dc9d02f492d687b6d080fc4df3ee3073534ba6a575edb"
+        }
+      ],
+      "contentReview": "Paragraph-level source review before generation. Audio acceptance includes independent transcript checks, number and negation review, response and source provenance, role order, SHA-256 and full decode."
     }
   ],
   "skipped": []
