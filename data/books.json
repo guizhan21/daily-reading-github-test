@@ -5724,6 +5724,154 @@
           "durationSec": 577.86
         }
       ]
+    },
+    {
+      "bookId": "2026-12-04_ai-consultant",
+      "title": "教 AI 分類，有限的人力該先標哪些資料",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-04",
+      "description": "抽查一批旧工单，和专挑模型犹豫的工单，会得到两种不同的成绩单。听完能按样本的可辨性、批内重复和人工分钟数挑下一批训练资料，并用独立样本判断是否值得再买一轮标签。",
+      "version": 1,
+      "cover": "covers/2026-12-04_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-04_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-04-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch01",
+          "title": "今天买的标签，是用来教模型还是给它打分",
+          "markdown": "chapters/2026-12-04_ai-consultant_ch01.md",
+          "textSha256": "3d1d83c85565b0a74661fcce3f927728270a3aa38b63b18876833e82699929c6",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-ai-consultant-v1/2026-12-04_ai-consultant_ch01-455a3d4df406.m4a",
+          "sha256": "455a3d4df4061e8829564b71ae7722148bd5062c8406425954e6b6dffde65320",
+          "bytes": 2324514,
+          "durationSec": 189.40517
+        },
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch02",
+          "title": "模型最拿不准的工单，哪一张值得请人看",
+          "markdown": "chapters/2026-12-04_ai-consultant_ch02.md",
+          "textSha256": "a7602b107dc9396fae8983df875966ba9eeb137098b6fafb2e9ac1903f542e29",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-ai-consultant-v1/2026-12-04_ai-consultant_ch02-ef6424a26e29.m4a",
+          "sha256": "ef6424a26e2994bcd321fd4c1c8245c172eaf8f17936d1660140b6199c792984",
+          "bytes": 4016709,
+          "durationSec": 328.330159
+        },
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch03",
+          "title": "一批能选十张，为什么逐张挑最好可能浪费九张",
+          "markdown": "chapters/2026-12-04_ai-consultant_ch03.md",
+          "textSha256": "0dca1f31cecb707dc5c2555d2344fc325e6534b59788ea4372106726e1a9c5d7",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-ai-consultant-v1/2026-12-04_ai-consultant_ch03-cfb7c33290f3.m4a",
+          "sha256": "cfb7c33290f3593a4107ae48782d88f191f4159a609123f2000674b624ac6ea1",
+          "bytes": 2499018,
+          "durationSec": 203.731882
+        },
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch04",
+          "title": "模型很自信的地方，怎样发现它一直分错",
+          "markdown": "chapters/2026-12-04_ai-consultant_ch04.md",
+          "textSha256": "17f5ee2e29ef270e22ca3a8dd079caa425b725e694a9b9608cc80b5af17fa1f1",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-ai-consultant-v1/2026-12-04_ai-consultant_ch04-6ef3dedf0ee3.m4a",
+          "sha256": "6ef3dedf0ee376be0870409827a15a9ace937ea7c486336e183089b34fdb43e0",
+          "bytes": 4991035,
+          "durationSec": 408.322902
+        },
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch05",
+          "title": "同样一小时，请专家精读一张还是快判十张",
+          "markdown": "chapters/2026-12-04_ai-consultant_ch05.md",
+          "textSha256": "3b3b668bc96a4135a1ba2c9d955af101fbf8f32c13dcf2f3f2754fe8f994e62d",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-ai-consultant-v1/2026-12-04_ai-consultant_ch05-d73c80358c4c.m4a",
+          "sha256": "d73c80358c4cb10f464bf57065d299fc2afc9978bcc13d9ac6b431b9667f666e",
+          "bytes": 3610731,
+          "durationSec": 295.009524
+        },
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch06",
+          "title": "错得少了多少，足以支持再买一轮标签吗",
+          "markdown": "chapters/2026-12-04_ai-consultant_ch06.md",
+          "textSha256": "dad908aaec5ecfb9c21f61aad040b04ffc68af1fa18fcfb4fbce91322b20833a",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-ai-consultant-v1/2026-12-04_ai-consultant_ch06-eb57b3942b97.m4a",
+          "sha256": "eb57b3942b970be8dca3e2dcfcc8772baa16bfa1c820ce686d636a00ed259953",
+          "bytes": 3599433,
+          "durationSec": 294.080726
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-04_general-knowledge",
+      "title": "月亮為什麼有圓缺，日月食為什麼不每月發生",
+      "category": "跨領域知識探索",
+      "date": "2026-12-04",
+      "description": "从傍晚的一弯月牙出发。听完能用光照方向解释月相，推断半月大致在哪半天能看见，并判断一次新月还缺哪些条件才会出现日全食。",
+      "version": 1,
+      "cover": "covers/2026-12-04_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-04_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-04-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch01",
+          "title": "月牙的暗边是谁画出来的",
+          "markdown": "chapters/2026-12-04_general-knowledge_ch01.md",
+          "textSha256": "5fbdb9e33c72d829338cb8868c0276a3d90f1f9d1523d170d7d02d2379a7fa4d",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-general-knowledge-v1/2026-12-04_general-knowledge_ch01-4edca8aa5648.m4a",
+          "sha256": "4edca8aa56486bfccd61e08a0e23e655f15209ea67a28b86cfc4d0a573d9dc1c",
+          "bytes": 4240310,
+          "durationSec": 346.697143
+        },
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch02",
+          "title": "同样的半个月亮，该在傍晚还是清晨找",
+          "markdown": "chapters/2026-12-04_general-knowledge_ch02.md",
+          "textSha256": "4822746b88b4d3733279ea9dccf7bc60b9ba5b8ab788ce07321fb14bb2732345",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-general-knowledge-v1/2026-12-04_general-knowledge_ch02-63856f9ee19a.m4a",
+          "sha256": "63856f9ee19a8db8a68c6d659781859c653bf9f8c311d431c11c6972a38e6c56",
+          "bytes": 3301419,
+          "durationSec": 269.606893
+        },
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch03",
+          "title": "月亮绕地球一圈，为什么还没回到新月",
+          "markdown": "chapters/2026-12-04_general-knowledge_ch03.md",
+          "textSha256": "f7b869af8e6de7af87577bb3d06a1e6c77b253c01fa26ea4f2badf2acde51fd7",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-general-knowledge-v1/2026-12-04_general-knowledge_ch03-93db0b397efe.m4a",
+          "sha256": "93db0b397efe0184324c19a64ab8282059d40f306d0b350dda50822ff8a6654e",
+          "bytes": 4022828,
+          "durationSec": 328.840998
+        },
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch04",
+          "title": "月面总是那一面，月球究竟转没转",
+          "markdown": "chapters/2026-12-04_general-knowledge_ch04.md",
+          "textSha256": "de8ad55cd2701f2d97627fe1eea7075e13a6738731799b8428856dc134b78658",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-general-knowledge-v1/2026-12-04_general-knowledge_ch04-894237b11048.m4a",
+          "sha256": "894237b11048f3bd45440f58e6793d2cdb8b9d27116a3b2a34317fccbb9cf817",
+          "bytes": 3302925,
+          "durationSec": 269.722993
+        },
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch05",
+          "title": "每个月都有满月，地球的影子为什么常常碰不到它",
+          "markdown": "chapters/2026-12-04_general-knowledge_ch05.md",
+          "textSha256": "8d705ad8805ce82ac4f409c70c01cbc6393cf85fce990f5761e9c9d63e755ef2",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-general-knowledge-v1/2026-12-04_general-knowledge_ch05-d12fc5384077.m4a",
+          "sha256": "d12fc5384077d666b820625ec8b048672f539768b98dd515ac1992354d574bbb",
+          "bytes": 3987900,
+          "durationSec": 325.961723
+        },
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch06",
+          "title": "同一天看日食，为什么有人见到圆环，有人只见缺口",
+          "markdown": "chapters/2026-12-04_general-knowledge_ch06.md",
+          "textSha256": "546a9c527d8b41bf228f0eeb04eb848a9f504e8203d98e84d924d065c50bc5a3",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-04-general-knowledge-v1/2026-12-04_general-knowledge_ch06-647cba581a46.m4a",
+          "sha256": "647cba581a46869eb5bc3cf323a7e2936e056a037947465117314c6bd7cf8a4b",
+          "bytes": 3323769,
+          "durationSec": 271.44127
+        }
+      ]
     }
   ]
 }

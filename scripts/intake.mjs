@@ -117,6 +117,12 @@ if(flags.has('job')){
   const v=JSON.parse(fs.readFileSync(inside(workspace,path.join(attempt,'audio-validation.json'))));
   if(v.chapterId!==ch.id||v.contentHash!==ch.content_hash||v.artifactId!==s.artifactId||v.sha256!==digest||v.fullDecode!==true||v.browserDownloadBinding?.status!=='selected')throw Error('Bound download and technical validation required');
   sourceReceipt={path:path.join(attempt,'content-review.json'),data:{accepted:true,decision:proof.contentReviewDecision,audioSha256:digest,webReviewSha256,sourceVersionBinding:context.binding,method:'Chapter facts cross-checked before generation; generated audio was not transcribed or reviewed for content.',limitations:['查證範圍是章節正文；生成後只驗證檔案與章節身分。']}};
+  if(s.audioProvider==='NotebookLM'&&s.language==='zh-Hans'){
+   const review=JSON.parse(fs.readFileSync(inside(workspace,path.join(attempt,'studio-quality.json'))));
+   if(review.status!=='PASS'||review.chapterId!==ch.id||review.artifactId!==s.artifactId||review.sha256!==digest||
+     review.sourceSha256!==s.sourceSha256||!review.method||!review.findings?.length||!Array.isArray(review.limitations))throw Error('Reviewed original Studio audio required');
+   Object.assign(sourceReceipt.data,{studioQualityReview:review,method:review.method,limitations:review.limitations});
+  }
  }else if(!acceptedByUser&&(s.status!=='playable'||s.audioSha256!==digest||existing?.hash!==digest))requireFactReview(workspace,ch,s,proof,digest);
  const probe=JSON.parse(execFileSync('ffprobe',['-v','error','-show_entries','format=duration:stream=codec_name,codec_type','-of','json',file],{encoding:'utf8',windowsHide:true}));if(!probe.streams.some(s=>s.codec_type==='audio'&&s.codec_name==='aac')||!(Number(probe.format.duration)>1)||bytes.toString('ascii',4,8)!=='ftyp')throw Error('Not a valid original M4A/AAC');execFileSync('ffmpeg',['-nostdin','-v','error','-protocol_whitelist','file,pipe','-i',file,'-map','0:a:0','-f','null','-'],{windowsHide:true,stdio:['ignore','pipe','pipe']});
  const audioId=existing?.id||hash(ch.id+'\0'+ch.content_hash+'\0'+digest).slice(0,32),dest=inside(workspace,path.join(dir,'audio',audioId+'.m4a'));fs.mkdirSync(path.dirname(dest),{recursive:true});if(!fs.existsSync(dest))fs.copyFileSync(file,dest);else if(hash(fs.readFileSync(dest))!==digest)throw Error('Audio staging conflict');

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 302,
-  "ledgerSha256": "c1095aa34704bb999c860c0870bcf004ece5bf64baa79f7137caaf67c68f8319",
+  "revision": 311,
+  "ledgerSha256": "f8f14b50532cf8e244f27b96e46886f3f646a018ea1910d467addc6ed1c0ab4a",
   "coverage": {
-    "publishedBooks": 76,
-    "publishedChapters": 466,
+    "publishedBooks": 78,
+    "publishedChapters": 478,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 58,
+    "bodySemanticReviewedBooks": 60,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -5134,6 +5134,144 @@
             "同样一笔预算，怎样按真实流量和同时达标的请求数挑方案？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-03_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-04_ai-consultant",
+      "workId": "work-4908d3000daffb36f408373c",
+      "version": 1,
+      "title": "教 AI 分類，有限的人力該先標哪些資料",
+      "subtitle": null,
+      "description": "抽查一批旧工单，和专挑模型犹豫的工单，会得到两种不同的成绩单。听完能按样本的可辨性、批内重复和人工分钟数挑下一批训练资料，并用独立样本判断是否值得再买一轮标签。",
+      "date": "2026-12-04",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch01",
+          "title": "今天买的标签，是用来教模型还是给它打分",
+          "textSha256": "3d1d83c85565b0a74661fcce3f927728270a3aa38b63b18876833e82699929c6",
+          "coreQuestions": [
+            "为了改进分类和为了估计上线错误率，应该怎样分别选样，为什么两批标签回答不同问题？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch02",
+          "title": "模型最拿不准的工单，哪一张值得请人看",
+          "textSha256": "a7602b107dc9396fae8983df875966ba9eeb137098b6fafb2e9ac1903f542e29",
+          "coreQuestions": [
+            "两个预测都接近五五开时，怎样分辨模型还没学会的区别与现有输入根本看不出的区别？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch03",
+          "title": "一批能选十张，为什么逐张挑最好可能浪费九张",
+          "textSha256": "0dca1f31cecb707dc5c2555d2344fc325e6534b59788ea4372106726e1a9c5d7",
+          "coreQuestions": [
+            "一次同时购买一批标签时，怎么从候选之间共同排除的解释判断第二张的新增价值？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch04",
+          "title": "模型很自信的地方，怎样发现它一直分错",
+          "textSha256": "17f5ee2e29ef270e22ca3a8dd079caa425b725e694a9b9608cc80b5af17fa1f1",
+          "coreQuestions": [
+            "若模型对新来源一致而自信，如何安排探索名额并区分找盲点和估计盲点比例？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch05",
+          "title": "同样一小时，请专家精读一张还是快判十张",
+          "textSha256": "3b3b668bc96a4135a1ba2c9d955af101fbf8f32c13dcf2f3f2754fe8f994e62d",
+          "coreQuestions": [
+            "标注、查资料和仲裁耗时不同时，怎样按人工分钟和可用标签重做采购选择？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-04_ai-consultant_ch06",
+          "title": "错得少了多少，足以支持再买一轮标签吗",
+          "textSha256": "dad908aaec5ecfb9c21f61aad040b04ffc68af1fa18fcfb4fbce91322b20833a",
+          "coreQuestions": [
+            "在独立验收数据、各类业务损失与下一轮报价已知的条件下，怎样区分已赚到的改进与继续投入的理由？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-04_general-knowledge",
+      "workId": "work-4452e8f29c9c4e04b883cd98",
+      "version": 1,
+      "title": "月亮為什麼有圓缺，日月食為什麼不每月發生",
+      "subtitle": null,
+      "description": "从傍晚的一弯月牙出发。听完能用光照方向解释月相，推断半月大致在哪半天能看见，并判断一次新月还缺哪些条件才会出现日全食。",
+      "date": "2026-12-04",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch01",
+          "title": "月牙的暗边是谁画出来的",
+          "textSha256": "5fbdb9e33c72d829338cb8868c0276a3d90f1f9d1523d170d7d02d2379a7fa4d",
+          "coreQuestions": [
+            "怎样根据光源、月面和观察者的位置，区分普通月相的暗部与地球投影？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch02",
+          "title": "同样的半个月亮，该在傍晚还是清晨找",
+          "textSha256": "4822746b88b4d3733279ea9dccf7bc60b9ba5b8ab788ce07321fb14bb2732345",
+          "coreQuestions": [
+            "只知道亮面比例时还缺什么信息，怎样用日月的先后位置推断适合观察半月的时段？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch03",
+          "title": "月亮绕地球一圈，为什么还没回到新月",
+          "textSha256": "f7b869af8e6de7af87577bb3d06a1e6c77b253c01fa26ea4f2badf2acde51fd7",
+          "coreQuestions": [
+            "回到相同星空方向和回到相同月相分别要多久，为什么会差两天多？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch04",
+          "title": "月面总是那一面，月球究竟转没转",
+          "textSha256": "de8ad55cd2701f2d97627fe1eea7075e13a6738731799b8428856dc134b78658",
+          "coreQuestions": [
+            "为什么自转可以让相同月面朝向地球，而同一地点仍有昼夜且能看见月缘轻微变化？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch05",
+          "title": "每个月都有满月，地球的影子为什么常常碰不到它",
+          "textSha256": "8d705ad8805ce82ac4f409c70c01cbc6393cf85fce990f5761e9c9d63e755ef2",
+          "coreQuestions": [
+            "新月与满月时，月球还要处在轨道的什么位置才能形成日食或月食？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-04_general-knowledge_ch06",
+          "title": "同一天看日食，为什么有人见到圆环，有人只见缺口",
+          "textSha256": "546a9c527d8b41bf228f0eeb04eb848a9f504e8203d98e84d924d065c50bc5a3",
+          "coreQuestions": [
+            "已知日月视大小和观察者离影子中心的位置，怎样区别全食、环食和偏食？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_general-knowledge_ch06.md"
         }
       ]
     }

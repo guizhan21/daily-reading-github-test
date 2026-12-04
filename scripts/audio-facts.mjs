@@ -48,6 +48,21 @@ export function buildFactPrompt(chapter, facts, corrections = []) {
  return prompt;
 }
 
+function studioPrompt(chapter, facts, correction) {
+ const points = [...new Set(facts.paragraphs.map(row =>
+  [row.conclusion, row.condition, row.pitfall.replace(/^对话原有案例与限制照原文；不另编例子。/, '')].join(' ')))];
+ const text = [
+  '只用当前选中的这一章，以中文（简体）、自然普通话做双人深入讲解。',
+  '开头直接问：“'+chapter.title+'？”一人提出问题，另一人解释时先讲日常意思，再给术语。保留能帮助听者独立判断的推理。',
+  '每句话只解释一步，明确谁和谁比较、单位、分母和适用条件。数字按原文读，区分假设、观察和结论。遇到容易听混的数字，先说对象再说数值。',
+  '全章只用原稿里最能说明判断的一个例子，可以不用例子。不要另编人名、背景、比喻、数据或建议。不要朗读角色名、书目、制作说明。结尾用一句话回答开头的问题。',
+  ...points,
+  ...(correction ? [correction] : [])
+ ].join('\n')+'\n';
+ if(text.length>5000)throw Error('Reviewed Studio constraints exceed the full prompt limit');
+ return text;
+}
+
 export function loadWebReview(workspace, chapter, state) {
  const {directory, facts, digest} = loadFacts(workspace, chapter, state);
  const bytes = fs.readFileSync(inside(workspace, path.join(directory, 'source-web-review.json')));
@@ -85,7 +100,9 @@ export function currentPlanInputs(workspace,chapter,state){
  const facts=loadFacts(workspace,chapter,state),web=loadWebReview(workspace,chapter,state),context=resolveChapterSource(workspace,chapter,state);
  const store=new DedupStore(workspace),ledger=store.load(),book=ledger.entries.find(e=>e.bookId===chapter.book_id),canonical=book?.chapters.find(c=>c.chapterId===chapter.id);if(!book||canonical?.rawSha256!==sha(chapter.markdown)||canonical?.promptSha256!==sha(chapter.prompt))throw Error('Current canonical admission required');store.assert(book);
  if(context.manifest&&context.manifest.compiledPromptSha256!==sha(buildFactPrompt(chapter,facts.facts)))throw Error('Working manifest complete prompt differs from current compiler');
- return {...facts,web,binding:context.binding,workingAdmissionReceipt:context.admissionReceipt??null,admissionRevision:ledger.revision,prompt:buildFactPrompt(chapter,facts.facts),planPath:path.join(facts.directory,'fact-generation-v2.json')};
+ const prompt=state.audioProvider==='NotebookLM'&&state.language==='zh-Hans'
+  ?studioPrompt(chapter,facts.facts,state.studioCorrection?.instruction):buildFactPrompt(chapter,facts.facts);
+ return {...facts,web,binding:context.binding,workingAdmissionReceipt:context.admissionReceipt??null,admissionRevision:ledger.revision,prompt,planPath:path.join(facts.directory,'fact-generation-v2.json')};
 }
 export function prepareGenerationPlan(workspace,chapter,state){
  if(!['pending','failed'].includes(state.status))throw Error('Resolve existing work before preparing a new generation');
@@ -105,6 +122,8 @@ export function requireCurrentPlan(workspace,chapter,state,{providerAction=false
 }
 export function requireConfiguredPlan(workspace,chapter,state,proof){
  const {plan}=requireCurrentPlan(workspace,chapter,state,{providerAction:true});
+ if(state.audioProvider==='NotebookLM'&&state.language==='zh-Hans'&&
+   (!['中文（简体）','中文（簡體）','中文 (简体)','中文 (簡體)'].includes(proof.settingsVerified?.languageLabel)||proof.settingsVerified?.format!=='Deep Dive'||proof.notebookId!==state.notebookId))throw Error('Configured Simplified Chinese, Deep Dive and assigned notebook required');
  for(const key of ['compilerVersion','sourceVersionBinding','workingAdmissionReceipt','admissionRevision','originalPromptSha256','submittedPromptPath','submittedPromptSha256','constraintsSha256','webReviewSha256'])if(JSON.stringify(proof.settingsVerified?.[key])!==JSON.stringify(plan[key]))throw Error('Configured source or full prompt differs from active plan');
  if(proof.sourceCount!==1||!proof.sourceSelectionVerified)throw Error('One isolated selected source required');return plan;
 }

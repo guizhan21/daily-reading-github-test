@@ -4,6 +4,9 @@ import {inside} from './local-paths.mjs';import {resolveChapterSource,canonicalS
 import {loadWebReview,requirePreverifiedArtifact,sha} from './audio-facts.mjs';
 import {isGeminiChapter,firstDailyDate} from './dialogue.mjs';
 import {verifyGemini} from './gemini-proof.mjs';
+export function requiresDialogueSources(bookId){
+ return /^\d{4}-\d{2}-\d{2}_(?:ai-consultant|general-knowledge)$/.test(bookId)&&bookId.slice(0,10)>=firstDailyDate;
+}
 export function assertPublicationSourceReference(context,ref){
  const expectedPath=context.manifest?context.manifestPath:null,expectedSha=context.manifest?context.manifestSha256:null;
  if(!ref||ref.manifestPath!==expectedPath||ref.manifestSha256!==expectedSha)throw Error('Publication source version reference changed');
@@ -11,7 +14,7 @@ export function assertPublicationSourceReference(context,ref){
 export function validatePublicationSources(site,input){
  const workspace=fs.realpathSync(input.dedupWorkspace||site);inside(workspace,site);
  const active=activeVersions(workspace);if(!input.sourceVersions){
- if(/^\d{4}-\d{2}-\d{2}_(?:ai-consultant|general-knowledge)$/.test(input.book.bookId)&&input.book.bookId.slice(0,10)>=firstDailyDate)throw Error('Daily book requires a verified dialogue source map');
+ if(requiresDialogueSources(input.book.bookId))throw Error('Daily book requires a verified dialogue source map');
  const liveFile=inside(workspace,'storage/github-publishing/source-catalog.json');
  if(fs.existsSync(liveFile)&&JSON.parse(fs.readFileSync(liveFile)).tables.chapters.some(c=>c.book_id===input.book.bookId&&isGeminiChapter(c)))throw Error('Gemini source map required');
  if(input.book.chapters.some(c=>active.chapters[c.chapterId]))throw Error('Publication working source manifest map required');return null;}
