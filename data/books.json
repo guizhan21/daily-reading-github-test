@@ -5872,6 +5872,154 @@
           "durationSec": 271.44127
         }
       ]
+    },
+    {
+      "bookId": "2026-12-05_ai-consultant",
+      "title": "讓 AI 填表，格式全對為什麼還會填錯",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-05",
+      "description": "听完能区分能解析、合乎字段规则和有原文依据的记录，给缺证据的字段留出口，算出自动入库的代价。",
+      "version": 1,
+      "cover": "covers/2026-12-05_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-05_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-05-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch01",
+          "title": "程序读得进，金额为什么还是错的",
+          "markdown": "chapters/2026-12-05_ai-consultant_ch01.md",
+          "textSha256": "14823c1b52a70392f9a863a00679f08fd422800833a82b5411b67d954fa91afd",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-ai-consultant-v1/2026-12-05_ai-consultant_ch01-c82668bed918.m4a",
+          "sha256": "c82668bed918d6ae4aee5c6c4e7656ee13637ced89e1f3d7e027a9c2c0b06c33",
+          "bytes": 2541699,
+          "durationSec": 207.238095
+        },
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch02",
+          "title": "模型写到一半，哪些字还能接下去",
+          "markdown": "chapters/2026-12-05_ai-consultant_ch02.md",
+          "textSha256": "6c9bf6ed8377c1727c63818a83d9918c7065940d5528872d4c08caddfb28c0b4",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-ai-consultant-v1/2026-12-05_ai-consultant_ch02-bc323854271d.m4a",
+          "sha256": "bc323854271d9e234ff3db008657adfde18c86be9924813c55d0f237e34d199f",
+          "bytes": 3786099,
+          "durationSec": 309.405896
+        },
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch03",
+          "title": "原文没写，表格怎样留下空位",
+          "markdown": "chapters/2026-12-05_ai-consultant_ch03.md",
+          "textSha256": "2dc4f3eb2b2c4d6486b0bdbbb861dd4606107b74e90baf1c4e5523277418da7d",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-ai-consultant-v1/2026-12-05_ai-consultant_ch03-f6bf32cfb59f.m4a",
+          "sha256": "f6bf32cfb59fa1f74088f8da2e52b0cc8c8f44ffef876a4ea493ced26b323d78",
+          "bytes": 2926667,
+          "durationSec": 238.840454
+        },
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch04",
+          "title": "两个单独合格的字段，能配在一起吗",
+          "markdown": "chapters/2026-12-05_ai-consultant_ch04.md",
+          "textSha256": "ccf59ffb08c102ac0a9c3fa8ab8ea0c2b0609ba274346a344271f72afee0e035",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-ai-consultant-v1/2026-12-05_ai-consultant_ch04-0c2dd2fe4615.m4a",
+          "sha256": "0c2dd2fe461548d28ebe48f1517cec882bb94fe9ec70209f8e3c7aea933a8e5c",
+          "bytes": 2993135,
+          "durationSec": 244.297143
+        },
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch05",
+          "title": "只能填原单号，怎么还会选错单",
+          "markdown": "chapters/2026-12-05_ai-consultant_ch05.md",
+          "textSha256": "a57f3c273d58b6f0dd2da0ecbfeef991bf2c41cb856c6aae3e02f1df8dbbacd7",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-ai-consultant-v1/2026-12-05_ai-consultant_ch05-09e4a74ff073.m4a",
+          "sha256": "09e4a74ff073442ae66cda1346af4f924892d44e6c5c0bc2190ea3e4ccdac6a3",
+          "bytes": 3559106,
+          "durationSec": 290.760272
+        },
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch06",
+          "title": "自动入库值得吗，把被退回的单也算上",
+          "markdown": "chapters/2026-12-05_ai-consultant_ch06.md",
+          "textSha256": "3c55b43e68638f3de3e5a7ffad30cd0d2c434f2a2af2c9e85472d0f76273d208",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-ai-consultant-v1/2026-12-05_ai-consultant_ch06-14d5d38526c6.m4a",
+          "sha256": "14d5d38526c69f9d926313e77a42ba0b7acfab538aae1eb9fddf0395dd3e3dbe",
+          "bytes": 3910032,
+          "durationSec": 319.576236
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-05_general-knowledge",
+      "title": "閉上眼睛，身體怎麼知道自己在動",
+      "category": "跨領域知識探索",
+      "date": "2026-12-05",
+      "description": "听完能解释转椅停下后的反向转感、车厢加速和歪头的相似之处，以及脚下重新站稳时身体为什么还会晃。",
+      "version": 1,
+      "cover": "covers/2026-12-05_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-05_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-05-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch01",
+          "title": "转椅停下，怎么还像在转",
+          "markdown": "chapters/2026-12-05_general-knowledge_ch01.md",
+          "textSha256": "494fcd0bc3832cac10f1273fe2e1a3457c906e83a8d4e0006ec0ecd5094be827",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-general-knowledge-v1/2026-12-05_general-knowledge_ch01-4995170e12e4.m4a",
+          "sha256": "4995170e12e48df1cb558a4e21c44dd810e8b5e6cb010f961169d4dd2b11f1de",
+          "bytes": 3341207,
+          "durationSec": 272.880907
+        },
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch02",
+          "title": "车厢加速和歪头，内耳收到什么",
+          "markdown": "chapters/2026-12-05_general-knowledge_ch02.md",
+          "textSha256": "e3a6b6f465c1aaf08e20380c68d9fbffbf2f29a8b7bac19318927f7699537ed3",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-general-knowledge-v1/2026-12-05_general-knowledge_ch02-918713786dd1.m4a",
+          "sha256": "918713786dd16453162b0be9cc14805887530db1732243765a15638e6b86131e",
+          "bytes": 3171794,
+          "durationSec": 258.972154
+        },
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch03",
+          "title": "两种动法感觉相近，身体拿什么分",
+          "markdown": "chapters/2026-12-05_general-knowledge_ch03.md",
+          "textSha256": "1db2efe6b3366ed1917bd7054210bc9cfb0110cee323dcb0cabaacd0ae777a10",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-general-knowledge-v1/2026-12-05_general-knowledge_ch03-d56ca831be56.m4a",
+          "sha256": "d56ca831be56097176b17b0010dbd31af5ac3242ff2f7981dc54173b9b6cc4ef",
+          "bytes": 2883360,
+          "durationSec": 235.2878
+        },
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch04",
+          "title": "头转了，眼前的字怎么还能稳住",
+          "markdown": "chapters/2026-12-05_general-knowledge_ch04.md",
+          "textSha256": "296492eecfc4b5e9586f6cf0d6ba29cc294cca9da4f77a6ed78d33d48f29cf95",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-general-knowledge-v1/2026-12-05_general-knowledge_ch04-41c42872f511.m4a",
+          "sha256": "41c42872f51143839e779e17bc67f2d8865f46e7053fbbb3d5eb93184d44af5e",
+          "bytes": 3433546,
+          "durationSec": 280.450612
+        },
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch05",
+          "title": "地面跟着人晃，身体该信哪条线索",
+          "markdown": "chapters/2026-12-05_general-knowledge_ch05.md",
+          "textSha256": "4d1d76890ba0adc6bf7b4e73c4de2d967f5fedbc8389b687d6b791f532d1fd21",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-general-knowledge-v1/2026-12-05_general-knowledge_ch05-2762010436e0.m4a",
+          "sha256": "2762010436e0ec106192f9e4b67e6fedb0a3890ca40e1c309ce7b70fd0c30a28",
+          "bytes": 2761974,
+          "durationSec": 225.32644
+        },
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch06",
+          "title": "地板恢复水平，为什么反而晃了一下",
+          "markdown": "chapters/2026-12-05_general-knowledge_ch06.md",
+          "textSha256": "0519bd42cefcfb481905fd89c56442dbea0d9fe787b61b403f105fd4a2d585a3",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-05-general-knowledge-v1/2026-12-05_general-knowledge_ch06-864b13f4ccf4.m4a",
+          "sha256": "864b13f4ccf49975c16dd91f1704700f3d2c054800c60684874262e92ab368ad",
+          "bytes": 3203646,
+          "durationSec": 261.572789
+        }
+      ]
     }
   ]
 }

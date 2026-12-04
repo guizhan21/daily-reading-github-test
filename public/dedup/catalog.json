@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 311,
-  "ledgerSha256": "f8f14b50532cf8e244f27b96e46886f3f646a018ea1910d467addc6ed1c0ab4a",
+  "revision": 320,
+  "ledgerSha256": "8bf496960adaa132f1954b389659ff95d8b99d71f541aaf693fcb40349046a4e",
   "coverage": {
-    "publishedBooks": 78,
-    "publishedChapters": 478,
+    "publishedBooks": 80,
+    "publishedChapters": 490,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 60,
+    "bodySemanticReviewedBooks": 62,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -5272,6 +5272,144 @@
             "已知日月视大小和观察者离影子中心的位置，怎样区别全食、环食和偏食？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-04_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-05_ai-consultant",
+      "workId": "work-62c2e2639fee02ed5b5558bd",
+      "version": 1,
+      "title": "讓 AI 填表，格式全對為什麼還會填錯",
+      "subtitle": null,
+      "description": "听完能区分能解析、合乎字段规则和有原文依据的记录，给缺证据的字段留出口，算出自动入库的代价。",
+      "date": "2026-12-05",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch01",
+          "title": "程序读得进，金额为什么还是错的",
+          "textSha256": "14823c1b52a70392f9a863a00679f08fd422800833a82b5411b67d954fa91afd",
+          "coreQuestions": [
+            "如何从同一笔回执区分语法、字段规则与事实依据？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch02",
+          "title": "模型写到一半，哪些字还能接下去",
+          "textSha256": "6c9bf6ed8377c1727c63818a83d9918c7065940d5528872d4c08caddfb28c0b4",
+          "coreQuestions": [
+            "约束生成和事后重试分别在哪一步排除非法选项？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch03",
+          "title": "原文没写，表格怎样留下空位",
+          "textSha256": "2dc4f3eb2b2c4d6486b0bdbbb861dd4606107b74e90baf1c4e5523277418da7d",
+          "coreQuestions": [
+            "怎样让缺失、明确为零和互相冲突在记录里有不同去向？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch04",
+          "title": "两个单独合格的字段，能配在一起吗",
+          "textSha256": "ccf59ffb08c102ac0a9c3fa8ab8ea0c2b0609ba274346a344271f72afee0e035",
+          "coreQuestions": [
+            "怎样用互斥分支限制字段组合，再查业务关系？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch05",
+          "title": "只能填原单号，怎么还会选错单",
+          "textSha256": "a57f3c273d58b6f0dd2da0ecbfeef991bf2c41cb856c6aae3e02f1df8dbbacd7",
+          "coreQuestions": [
+            "把候选值绑定到原文能消掉哪类错，还剩哪类错？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-05_ai-consultant_ch06",
+          "title": "自动入库值得吗，把被退回的单也算上",
+          "textSha256": "3c55b43e68638f3de3e5a7ffad30cd0d2c434f2a2af2c9e85472d0f76273d208",
+          "coreQuestions": [
+            "怎样按完整来件核算自动入库的覆盖、错账和复核成本？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-05_general-knowledge",
+      "workId": "work-15318e9b5946b02d5dba0d2b",
+      "version": 1,
+      "title": "閉上眼睛，身體怎麼知道自己在動",
+      "subtitle": null,
+      "description": "听完能解释转椅停下后的反向转感、车厢加速和歪头的相似之处，以及脚下重新站稳时身体为什么还会晃。",
+      "date": "2026-12-05",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch01",
+          "title": "转椅停下，怎么还像在转",
+          "textSha256": "494fcd0bc3832cac10f1273fe2e1a3457c906e83a8d4e0006ec0ecd5094be827",
+          "coreQuestions": [
+            "为什么持续匀速转动与刚停下能引出不同方向的转感？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch02",
+          "title": "车厢加速和歪头，内耳收到什么",
+          "textSha256": "e3a6b6f465c1aaf08e20380c68d9fbffbf2f29a8b7bac19318927f7699537ed3",
+          "coreQuestions": [
+            "水平加速和头部倾斜为何能给耳石器相似的侧向信号？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch03",
+          "title": "两种动法感觉相近，身体拿什么分",
+          "textSha256": "1db2efe6b3366ed1917bd7054210bc9cfb0110cee323dcb0cabaacd0ae777a10",
+          "coreQuestions": [
+            "怎样用额外的转动线索检验两种身体运动解释？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch04",
+          "title": "头转了，眼前的字怎么还能稳住",
+          "textSha256": "296492eecfc4b5e9586f6cf0d6ba29cc294cca9da4f77a6ed78d33d48f29cf95",
+          "coreQuestions": [
+            "维持视线的眼动为什么不能直接当成一个人的运动知觉？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch05",
+          "title": "地面跟着人晃，身体该信哪条线索",
+          "textSha256": "4d1d76890ba0adc6bf7b4e73c4de2d967f5fedbc8389b687d6b791f532d1fd21",
+          "coreQuestions": [
+            "在视觉和脚下参照有偏差时，怎样观察身体改变了对线索的倚重？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-05_general-knowledge_ch06",
+          "title": "地板恢复水平，为什么反而晃了一下",
+          "textSha256": "0519bd42cefcfb481905fd89c56442dbea0d9fe787b61b403f105fd4a2d585a3",
+          "coreQuestions": [
+            "可靠的地面恢复以后，短暂的摇摆怎样揭示之前发生的适应？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_general-knowledge_ch06.md"
         }
       ]
     }
