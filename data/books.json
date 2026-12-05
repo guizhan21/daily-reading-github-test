@@ -6020,6 +6020,154 @@
           "durationSec": 261.572789
         }
       ]
+    },
+    {
+      "bookId": "2026-12-06_ai-consultant",
+      "title": "讓小模型先猜，大模型怎麼加快回答又保住原來的選詞機率",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-06",
+      "description": "听完能按第一个分歧截断草稿，核算被拒词该怎样补抽，并用真实负载判断这种加速是否值得上线。",
+      "version": 1,
+      "cover": "covers/2026-12-06_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-06_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-06-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch01",
+          "title": "先猜四步，大模型凭什么一次验完",
+          "markdown": "chapters/2026-12-06_ai-consultant_ch01.md",
+          "textSha256": "9a9a84dd39097c6485f6ea71781475d8d74ccabbc82768b0d739cfc3d45b3b64",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-ai-consultant-v1/2026-12-06_ai-consultant_ch01-c3f0c3969040.m4a",
+          "sha256": "c3f0c3969040ee338c2ff89c3f09fce8a00aaeaef8dc575a3404a8f01ac001eb",
+          "bytes": 3250250,
+          "durationSec": 265.404082
+        },
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch02",
+          "title": "前两个猜对了，第三个猜错怎么办",
+          "markdown": "chapters/2026-12-06_ai-consultant_ch02.md",
+          "textSha256": "d332e9fe29360320bdb91e8f068936a1a0d2c9c85119a7f4a3a0a7498030fe1e",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-ai-consultant-v1/2026-12-06_ai-consultant_ch02-6856fb13fe70.m4a",
+          "sha256": "6856fb13fe700f36e14a235a115ae38836bf173aeea0dad732fefabb0d1cf3dc",
+          "bytes": 3111911,
+          "durationSec": 254.049524
+        },
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch03",
+          "title": "小模型偏爱一个词，怎样还原大模型的选择",
+          "markdown": "chapters/2026-12-06_ai-consultant_ch03.md",
+          "textSha256": "6eb52e779ea6b1f3fb2f8ae48ebf171edc9bf45f7f484d63672cea436e2a5a28",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-ai-consultant-v1/2026-12-06_ai-consultant_ch03-8cf5e02d8f3b.m4a",
+          "sha256": "8cf5e02d8f3b49ae3ba98f4c74cc44af105dfc13f066bd87b713ecd2ab2bf975",
+          "bytes": 3014902,
+          "durationSec": 246.085079
+        },
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch04",
+          "title": "同样猜对八成，为何交出的词数不同",
+          "markdown": "chapters/2026-12-06_ai-consultant_ch04.md",
+          "textSha256": "c102ee480ecb25a707db6c8723b99ce945cbd662e3fbebae9d439d6b1931c97f",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-ai-consultant-v1/2026-12-06_ai-consultant_ch04-677354d63fcd.m4a",
+          "sha256": "677354d63fcd69de3ab3c8e8e8df41347ae34af48b6de9e3a882e24849dc2884",
+          "bytes": 3689174,
+          "durationSec": 301.441451
+        },
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch05",
+          "title": "多猜一步，省下的时间付得起草稿吗",
+          "markdown": "chapters/2026-12-06_ai-consultant_ch05.md",
+          "textSha256": "b546649d1a8b12dab74972101f55eab8a6c7d9d253fe08ccfa19890ed44252b5",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-ai-consultant-v1/2026-12-06_ai-consultant_ch05-e19516da73c1.m4a",
+          "sha256": "e19516da73c19ab7627f6031391f226d788e8a3b4777b7b890936b418e59ae2c",
+          "bytes": 2926658,
+          "durationSec": 238.840454
+        },
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch06",
+          "title": "夜里更快，白天高峰也该打开吗",
+          "markdown": "chapters/2026-12-06_ai-consultant_ch06.md",
+          "textSha256": "4d36e2d14fa403d4dffe04fff17509e263cfe7d46df0339214e1e733093c7616",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-ai-consultant-v1/2026-12-06_ai-consultant_ch06-f53b2b158224.m4a",
+          "sha256": "f53b2b1582246fbc021872d08acc95e40e78f527ce9d2a3486ee241176736015",
+          "bytes": 2609740,
+          "durationSec": 212.810884
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-06_general-knowledge",
+      "title": "百米高的樹，水怎麼從樹根走到葉尖",
+      "category": "跨領域知識探索",
+      "date": "2026-12-06",
+      "description": "听完能解释叶面蒸发怎样牵动树干里的水，为什么土还湿时树梢也会缺水，以及哪些证据能看出水路发生了气堵。",
+      "version": 1,
+      "cover": "covers/2026-12-06_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-06_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-06-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch01",
+          "title": "一百米的树，水是谁推上去的",
+          "markdown": "chapters/2026-12-06_general-knowledge_ch01.md",
+          "textSha256": "30535ed8f36ddc966d703d36f94f9b46e6fb077f97b58976e3ead87debfc4e24",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-general-knowledge-v1/2026-12-06_general-knowledge_ch01-9dbaf534f3bd.m4a",
+          "sha256": "9dbaf534f3bd99189be79cd4ff85e3deb6332ba9b212fe34587883ba1aec953d",
+          "bytes": 3473929,
+          "durationSec": 283.771066
+        },
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch02",
+          "title": "最后一滴水从哪里变成了水汽",
+          "markdown": "chapters/2026-12-06_general-knowledge_ch02.md",
+          "textSha256": "ec9ff0f9915757a1556bdf00d4106ef2e676116636251443a8f582a20ce9fd9a",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-general-knowledge-v1/2026-12-06_general-knowledge_ch02-25608b88c045.m4a",
+          "sha256": "25608b88c045956443c76f2a46492d3ba2aac2f2925119702783d783ebe49b68",
+          "bytes": 3860293,
+          "durationSec": 315.489524
+        },
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch03",
+          "title": "清晨和正午，同一根树枝为什么读数不同",
+          "markdown": "chapters/2026-12-06_general-knowledge_ch03.md",
+          "textSha256": "9323828a31fba97a4124d13fb08e45f73f1312907f8667dec8371df9989ed4fc",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-general-knowledge-v1/2026-12-06_general-knowledge_ch03-1cc84953e7fd.m4a",
+          "sha256": "1cc84953e7fd10aff0a9ce983ad7239bec719d5be6a4de6ee90f3385cbf80d74",
+          "bytes": 3830052,
+          "durationSec": 313.004989
+        },
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch04",
+          "title": "木头里进了空气，旁边的水路也会断吗",
+          "markdown": "chapters/2026-12-06_general-knowledge_ch04.md",
+          "textSha256": "a7c02aebe2ccd2af94a89abedc7927042f3d0be7477c086362f686228ba42a48",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-general-knowledge-v1/2026-12-06_general-knowledge_ch04-12dfecf41b86.m4a",
+          "sha256": "12dfecf41b86a627569d2d1bf3e9f6aa0ba96b83686c16a04b028e73e9c68b05",
+          "bytes": 3209238,
+          "durationSec": 262.037188
+        },
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch05",
+          "title": "叶片把门关小，树得到了什么又失去什么",
+          "markdown": "chapters/2026-12-06_general-knowledge_ch05.md",
+          "textSha256": "daa8c2913a5554111f8daa8e582fa8f18e418f80b9d7085c84531d1fcad2203b",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-general-knowledge-v1/2026-12-06_general-knowledge_ch05-c162f265c03e.m4a",
+          "sha256": "c162f265c03ed79c1be2a69c753295f656433a8b01c724565774789160b429d8",
+          "bytes": 3720919,
+          "durationSec": 304.042086
+        },
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch06",
+          "title": "雾里的树梢，喝到的水一定来自根吗",
+          "markdown": "chapters/2026-12-06_general-knowledge_ch06.md",
+          "textSha256": "05554897fbbc007ef541f4b5ee4bcbd133d59cf2e42a39fa2a4d2dbe42f4f769",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-06-general-knowledge-v1/2026-12-06_general-knowledge_ch06-889d65a1a98b.m4a",
+          "sha256": "889d65a1a98bb894bb96537e98b15fd3c7262b6131ced2c81df5cab9fdc535a3",
+          "bytes": 3074350,
+          "durationSec": 250.96127
+        }
+      ]
     }
   ]
 }

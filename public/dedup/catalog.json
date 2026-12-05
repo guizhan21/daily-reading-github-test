@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 320,
-  "ledgerSha256": "8bf496960adaa132f1954b389659ff95d8b99d71f541aaf693fcb40349046a4e",
+  "revision": 329,
+  "ledgerSha256": "f909d11933a080e495cf3afa781f7bee06a93bb72f4e3183d23f34ca87d0ca47",
   "coverage": {
-    "publishedBooks": 80,
-    "publishedChapters": 490,
+    "publishedBooks": 82,
+    "publishedChapters": 502,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 62,
+    "bodySemanticReviewedBooks": 64,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -5410,6 +5410,144 @@
             "可靠的地面恢复以后，短暂的摇摆怎样揭示之前发生的适应？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-05_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-06_ai-consultant",
+      "workId": "work-059445edfb3333af7bc18f6e",
+      "version": 1,
+      "title": "讓小模型先猜，大模型怎麼加快回答又保住原來的選詞機率",
+      "subtitle": null,
+      "description": "听完能按第一个分歧截断草稿，核算被拒词该怎样补抽，并用真实负载判断这种加速是否值得上线。",
+      "date": "2026-12-06",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch01",
+          "title": "先猜四步，大模型凭什么一次验完",
+          "textSha256": "9a9a84dd39097c6485f6ea71781475d8d74ccabbc82768b0d739cfc3d45b3b64",
+          "coreQuestions": [
+            "目标模型能在哪些已知前缀上同时验算，哪些决定仍然有先后？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch02",
+          "title": "前两个猜对了，第三个猜错怎么办",
+          "textSha256": "d332e9fe29360320bdb91e8f068936a1a0d2c9c85119a7f4a3a0a7498030fe1e",
+          "coreQuestions": [
+            "贪心解码遇到第一个分歧时，本轮能交付哪一段？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch03",
+          "title": "小模型偏爱一个词，怎样还原大模型的选择",
+          "textSha256": "6eb52e779ea6b1f3fb2f8ae48ebf171edc9bf45f7f484d63672cea436e2a5a28",
+          "coreQuestions": [
+            "在随机抽样下，怎样用接受与补抽恢复目标模型的下一词分布？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch04",
+          "title": "同样猜对八成，为何交出的词数不同",
+          "textSha256": "c102ee480ecb25a707db6c8723b99ce945cbd662e3fbebae9d439d6b1931c97f",
+          "coreQuestions": [
+            "为什么每轮可交付长度取决于连续正确前缀而非逐位置总体命中率？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch05",
+          "title": "多猜一步，省下的时间付得起草稿吗",
+          "textSha256": "b546649d1a8b12dab74972101f55eab8a6c7d9d253fe08ccfa19890ed44252b5",
+          "coreQuestions": [
+            "怎样比较多猜一步带来的边际交付和额外执行时间？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-06_ai-consultant_ch06",
+          "title": "夜里更快，白天高峰也该打开吗",
+          "textSha256": "4d36e2d14fa403d4dffe04fff17509e263cfe7d46df0339214e1e733093c7616",
+          "coreQuestions": [
+            "怎样按流量、批量、请求长度和质量约束决定对哪些请求启用推测解码？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-06_general-knowledge",
+      "workId": "work-f935c3137b960f8c64152302",
+      "version": 1,
+      "title": "百米高的樹，水怎麼從樹根走到葉尖",
+      "subtitle": null,
+      "description": "听完能解释叶面蒸发怎样牵动树干里的水，为什么土还湿时树梢也会缺水，以及哪些证据能看出水路发生了气堵。",
+      "date": "2026-12-06",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch01",
+          "title": "一百米的树，水是谁推上去的",
+          "textSha256": "30535ed8f36ddc966d703d36f94f9b46e6fb077f97b58976e3ead87debfc4e24",
+          "coreQuestions": [
+            "根压、普通毛细上升和蒸发牵引各能解释哪一部分树冠供水？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch02",
+          "title": "最后一滴水从哪里变成了水汽",
+          "textSha256": "ec9ff0f9915757a1556bdf00d4106ef2e676116636251443a8f582a20ce9fd9a",
+          "coreQuestions": [
+            "水在叶子里从哪里蒸发，气液界面与连续水柱如何传递拉力？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch03",
+          "title": "清晨和正午，同一根树枝为什么读数不同",
+          "textSha256": "9323828a31fba97a4124d13fb08e45f73f1312907f8667dec8371df9989ed4fc",
+          "coreQuestions": [
+            "比较清晨和正午的枝条水势时，怎样分开高度差与水流阻力？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch04",
+          "title": "木头里进了空气，旁边的水路也会断吗",
+          "textSha256": "a7c02aebe2ccd2af94a89abedc7927042f3d0be7477c086362f686228ba42a48",
+          "coreQuestions": [
+            "为什么木质部单个导水单元出现气体不等于整根枝条马上失去输水能力？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch05",
+          "title": "叶片把门关小，树得到了什么又失去什么",
+          "textSha256": "daa8c2913a5554111f8daa8e582fa8f18e418f80b9d7085c84531d1fcad2203b",
+          "coreQuestions": [
+            "气孔关闭如何同时改变失水和碳获取，哪些测量才能判断供水损失？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-06_general-knowledge_ch06",
+          "title": "雾里的树梢，喝到的水一定来自根吗",
+          "textSha256": "05554897fbbc007ef541f4b5ee4bcbd133d59cf2e42a39fa2a4d2dbe42f4f769",
+          "coreQuestions": [
+            "怎样区分雾减少蒸腾与叶片直接吸水，并说清高树生长限制的证据范围？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_general-knowledge_ch06.md"
         }
       ]
     }
