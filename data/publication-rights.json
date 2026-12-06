@@ -3412,6 +3412,88 @@
         }
       ],
       "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
+    },
+    {
+      "bookId": "2026-12-07_general-knowledge",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2026-12-06T17:12:49.976Z",
+      "basis": "User authorized the two December 7 books for publication after acceptance. Codex-authored 2026-12-07 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and exact chapter-owned NotebookLM output.",
+      "coverSha256": "898089fbdfb86656ebc5c0fe5a4e9ce713d8fbb1627dfbf02d77bf0602b43993",
+      "chapters": [
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch01",
+          "textSha256": "d73d382723d82872131756e528e1cf8a074ebe87e80e918cd71a1dfd8f82a415",
+          "audioSha256": "ede0994c376105d34df1a9b5280be4aa042c33421ef784a596d79b6e87bb7c4f"
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch02",
+          "textSha256": "a87b75d53c67650762472a0953f96c905b823d9d0e66c277c40c5ef7395301ce",
+          "audioSha256": "cbe0f23d9df86e6492c6571cc904264e3d3e5013e39bbf83bf968d96fa53799f"
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch03",
+          "textSha256": "069317281ab6731a4f9c9085e33d0a828d76af1a64f2e149fb45bbf32ec16d22",
+          "audioSha256": "1d7a0510d23f53e6b7fe2305a2b6259801d2e27ca46cf7c277a7a0388bbe04c9"
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch04",
+          "textSha256": "fe39c40960688de144a1a585af8227b000e2879342e465a7689e6528bb3a66cf",
+          "audioSha256": "342d40d50fdbafcecc9a59e767ff1019273fbf5d5ab5de44597d83e898f74c01"
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch05",
+          "textSha256": "2b3420b48e21d4dcaf45c8a83bdaec6b7f24f201504a961518fc33a4dabb0358",
+          "audioSha256": "4aa814991716d03ff6bc487dc8abdf1ce6c0491723f298511f0c2fccc14aa356"
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch06",
+          "textSha256": "bd27db870e6d161cfcdaf6c3b4a5c270b953ad9fd03f9ebbc278caa6d0a669ab",
+          "audioSha256": "08a682125c40a18a03dfcf87cca744e7f645b3a64067f930a526d288a2034cf1"
+        }
+      ],
+      "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
+    },
+    {
+      "bookId": "2026-12-07_ai-consultant",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2026-12-06T17:13:42.951Z",
+      "basis": "User authorized the two December 7 books for publication after acceptance. Codex-authored 2026-12-07 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and exact chapter-owned NotebookLM output.",
+      "coverSha256": "108236b003d470ea876d8c233641fd50b640829e75cfdbb7fb8354a4070358b9",
+      "chapters": [
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch01",
+          "textSha256": "a8a76e4c0e09046630d5f4fe912faf5ba0ba6bc14e1e2ee8c68516440fa5b6b1",
+          "audioSha256": "946f352919ebc5d8afcfe262b8dee399a1f4cfbc3c8709528990c55cde02adb0"
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch02",
+          "textSha256": "359431b4fb72fd58fe5b02587c72091316a391c4ae862786e0dabdf8f8011884",
+          "audioSha256": "36c5f41ace8c95b3f8afe54a558eae69afe8661effd7e9e35c578ab45d501376"
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch03",
+          "textSha256": "ddea6845e9f76bdfe2f656f957866682c23c962088725c49925da39eeb8cbfb2",
+          "audioSha256": "19702d6647666d5534e24a07fbff0bc6f07f417ff06f78e045a944e7ea097e0a"
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch04",
+          "textSha256": "8a83e6b407f2cadc1a4939b98ceaf5014f9c162f82047b8d27b9fc276cdc6b15",
+          "audioSha256": "116a4d304b2e61d7681e6c757c3fc41fe3105a392e076abcf3b54d229eb96bfb"
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch05",
+          "textSha256": "5c74b76355a6069931a55d6c07373249712ca3f6d9dcc014100980cab38b12f8",
+          "audioSha256": "9a56d335478a79717dcda88423f25ff902c9d06bfd6a696032b9f32b877a2c4c"
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch06",
+          "textSha256": "486d26376a78be68864614fa77a525b4ffc54d418e5ed67d0258f0792264522e",
+          "audioSha256": "f1e0e92e2fb824f0bbda0220a91e91105afa49718c4789952b7bb3dbdd436064"
+        }
+      ],
+      "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
     }
   ],
   "skipped": []

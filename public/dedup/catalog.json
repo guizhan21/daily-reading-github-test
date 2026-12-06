@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 329,
-  "ledgerSha256": "f909d11933a080e495cf3afa781f7bee06a93bb72f4e3183d23f34ca87d0ca47",
+  "revision": 338,
+  "ledgerSha256": "fdacf3c7afd793447568ee8b32a1f8f42c6791cec0288141e9f0cb9061b86900",
   "coverage": {
-    "publishedBooks": 82,
-    "publishedChapters": 502,
+    "publishedBooks": 84,
+    "publishedChapters": 514,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 64,
+    "bodySemanticReviewedBooks": 66,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -5548,6 +5548,144 @@
             "怎样区分雾减少蒸腾与叶片直接吸水，并说清高树生长限制的证据范围？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-06_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-07_general-knowledge",
+      "workId": "work-168b4954e4baba27ee3f1b83",
+      "version": 1,
+      "title": "捏住鼻子吃水果，舌頭還嚐得到什麼",
+      "subtitle": null,
+      "description": "听完能把甜酸、果香和口腔触感分开，解释香气怎样随呼气到达鼻腔，以及口中明明觉得更甜，糖量却可能相同的原因。",
+      "date": "2026-12-07",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch01",
+          "title": "鼻子一捏，水果的哪些线索还在",
+          "textSha256": "d73d382723d82872131756e528e1cf8a074ebe87e80e918cd71a1dfd8f82a415",
+          "coreQuestions": [
+            "怎样区分还能尝到甜酸与还能认出水果身份？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch02",
+          "title": "一口食物的香气，怎么从嘴里走到鼻子",
+          "textSha256": "a87b75d53c67650762472a0953f96c905b823d9d0e66c277c40c5ef7395301ce",
+          "coreQuestions": [
+            "呼气和吸气怎样改变口腔挥发物到达鼻腔的机会？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch03",
+          "title": "同一种香气，从前闻和从后闻有何不同",
+          "textSha256": "069317281ab6731a4f9c9085e33d0a828d76af1a64f2e149fb45bbf32ec16d22",
+          "coreQuestions": [
+            "怎样区分气味相同和进入方向相同对知觉的作用？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch04",
+          "title": "鼻子接到的香，为什么像在舌头上",
+          "textSha256": "fe39c40960688de144a1a585af8227b000e2879342e465a7689e6528bb3a66cf",
+          "coreQuestions": [
+            "口腔里有没有合拍的味道，怎样改变香气被定位的位置？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch05",
+          "title": "闻起来甜，是哪一次经历教会我们的",
+          "textSha256": "2b3420b48e21d4dcaf45c8a83bdaec6b7f24f201504a961518fc33a4dabb0358",
+          "coreQuestions": [
+            "怎样检验闻起来甜来自反复配对，还是单纯熟悉？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch06",
+          "title": "一杯饮料说是更甜，怎样查出改了什么",
+          "textSha256": "bd27db870e6d161cfcdaf6c3b4a5c270b953ad9fd03f9ebbc278caa6d0a669ab",
+          "coreQuestions": [
+            "怎样拆开实际糖量、香气和评分任务对甜感判断的影响？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-07_ai-consultant",
+      "workId": "work-f8e52df8cb8fee7f4e29bb71",
+      "version": 1,
+      "title": "把 AI 模型壓成四位元，能省多少記憶體、付出什麼代價",
+      "subtitle": null,
+      "description": "听完能把权重、比例尺和对话缓存分别算进显存预算，用真实任务和负载判断四位模型能不能替换原版。",
+      "date": "2026-12-07",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch01",
+          "title": "四位的模型，为什么没有整整小四倍",
+          "textSha256": "a8a76e4c0e09046630d5f4fe912faf5ba0ba6bc14e1e2ee8c68516440fa5b6b1",
+          "coreQuestions": [
+            "算上分组比例尺和保留层，四位权重最少占多少空间？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch02",
+          "title": "一把刻度尺，怎样把小差别一起抹掉",
+          "textSha256": "359431b4fb72fd58fe5b02587c72091316a391c4ae862786e0dabdf8f8011884",
+          "coreQuestions": [
+            "面对一个离群的大权重，该加宽刻度、分组还是截断？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch03",
+          "title": "同样差一点，哪一个权重更要紧",
+          "textSha256": "ddea6845e9f76bdfe2f656f957866682c23c962088725c49925da39eeb8cbfb2",
+          "coreQuestions": [
+            "怎样用实际输入辨认会显著改变输出的量化误差？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch04",
+          "title": "模型装得下，长对话为什么仍会挤爆显存",
+          "textSha256": "8a83e6b407f2cadc1a4939b98ceaf5014f9c162f82047b8d27b9fc276cdc6b15",
+          "coreQuestions": [
+            "在权重之外，怎样核算并发长对话的缓存上限？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch05",
+          "title": "少搬四倍数据，一句话能快多少",
+          "textSha256": "5c74b76355a6069931a55d6c07373249712ca3f6d9dcc014100980cab38b12f8",
+          "coreQuestions": [
+            "怎样区分内核加速、逐词生成速度与整次请求的收益？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch06",
+          "title": "两份模型，哪一份交给今晚值班的人",
+          "textSha256": "486d26376a78be68864614fa77a525b4ffc54d418e5ed67d0258f0792264522e",
+          "coreQuestions": [
+            "怎样用业务错例和高峰负载决定四位模型的放行范围？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_ai-consultant_ch06.md"
         }
       ]
     }

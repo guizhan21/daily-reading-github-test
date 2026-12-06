@@ -6168,6 +6168,154 @@
           "durationSec": 250.96127
         }
       ]
+    },
+    {
+      "bookId": "2026-12-07_general-knowledge",
+      "title": "捏住鼻子吃水果，舌頭還嚐得到什麼",
+      "category": "跨領域知識探索",
+      "date": "2026-12-07",
+      "description": "听完能把甜酸、果香和口腔触感分开，解释香气怎样随呼气到达鼻腔，以及口中明明觉得更甜，糖量却可能相同的原因。",
+      "version": 1,
+      "cover": "covers/2026-12-07_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-07_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-07-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch01",
+          "title": "鼻子一捏，水果的哪些线索还在",
+          "markdown": "chapters/2026-12-07_general-knowledge_ch01.md",
+          "textSha256": "d73d382723d82872131756e528e1cf8a074ebe87e80e918cd71a1dfd8f82a415",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-general-knowledge-v1/2026-12-07_general-knowledge_ch01-ede0994c3761.m4a",
+          "sha256": "ede0994c376105d34df1a9b5280be4aa042c33421ef784a596d79b6e87bb7c4f",
+          "bytes": 3059793,
+          "durationSec": 249.777052
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch02",
+          "title": "一口食物的香气，怎么从嘴里走到鼻子",
+          "markdown": "chapters/2026-12-07_general-knowledge_ch02.md",
+          "textSha256": "a87b75d53c67650762472a0953f96c905b823d9d0e66c277c40c5ef7395301ce",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-general-knowledge-v1/2026-12-07_general-knowledge_ch02-cbe0f23d9df8.m4a",
+          "sha256": "cbe0f23d9df86e6492c6571cc904264e3d3e5013e39bbf83bf968d96fa53799f",
+          "bytes": 2490279,
+          "durationSec": 203.012063
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch03",
+          "title": "同一种香气，从前闻和从后闻有何不同",
+          "markdown": "chapters/2026-12-07_general-knowledge_ch03.md",
+          "textSha256": "069317281ab6731a4f9c9085e33d0a828d76af1a64f2e149fb45bbf32ec16d22",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-general-knowledge-v1/2026-12-07_general-knowledge_ch03-1d7a0510d23f.m4a",
+          "sha256": "1d7a0510d23f53e6b7fe2305a2b6259801d2e27ca46cf7c277a7a0388bbe04c9",
+          "bytes": 3336492,
+          "durationSec": 272.486168
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch04",
+          "title": "鼻子接到的香，为什么像在舌头上",
+          "markdown": "chapters/2026-12-07_general-knowledge_ch04.md",
+          "textSha256": "fe39c40960688de144a1a585af8227b000e2879342e465a7689e6528bb3a66cf",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-general-knowledge-v1/2026-12-07_general-knowledge_ch04-342d40d50fdb.m4a",
+          "sha256": "342d40d50fdbafcecc9a59e767ff1019273fbf5d5ab5de44597d83e898f74c01",
+          "bytes": 2970136,
+          "durationSec": 242.416327
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch05",
+          "title": "闻起来甜，是哪一次经历教会我们的",
+          "markdown": "chapters/2026-12-07_general-knowledge_ch05.md",
+          "textSha256": "2b3420b48e21d4dcaf45c8a83bdaec6b7f24f201504a961518fc33a4dabb0358",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-general-knowledge-v1/2026-12-07_general-knowledge_ch05-4aa814991716.m4a",
+          "sha256": "4aa814991716d03ff6bc487dc8abdf1ce6c0491723f298511f0c2fccc14aa356",
+          "bytes": 2724072,
+          "durationSec": 222.214966
+        },
+        {
+          "chapterId": "2026-12-07_general-knowledge_ch06",
+          "title": "一杯饮料说是更甜，怎样查出改了什么",
+          "markdown": "chapters/2026-12-07_general-knowledge_ch06.md",
+          "textSha256": "bd27db870e6d161cfcdaf6c3b4a5c270b953ad9fd03f9ebbc278caa6d0a669ab",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-general-knowledge-v1/2026-12-07_general-knowledge_ch06-08a682125c40.m4a",
+          "sha256": "08a682125c40a18a03dfcf87cca744e7f645b3a64067f930a526d288a2034cf1",
+          "bytes": 3289731,
+          "durationSec": 268.654875
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-07_ai-consultant",
+      "title": "把 AI 模型壓成四位元，能省多少記憶體、付出什麼代價",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-07",
+      "description": "听完能把权重、比例尺和对话缓存分别算进显存预算，用真实任务和负载判断四位模型能不能替换原版。",
+      "version": 1,
+      "cover": "covers/2026-12-07_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-07_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-07-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch01",
+          "title": "四位的模型，为什么没有整整小四倍",
+          "markdown": "chapters/2026-12-07_ai-consultant_ch01.md",
+          "textSha256": "a8a76e4c0e09046630d5f4fe912faf5ba0ba6bc14e1e2ee8c68516440fa5b6b1",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-ai-consultant-v1/2026-12-07_ai-consultant_ch01-946f352919eb.m4a",
+          "sha256": "946f352919ebc5d8afcfe262b8dee399a1f4cfbc3c8709528990c55cde02adb0",
+          "bytes": 3078295,
+          "durationSec": 251.286349
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch02",
+          "title": "一把刻度尺，怎样把小差别一起抹掉",
+          "markdown": "chapters/2026-12-07_ai-consultant_ch02.md",
+          "textSha256": "359431b4fb72fd58fe5b02587c72091316a391c4ae862786e0dabdf8f8011884",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-ai-consultant-v1/2026-12-07_ai-consultant_ch02-36c5f41ace8c.m4a",
+          "sha256": "36c5f41ace8c95b3f8afe54a558eae69afe8661effd7e9e35c578ab45d501376",
+          "bytes": 3896214,
+          "durationSec": 318.438458
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch03",
+          "title": "同样差一点，哪一个权重更要紧",
+          "markdown": "chapters/2026-12-07_ai-consultant_ch03.md",
+          "textSha256": "ddea6845e9f76bdfe2f656f957866682c23c962088725c49925da39eeb8cbfb2",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-ai-consultant-v1/2026-12-07_ai-consultant_ch03-19702d664766.m4a",
+          "sha256": "19702d6647666d5534e24a07fbff0bc6f07f417ff06f78e045a944e7ea097e0a",
+          "bytes": 3462646,
+          "durationSec": 282.842268
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch04",
+          "title": "模型装得下，长对话为什么仍会挤爆显存",
+          "markdown": "chapters/2026-12-07_ai-consultant_ch04.md",
+          "textSha256": "8a83e6b407f2cadc1a4939b98ceaf5014f9c162f82047b8d27b9fc276cdc6b15",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-ai-consultant-v1/2026-12-07_ai-consultant_ch04-116a4d304b2e.m4a",
+          "sha256": "116a4d304b2e61d7681e6c757c3fc41fe3105a392e076abcf3b54d229eb96bfb",
+          "bytes": 3396440,
+          "durationSec": 277.408798
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch05",
+          "title": "少搬四倍数据，一句话能快多少",
+          "markdown": "chapters/2026-12-07_ai-consultant_ch05.md",
+          "textSha256": "5c74b76355a6069931a55d6c07373249712ca3f6d9dcc014100980cab38b12f8",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-ai-consultant-v1/2026-12-07_ai-consultant_ch05-9a56d335478a.m4a",
+          "sha256": "9a56d335478a79717dcda88423f25ff902c9d06bfd6a696032b9f32b877a2c4c",
+          "bytes": 2266066,
+          "durationSec": 184.598639
+        },
+        {
+          "chapterId": "2026-12-07_ai-consultant_ch06",
+          "title": "两份模型，哪一份交给今晚值班的人",
+          "markdown": "chapters/2026-12-07_ai-consultant_ch06.md",
+          "textSha256": "486d26376a78be68864614fa77a525b4ffc54d418e5ed67d0258f0792264522e",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-07-ai-consultant-v1/2026-12-07_ai-consultant_ch06-f1e0e92e2fb8.m4a",
+          "sha256": "f1e0e92e2fb824f0bbda0220a91e91105afa49718c4789952b7bb3dbdd436064",
+          "bytes": 2926371,
+          "durationSec": 238.817234
+        }
+      ]
     }
   ]
 }
