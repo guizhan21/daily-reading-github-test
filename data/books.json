@@ -6316,6 +6316,80 @@
           "durationSec": 238.817234
         }
       ]
+    },
+    {
+      "bookId": "2026-12-08_general-knowledge",
+      "title": "同一輪月亮，為什麼各港口的漲退潮不同",
+      "category": "跨領域知識探索",
+      "date": "2026-12-08",
+      "description": "听完能根据引潮力、海盆响应和测站记录，解释两个港口为何涨潮时间和潮差不同，并读懂预报水位与实测水位的差。",
+      "version": 1,
+      "cover": "covers/2026-12-08_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-08_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-08-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch01",
+          "title": "月亮拉着整颗地球，为什么背面也有潮",
+          "markdown": "chapters/2026-12-08_general-knowledge_ch01.md",
+          "textSha256": "e4627d7b545211b494a3a6be517f2ce2e1891d37e2e4e49c2b11a2b614748376",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-08-general-knowledge-v1/2026-12-08_general-knowledge_ch01-df5d63bd0506.m4a",
+          "sha256": "df5d63bd0506abea6726fc689e75fffbd49ff671d284c37578086eaee0f87016",
+          "bytes": 3332576,
+          "durationSec": 272.161088
+        },
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch02",
+          "title": "每天两次涨潮，为什么有的港口只有一次",
+          "markdown": "chapters/2026-12-08_general-knowledge_ch02.md",
+          "textSha256": "3045778aaa93a70293f1ddec36861b22fdfef8b4cdca8fc41cab36a890c07edc",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-08-general-knowledge-v1/2026-12-08_general-knowledge_ch02-cb4734178a20.m4a",
+          "sha256": "cb4734178a201de19ff8b492137e4443d33f284b0296e673640d2462d648007d",
+          "bytes": 4333705,
+          "durationSec": 354.359728
+        },
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch03",
+          "title": "新月和满月，为什么都能带来大潮",
+          "markdown": "chapters/2026-12-08_general-knowledge_ch03.md",
+          "textSha256": "30ce2cf304a9ef62f6d89bad76f83bab0b8fa94d0f0cf5ebf4d7dc71d77a6d47",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-08-general-knowledge-v1/2026-12-08_general-knowledge_ch03-bf72dc1e1c2b.m4a",
+          "sha256": "bf72dc1e1c2b3908bdb0bee92a25adc0f65ae159aadf8967c72a04ef2fe9b97a",
+          "bytes": 3304794,
+          "durationSec": 269.885533
+        },
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch04",
+          "title": "海水进到海湾，为什么有的湾放大潮差",
+          "markdown": "chapters/2026-12-08_general-knowledge_ch04.md",
+          "textSha256": "2e4f3c759ddc550d8c87ab42df22f536a360425f739938eafb532343aa0904a6",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-08-general-knowledge-v1/2026-12-08_general-knowledge_ch04-750c9c60bba7.m4a",
+          "sha256": "750c9c60bba710339a76f09739def9c7cea8a848aa9d2049aae527d076bf56ce",
+          "bytes": 2978440,
+          "durationSec": 243.089705
+        },
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch05",
+          "title": "只靠一支水位尺，怎样推算下个月的潮时",
+          "markdown": "chapters/2026-12-08_general-knowledge_ch05.md",
+          "textSha256": "2c3744de4627f4dd2fbf2351196e627e07929998907e70b140ae5147b05c1ff4",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-08-general-knowledge-v1/2026-12-08_general-knowledge_ch05-e59c937bb90b.m4a",
+          "sha256": "e59c937bb90b6fb53568ed86c971eff57225d8a058a2c4978db0f65af86830cb",
+          "bytes": 3419403,
+          "durationSec": 279.289615
+        },
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch06",
+          "title": "潮表说水该退了，码头的水为什么还很高",
+          "markdown": "chapters/2026-12-08_general-knowledge_ch06.md",
+          "textSha256": "75212c5c6bd6acadc30e1897e11d8440ac898d610113771eb9c5bf0eb9bb9e82",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-08-general-knowledge-v1/2026-12-08_general-knowledge_ch06-a26f550fdf8a.m4a",
+          "sha256": "a26f550fdf8ad0f283ab9947380e85808823b66407267b2e02f33ff74c64a014",
+          "bytes": 3965522,
+          "durationSec": 324.127347
+        }
+      ]
     }
   ]
 }

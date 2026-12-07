@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 338,
-  "ledgerSha256": "fdacf3c7afd793447568ee8b32a1f8f42c6791cec0288141e9f0cb9061b86900",
+  "revision": 346,
+  "ledgerSha256": "874f52aced1a8877c4542bd15b1f498e14b9e6450d02a691d3311bdba5b38d00",
   "coverage": {
-    "publishedBooks": 84,
-    "publishedChapters": 514,
+    "publishedBooks": 85,
+    "publishedChapters": 520,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 66,
+    "bodySemanticReviewedBooks": 67,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -5686,6 +5686,75 @@
             "怎样用业务错例和高峰负载决定四位模型的放行范围？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-07_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-08_general-knowledge",
+      "workId": "work-75625b0e12c9fb585288e673",
+      "version": 1,
+      "title": "同一輪月亮，為什麼各港口的漲退潮不同",
+      "subtitle": null,
+      "description": "听完能根据引潮力、海盆响应和测站记录，解释两个港口为何涨潮时间和潮差不同，并读懂预报水位与实测水位的差。",
+      "date": "2026-12-08",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch01",
+          "title": "月亮拉着整颗地球，为什么背面也有潮",
+          "textSha256": "e4627d7b545211b494a3a6be517f2ce2e1891d37e2e4e49c2b11a2b614748376",
+          "coreQuestions": [
+            "减去地心受到的月球引力后，近月面与远月面的相对加速度方向如何？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-08_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch02",
+          "title": "每天两次涨潮，为什么有的港口只有一次",
+          "textSha256": "3045778aaa93a70293f1ddec36861b22fdfef8b4cdca8fc41cab36a890c07edc",
+          "coreQuestions": [
+            "怎样从连续数日的水位起落分辨全日潮、半日潮和混合潮？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-08_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch03",
+          "title": "新月和满月，为什么都能带来大潮",
+          "textSha256": "30ce2cf304a9ef62f6d89bad76f83bab0b8fa94d0f0cf5ebf4d7dc71d77a6d47",
+          "coreQuestions": [
+            "太阳和月球引起的周期变化如何叠加，又为什么不能由月相报出某港的最高水位？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-08_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch04",
+          "title": "海水进到海湾，为什么有的湾放大潮差",
+          "textSha256": "2e4f3c759ddc550d8c87ab42df22f536a360425f739938eafb532343aa0904a6",
+          "coreQuestions": [
+            "海湾的固有周期、入口和摩擦怎样放大或减弱同一外海潮波？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-08_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch05",
+          "title": "只靠一支水位尺，怎样推算下个月的潮时",
+          "textSha256": "2c3744de4627f4dd2fbf2351196e627e07929998907e70b140ae5147b05c1ff4",
+          "coreQuestions": [
+            "怎样用测站自己的分潮振幅与迟角合成某时的天文潮位？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-08_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-08_general-knowledge_ch06",
+          "title": "潮表说水该退了，码头的水为什么还很高",
+          "textSha256": "75212c5c6bd6acadc30e1897e11d8440ac898d610113771eb9c5bf0eb9bb9e82",
+          "coreQuestions": [
+            "怎样在同一时间与基准面下比较观测和预报，并判断哪部分仍待气象证据？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-08_general-knowledge_ch06.md"
         }
       ]
     }
