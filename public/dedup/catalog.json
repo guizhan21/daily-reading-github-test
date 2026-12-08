@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 346,
-  "ledgerSha256": "874f52aced1a8877c4542bd15b1f498e14b9e6450d02a691d3311bdba5b38d00",
+  "revision": 355,
+  "ledgerSha256": "30a1584ada337a3b3cacb21b564db9d0daa509ff9837b78f548174e13ab790cb",
   "coverage": {
-    "publishedBooks": 85,
-    "publishedChapters": 520,
+    "publishedBooks": 87,
+    "publishedChapters": 532,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 67,
+    "bodySemanticReviewedBooks": 69,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -5755,6 +5755,144 @@
             "怎样在同一时间与基准面下比较观测和预报，并判断哪部分仍待气象证据？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-08_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-09_ai-consultant",
+      "workId": "work-42f4878361c4331fb26930b6",
+      "version": 1,
+      "title": "小模型怎麼向大模型學習，什麼時候值得讓它接班",
+      "subtitle": null,
+      "description": "听完能辨别哪些预测信息可以教给小模型，用独立标注、同条件对照与现场成本判断学生模型能否接班。",
+      "date": "2026-12-09",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch01",
+          "title": "同样答对，第二名透露了什么",
+          "textSha256": "5f8c6d94f9a344030a9c122201cf60b3b146536c6d5a4709e517b25d9f45a7cc",
+          "coreQuestions": [
+            "同样预测第一名，保留其余类别的分数能多教给学生什么？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch02",
+          "title": "调高温度后，学生看见了什么",
+          "textSha256": "9ce98df3e1e210c9ad3c31ce31ddf6151de8f022bc7940b19c7e0cb6f409a3f2",
+          "coreQuestions": [
+            "训练时如何用温度改变类别之间的差异，并保留真实标签的约束？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch03",
+          "title": "老师看整张图，学生只看一角会怎样",
+          "textSha256": "c6202241a147a01c9f5f6e13017fb31d37dabf13557d4673f14ffbecf1bd3eef",
+          "coreQuestions": [
+            "老师和学生看见的输入不一致时，怎样区分教错对象与学生能力不足？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch04",
+          "title": "成绩最好的老师，为什么未必最会教",
+          "textSha256": "1dfebd499b9a45b1cbb4427b5f34a6d29287ba8b398d4c837e3aba2ed8f09c89",
+          "coreQuestions": [
+            "怎样分辨教师准确率、学生容量与训练安排对蒸馏效果的影响？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch05",
+          "title": "学生和老师答得一样多，错误也一样吗",
+          "textSha256": "ab5066d2150048f1ad2db4f249412d98d793cbc81d4b07a5ba1392f6088dc468",
+          "coreQuestions": [
+            "怎样用成对结果区分学生学会了任务和学生复制了教师错误？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch06",
+          "title": "省下多少次调用，才收得回教学成本",
+          "textSha256": "ab498e4c12ef9ee4e8288b9d320ad9afc1b17645b189d2dd04dd116aee4f304d",
+          "coreQuestions": [
+            "在同一质量门槛下，哪些训练和部署成本决定是否让学生独立接班？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-09_general-knowledge",
+      "workId": "work-e303d09c330c3c7bd8418e88",
+      "version": 1,
+      "title": "同一塊南極冰裡，冰和氣泡為什麼有兩個年代",
+      "subtitle": null,
+      "description": "听完能分清雪落下和空气封存的时间，解释冰芯里的气体为什么会把一次短暂的变化记录得更平缓。",
+      "date": "2026-12-09",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch01",
+          "title": "一块冰里的空气，什么时候离开天空",
+          "textSha256": "59cfa071a9cc2ac5d8ae115c79233e4eb8c8cf2bdb4e1765b884b4d70ff6e2e8",
+          "coreQuestions": [
+            "雪已经落地，为什么同一深度的空气还可能年轻许多年？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch02",
+          "title": "冰层上的年份，是怎样数出来的",
+          "textSha256": "5c0ecab6350c1999a2a4c622092b783a71255a3119f42925b8813335ffabf05c",
+          "coreQuestions": [
+            "怎样用季节层与独立标志检验按深度排出的冰龄？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch03",
+          "title": "同一深度，空气究竟年轻了多少",
+          "textSha256": "11fffe693c7fd31afb3b1cd63c2c8e8c8b436aa4fafda7f7c08296c5b9746714",
+          "coreQuestions": [
+            "怎样用冰龄与气龄之差解释同一深度的两个年代及其不确定性？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch04",
+          "title": "一阵短促的变化，为什么只剩浅浅的峰",
+          "textSha256": "5a41b610fceb87025ec0f4fda656a34cf61e4577bdc446951a109eaf4798551a",
+          "coreQuestions": [
+            "封闭时不同年龄的空气混在一起，短暂的气体浓度峰会怎样改变？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch05",
+          "title": "两个钻孔里的变化，怎样排在同一条时间线上",
+          "textSha256": "c6cb611d75b1c5340bdd894db56ad12626b99926804d277f5602b21dae607436",
+          "coreQuestions": [
+            "不同冰芯里的哪些线索能对齐气体，哪些只能对齐冰层？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch06",
+          "title": "温度和二氧化碳谁先变，这段冰说得清吗",
+          "textSha256": "6dd7ecd617e0c647ce10f2553c0e5f861d53250ed4e796117f3225a2a2fef2c8",
+          "coreQuestions": [
+            "在怎样的时间误差和空间限制下，才有把握判定两种变化的先后？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_general-knowledge_ch06.md"
         }
       ]
     }

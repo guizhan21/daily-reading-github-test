@@ -6390,6 +6390,154 @@
           "durationSec": 324.127347
         }
       ]
+    },
+    {
+      "bookId": "2026-12-09_ai-consultant",
+      "title": "小模型怎麼向大模型學習，什麼時候值得讓它接班",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-09",
+      "description": "听完能辨别哪些预测信息可以教给小模型，用独立标注、同条件对照与现场成本判断学生模型能否接班。",
+      "version": 1,
+      "cover": "covers/2026-12-09_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-09_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-09-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch01",
+          "title": "同样答对，第二名透露了什么",
+          "markdown": "chapters/2026-12-09_ai-consultant_ch01.md",
+          "textSha256": "5f8c6d94f9a344030a9c122201cf60b3b146536c6d5a4709e517b25d9f45a7cc",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-ai-consultant-v1/2026-12-09_ai-consultant_ch01-fb18433be49d.m4a",
+          "sha256": "fb18433be49d981a7370232bee25378f397270ced5b20713c2a4657f3dc098d8",
+          "bytes": 2902392,
+          "durationSec": 236.843537
+        },
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch02",
+          "title": "调高温度后，学生看见了什么",
+          "markdown": "chapters/2026-12-09_ai-consultant_ch02.md",
+          "textSha256": "9ce98df3e1e210c9ad3c31ce31ddf6151de8f022bc7940b19c7e0cb6f409a3f2",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-ai-consultant-v1/2026-12-09_ai-consultant_ch02-6ffa74dc0253.m4a",
+          "sha256": "6ffa74dc0253102536228b32ef315bbb27267a3efaced7bf390cfe0dc9c96b78",
+          "bytes": 2934164,
+          "durationSec": 239.444172
+        },
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch03",
+          "title": "老师看整张图，学生只看一角会怎样",
+          "markdown": "chapters/2026-12-09_ai-consultant_ch03.md",
+          "textSha256": "c6202241a147a01c9f5f6e13017fb31d37dabf13557d4673f14ffbecf1bd3eef",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-ai-consultant-v1/2026-12-09_ai-consultant_ch03-ecb0586c1e63.m4a",
+          "sha256": "ecb0586c1e6368265a895a6149297cc765d0323db94eab5e3d37d29f80adb0e3",
+          "bytes": 3529908,
+          "durationSec": 288.368617
+        },
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch04",
+          "title": "成绩最好的老师，为什么未必最会教",
+          "markdown": "chapters/2026-12-09_ai-consultant_ch04.md",
+          "textSha256": "1dfebd499b9a45b1cbb4427b5f34a6d29287ba8b398d4c837e3aba2ed8f09c89",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-ai-consultant-v1/2026-12-09_ai-consultant_ch04-7c529a351e54.m4a",
+          "sha256": "7c529a351e5499129ae58cced86402f776c98767d7915c9cc423dfffeb4f2840",
+          "bytes": 2696409,
+          "durationSec": 219.93941
+        },
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch05",
+          "title": "学生和老师答得一样多，错误也一样吗",
+          "markdown": "chapters/2026-12-09_ai-consultant_ch05.md",
+          "textSha256": "ab5066d2150048f1ad2db4f249412d98d793cbc81d4b07a5ba1392f6088dc468",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-ai-consultant-v1/2026-12-09_ai-consultant_ch05-5715afc2a377.m4a",
+          "sha256": "5715afc2a37713782e99cfaa8856332d28415fa9bbfe0119b4bf7ebbedad87c0",
+          "bytes": 4172040,
+          "durationSec": 341.077914
+        },
+        {
+          "chapterId": "2026-12-09_ai-consultant_ch06",
+          "title": "省下多少次调用，才收得回教学成本",
+          "markdown": "chapters/2026-12-09_ai-consultant_ch06.md",
+          "textSha256": "ab498e4c12ef9ee4e8288b9d320ad9afc1b17645b189d2dd04dd116aee4f304d",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-ai-consultant-v1/2026-12-09_ai-consultant_ch06-7e224ffadc4d.m4a",
+          "sha256": "7e224ffadc4db28347eef67ad5e7e7f0c9b187d46c082440ad1a5c3a437b2fe6",
+          "bytes": 2023935,
+          "durationSec": 164.722358
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-09_general-knowledge",
+      "title": "同一塊南極冰裡，冰和氣泡為什麼有兩個年代",
+      "category": "跨領域知識探索",
+      "date": "2026-12-09",
+      "description": "听完能分清雪落下和空气封存的时间，解释冰芯里的气体为什么会把一次短暂的变化记录得更平缓。",
+      "version": 1,
+      "cover": "covers/2026-12-09_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-09_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-09-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch01",
+          "title": "一块冰里的空气，什么时候离开天空",
+          "markdown": "chapters/2026-12-09_general-knowledge_ch01.md",
+          "textSha256": "59cfa071a9cc2ac5d8ae115c79233e4eb8c8cf2bdb4e1765b884b4d70ff6e2e8",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-general-knowledge-v1/2026-12-09_general-knowledge_ch01-665714228a12.m4a",
+          "sha256": "665714228a12c3f090005a89010b3ca09bd2c311e598409920e6d31c8285b3c7",
+          "bytes": 3762394,
+          "durationSec": 307.45542
+        },
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch02",
+          "title": "冰层上的年份，是怎样数出来的",
+          "markdown": "chapters/2026-12-09_general-knowledge_ch02.md",
+          "textSha256": "5c0ecab6350c1999a2a4c622092b783a71255a3119f42925b8813335ffabf05c",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-general-knowledge-v1/2026-12-09_general-knowledge_ch02-57c05f599098.m4a",
+          "sha256": "57c05f59909804fe3fa559ca3fb516b5d58fff0b32b8f3bb215aed2193f2a04a",
+          "bytes": 4980895,
+          "durationSec": 407.486984
+        },
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch03",
+          "title": "同一深度，空气究竟年轻了多少",
+          "markdown": "chapters/2026-12-09_general-knowledge_ch03.md",
+          "textSha256": "11fffe693c7fd31afb3b1cd63c2c8e8c8b436aa4fafda7f7c08296c5b9746714",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-general-knowledge-v1/2026-12-09_general-knowledge_ch03-d7b87681f68a.m4a",
+          "sha256": "d7b87681f68aea8fff920840f0be5a2fecffa8351be409e4ec2f6b2d954281de",
+          "bytes": 3632714,
+          "durationSec": 296.79746
+        },
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch04",
+          "title": "一阵短促的变化，为什么只剩浅浅的峰",
+          "markdown": "chapters/2026-12-09_general-knowledge_ch04.md",
+          "textSha256": "5a41b610fceb87025ec0f4fda656a34cf61e4577bdc446951a109eaf4798551a",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-general-knowledge-v1/2026-12-09_general-knowledge_ch04-70b92698fe34.m4a",
+          "sha256": "70b92698fe34545d784ff3852b7cf840bf955bfc44ebeab92b0036ff5ba609fe",
+          "bytes": 3112517,
+          "durationSec": 254.095964
+        },
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch05",
+          "title": "两个钻孔里的变化，怎样排在同一条时间线上",
+          "markdown": "chapters/2026-12-09_general-knowledge_ch05.md",
+          "textSha256": "c6cb611d75b1c5340bdd894db56ad12626b99926804d277f5602b21dae607436",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-general-knowledge-v1/2026-12-09_general-knowledge_ch05-526b1d786ee2.m4a",
+          "sha256": "526b1d786ee29a41db848682eaef9091790ee0a29f4c0a21cd04927df1631496",
+          "bytes": 3842240,
+          "durationSec": 314.003447
+        },
+        {
+          "chapterId": "2026-12-09_general-knowledge_ch06",
+          "title": "温度和二氧化碳谁先变，这段冰说得清吗",
+          "markdown": "chapters/2026-12-09_general-knowledge_ch06.md",
+          "textSha256": "6dd7ecd617e0c647ce10f2553c0e5f861d53250ed4e796117f3225a2a2fef2c8",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-09-general-knowledge-v1/2026-12-09_general-knowledge_ch06-ff7345740ae6.m4a",
+          "sha256": "ff7345740ae6da1f313659c1dd89798f71f035c803bc9691282bad52ccc67fb2",
+          "bytes": 3584616,
+          "durationSec": 292.850068
+        }
+      ]
     }
   ]
 }
