@@ -3618,6 +3618,98 @@
         }
       ],
       "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
+    },
+    {
+      "bookId": "2026-12-10_ai-consultant",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2026-12-09T17:19:33.934Z",
+      "basis": "User authorized the two December 10 books for publication after acceptance. Codex-authored 2026-12-10 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and exact chapter-owned NotebookLM output.",
+      "coverSha256": "72cb1694ccb88442ecaf8ff667cf0a0e811bbf40445ebfe98d4736be7553c218",
+      "chapters": [
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch01",
+          "textSha256": "8b03be2b25df3336d033aafa1e3a2f298f44319a9af90ad8f43f37e778ead4ee",
+          "audioSha256": "12775c05f1fb5aa6cfbfc2c43e793d5e41a4f996598fbd6aee681e64f33b9605"
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch02",
+          "textSha256": "93fb74f7e88050ecad198528d1cfd5b22701a657536c54e722bbe2397df4689b",
+          "audioSha256": "0d11cd198c0d7c7025c05b614bd120f439687f9cb7485212eae35a65593f9779"
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch03",
+          "textSha256": "c908394d0ce434bb178b3401dcbb3468ebcc721b56b5a94808330c6ce6aad078",
+          "audioSha256": "f48abdd73b35e81b0960b52f88e46bb8b55cfaa32c791e7b48316fa5638caeb7"
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch04",
+          "textSha256": "5e1f42a75586f2bc6fd4676aa545a5ee39953a5f503f5dd24371cca3cd74cb09",
+          "audioSha256": "7f2b9915a6e1b84c2aee1111e297bd7f3909c68aa8e94b83b65b10dc15137201"
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch05",
+          "textSha256": "f1ccacb10ef7e324cd6d234619d14dd51b25f3c3d82dee28791b8f9146b1be0c",
+          "audioSha256": "323c6ded6349947468a1c11b1e3dee736d893b0211cd300696c13e9bb56cc61b"
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch06",
+          "textSha256": "2e9ee677cb8c3a00ffa15db6204e9cdc52e80399baf340dc0916f2422bde590d",
+          "audioSha256": "d3a60259ec8ba07dc38a2b61f6a188c069e5c72df34713f816a8ff8efa09eb33"
+        }
+      ],
+      "editorialClarification": {
+        "position": 4,
+        "short": "【第四章音频勘误，约1分27秒】漏掉的50单除以实际需要专用件的100单，叫类内漏选率。条件覆盖率要用命中的50单除以100单。两者互补，本例恰好各为50%。",
+        "detail": "全站共漏了70单，其中50单需要专用件。50除以70回答的是所有漏单里专用件占多少，不能用来估计专用件的漏选风险。"
+      },
+      "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
+    },
+    {
+      "bookId": "2026-12-10_general-knowledge",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2026-12-09T17:19:35.775Z",
+      "basis": "User authorized the two December 10 books for publication after acceptance. Codex-authored 2026-12-10 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and exact chapter-owned NotebookLM output.",
+      "coverSha256": "6b514d25e5d0b2ddf7d0245dcf566d34c00df3ac608f56bc3e1ce46e2a103293",
+      "chapters": [
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch01",
+          "textSha256": "6986117ee8141c8de4a923011b1be0786ca1f744809f512911258d5355a1c860",
+          "audioSha256": "ef00fd7cb857346c61bd6d7b67adac3c25fc2ff2d52d09f9bac0455468d8ed4d"
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch02",
+          "textSha256": "09452787216964da5a421ec2016a056623bc8dd83b8bdeffc1cf28f9cab6bc5e",
+          "audioSha256": "230b68ed1cfcddc5d13cf13db32c36b5333385c3998356aa316142481c7216c4"
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch03",
+          "textSha256": "6633aaf8ddd6069dadc870fe533abf53d514d7c04f722a1b78c2101da536cc34",
+          "audioSha256": "ad691936d42cb4ef7fc48b434f01f18ff5a960db6379c1a872d451a8ba050f51"
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch04",
+          "textSha256": "1fdb7f369d52ea05311e4f4742a187c614385e39602fddec200dc0eb38f72530",
+          "audioSha256": "dc1fc09ac92d67b1480c9bab8155a68457ddf0a61608e8ca388f8d4e1870fff1"
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch05",
+          "textSha256": "475b6770d1a37a4586bf59a27f2063089dc2d79956da297df5e8e62b62677afe",
+          "audioSha256": "b37e98b845a8d943613135cce170cbfcd27e7db04ceae989c7a04a543c537c5f"
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch06",
+          "textSha256": "7eb880813afdbf8faecf82019f0c4a4cb38b1b2c1b82c1248451130928b11c20",
+          "audioSha256": "7a6706dada5a2a34c9311dd244a92883951099c5cb317d823fcb4733c5457665"
+        }
+      ],
+      "editorialClarification": {
+        "position": 6,
+        "short": "【第六章听读提示】音频首尾说的“升了一截”特指升高后暂时走平。仅凭体温高于起点，无法判断热收支是否平衡。",
+        "detail": "甲在第20分钟和第30分钟都比起点高0.6摄氏度。乙从高0.4摄氏度变为高0.6摄氏度，最后十分钟又升了0.2摄氏度。判断趋势还需核对测量、活动和环境条件，短暂平台不能当作个人安全线。"
+      },
+      "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
     }
   ],
   "skipped": []

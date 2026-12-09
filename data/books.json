@@ -6538,6 +6538,154 @@
           "durationSec": 292.850068
         }
       ]
+    },
+    {
+      "bookId": "2026-12-10_ai-consultant",
+      "title": "AI 分類該列幾個候選，才不容易漏掉正解",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-10",
+      "description": "听完能用留出的已知答案确定入选门槛，分清整批覆盖和少数类别的漏选，并核算把名单截短的代价。 【第四章音频勘误，约1分27秒】漏掉的50单除以实际需要专用件的100单，叫类内漏选率。条件覆盖率要用命中的50单除以100单。两者互补，本例恰好各为50%。",
+      "version": 1,
+      "cover": "covers/2026-12-10_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-10_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-10-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch01",
+          "title": "第一名猜错了，名单还能帮上忙吗",
+          "markdown": "chapters/2026-12-10_ai-consultant_ch01.md",
+          "textSha256": "8b03be2b25df3336d033aafa1e3a2f298f44319a9af90ad8f43f37e778ead4ee",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-ai-consultant-v1/2026-12-10_ai-consultant_ch01-12775c05f1fb.m4a",
+          "sha256": "12775c05f1fb5aa6cfbfc2c43e793d5e41a4f996598fbd6aee681e64f33b9605",
+          "bytes": 2998912,
+          "durationSec": 244.761542
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch02",
+          "title": "留多少个已知答案，门槛才算得出来",
+          "markdown": "chapters/2026-12-10_ai-consultant_ch02.md",
+          "textSha256": "93fb74f7e88050ecad198528d1cfd5b22701a657536c54e722bbe2397df4689b",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-ai-consultant-v1/2026-12-10_ai-consultant_ch02-0d11cd198c0d.m4a",
+          "sha256": "0d11cd198c0d7c7025c05b614bd120f439687f9cb7485212eae35a65593f9779",
+          "bytes": 3852122,
+          "durationSec": 314.816145
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch03",
+          "title": "同一个门槛，怎么会有空名单和长名单",
+          "markdown": "chapters/2026-12-10_ai-consultant_ch03.md",
+          "textSha256": "c908394d0ce434bb178b3401dcbb3468ebcc721b56b5a94808330c6ce6aad078",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-ai-consultant-v1/2026-12-10_ai-consultant_ch03-f48abdd73b35.m4a",
+          "sha256": "f48abdd73b35e81b0960b52f88e46bb8b55cfaa32c791e7b48316fa5638caeb7",
+          "bytes": 3604998,
+          "durationSec": 294.521905
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch04",
+          "title": "整批够九成，哪一类还在漏",
+          "markdown": "chapters/2026-12-10_ai-consultant_ch04.md",
+          "textSha256": "5e1f42a75586f2bc6fd4676aa545a5ee39953a5f503f5dd24371cca3cd74cb09",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-ai-consultant-v1/2026-12-10_ai-consultant_ch04-7f2b9915a6e1.m4a",
+          "sha256": "7f2b9915a6e1b84c2aee1111e297bd7f3909c68aa8e94b83b65b10dc15137201",
+          "bytes": 2763228,
+          "durationSec": 225.41932
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch05",
+          "title": "屏幕只放两项，多出来的怎么办",
+          "markdown": "chapters/2026-12-10_ai-consultant_ch05.md",
+          "textSha256": "f1ccacb10ef7e324cd6d234619d14dd51b25f3c3d82dee28791b8f9146b1be0c",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-ai-consultant-v1/2026-12-10_ai-consultant_ch05-323c6ded6349.m4a",
+          "sha256": "323c6ded6349947468a1c11b1e3dee736d893b0211cd300696c13e9bb56cc61b",
+          "bytes": 3482851,
+          "durationSec": 284.490884
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch06",
+          "title": "换了一家门店，旧名单还能照用吗",
+          "markdown": "chapters/2026-12-10_ai-consultant_ch06.md",
+          "textSha256": "2e9ee677cb8c3a00ffa15db6204e9cdc52e80399baf340dc0916f2422bde590d",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-ai-consultant-v1/2026-12-10_ai-consultant_ch06-d3a60259ec8b.m4a",
+          "sha256": "d3a60259ec8ba07dc38a2b61f6a188c069e5c72df34713f816a8ff8efa09eb33",
+          "bytes": 2973652,
+          "durationSec": 242.694966
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-10_general-knowledge",
+      "title": "汗流得更多，身體為什麼還是熱",
+      "category": "跨領域知識探索",
+      "date": "2026-12-10",
+      "description": "听完能从肌肉产热、皮肤传热和汗液蒸发解释，为什么衣服湿透了，体温还可能继续升高。 【第六章听读提示】音频首尾说的“升了一截”特指升高后暂时走平。仅凭体温高于起点，无法判断热收支是否平衡。",
+      "version": 1,
+      "cover": "covers/2026-12-10_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-10_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-10-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch01",
+          "title": "人没挪地方，踩车的热从哪儿来",
+          "markdown": "chapters/2026-12-10_general-knowledge_ch01.md",
+          "textSha256": "6986117ee8141c8de4a923011b1be0786ca1f744809f512911258d5355a1c860",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-general-knowledge-v1/2026-12-10_general-knowledge_ch01-ef00fd7cb857.m4a",
+          "sha256": "ef00fd7cb857346c61bd6d7b67adac3c25fc2ff2d52d09f9bac0455468d8ed4d",
+          "bytes": 3556359,
+          "durationSec": 290.528073
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch02",
+          "title": "热到了皮肤，接下来往哪儿走",
+          "markdown": "chapters/2026-12-10_general-knowledge_ch02.md",
+          "textSha256": "09452787216964da5a421ec2016a056623bc8dd83b8bdeffc1cf28f9cab6bc5e",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-general-knowledge-v1/2026-12-10_general-knowledge_ch02-230b68ed1cfc.m4a",
+          "sha256": "230b68ed1cfcddc5d13cf13db32c36b5333385c3998356aa316142481c7216c4",
+          "bytes": 3340060,
+          "durationSec": 272.764807
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch03",
+          "title": "一身汗里，有多少真的带走了热",
+          "markdown": "chapters/2026-12-10_general-knowledge_ch03.md",
+          "textSha256": "6633aaf8ddd6069dadc870fe533abf53d514d7c04f722a1b78c2101da536cc34",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-general-knowledge-v1/2026-12-10_general-knowledge_ch03-ad691936d42c.m4a",
+          "sha256": "ad691936d42cb4ef7fc48b434f01f18ff5a960db6379c1a872d451a8ba050f51",
+          "bytes": 3586544,
+          "durationSec": 293.012608
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch04",
+          "title": "气温没变，为什么越来越闷",
+          "markdown": "chapters/2026-12-10_general-knowledge_ch04.md",
+          "textSha256": "1fdb7f369d52ea05311e4f4742a187c614385e39602fddec200dc0eb38f72530",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-general-knowledge-v1/2026-12-10_general-knowledge_ch04-dc1fc09ac92d.m4a",
+          "sha256": "dc1fc09ac92d67b1480c9bab8155a68457ddf0a61608e8ca388f8d4e1870fff1",
+          "bytes": 3381494,
+          "durationSec": 276.178141
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch05",
+          "title": "同一阵风，为什么有时反而送来热量",
+          "markdown": "chapters/2026-12-10_general-knowledge_ch05.md",
+          "textSha256": "475b6770d1a37a4586bf59a27f2063089dc2d79956da297df5e8e62b62677afe",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-general-knowledge-v1/2026-12-10_general-knowledge_ch05-b37e98b845a8.m4a",
+          "sha256": "b37e98b845a8d943613135cce170cbfcd27e7db04ceae989c7a04a543c537c5f",
+          "bytes": 3687880,
+          "durationSec": 301.325351
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch06",
+          "title": "体温升了一截和一直往上走，差在哪儿",
+          "markdown": "chapters/2026-12-10_general-knowledge_ch06.md",
+          "textSha256": "7eb880813afdbf8faecf82019f0c4a4cb38b1b2c1b82c1248451130928b11c20",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-10-general-knowledge-v1/2026-12-10_general-knowledge_ch06-7a6706dada5a.m4a",
+          "sha256": "7a6706dada5a2a34c9311dd244a92883951099c5cb317d823fcb4733c5457665",
+          "bytes": 2725654,
+          "durationSec": 222.331066
+        }
+      ]
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 355,
-  "ledgerSha256": "30a1584ada337a3b3cacb21b564db9d0daa509ff9837b78f548174e13ab790cb",
+  "revision": 364,
+  "ledgerSha256": "d566af9b7c004e2084f24ab75beaeb210eb2b4ebffcc398605c387911f241759",
   "coverage": {
-    "publishedBooks": 87,
-    "publishedChapters": 532,
+    "publishedBooks": 89,
+    "publishedChapters": 544,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 69,
+    "bodySemanticReviewedBooks": 71,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -5893,6 +5893,144 @@
             "在怎样的时间误差和空间限制下，才有把握判定两种变化的先后？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-09_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-10_ai-consultant",
+      "workId": "work-efe00ff650970764ac75fc99",
+      "version": 1,
+      "title": "AI 分類該列幾個候選，才不容易漏掉正解",
+      "subtitle": null,
+      "description": "听完能用留出的已知答案确定入选门槛，分清整批覆盖和少数类别的漏选，并核算把名单截短的代价。",
+      "date": "2026-12-10",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch01",
+          "title": "第一名猜错了，名单还能帮上忙吗",
+          "textSha256": "8b03be2b25df3336d033aafa1e3a2f298f44319a9af90ad8f43f37e778ead4ee",
+          "coreQuestions": [
+            "怎样分开第一名的准确率、候选覆盖率和人的最终正确率？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch02",
+          "title": "留多少个已知答案，门槛才算得出来",
+          "textSha256": "93fb74f7e88050ecad198528d1cfd5b22701a657536c54e722bbe2397df4689b",
+          "coreQuestions": [
+            "如何用留出的真实类别分数和有限样本的名次确定入选线？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch03",
+          "title": "同一个门槛，怎么会有空名单和长名单",
+          "textSha256": "c908394d0ce434bb178b3401dcbb3468ebcc721b56b5a94808330c6ce6aad078",
+          "coreQuestions": [
+            "同一条入选线为什么会留下不同数量的类别，空集如何处理？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch04",
+          "title": "整批够九成，哪一类还在漏",
+          "textSha256": "5e1f42a75586f2bc6fd4676aa545a5ee39953a5f503f5dd24371cca3cd74cb09",
+          "coreQuestions": [
+            "怎样识别总体覆盖掩盖的类内漏选，并判断按类校准的代价？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch05",
+          "title": "屏幕只放两项，多出来的怎么办",
+          "textSha256": "f1ccacb10ef7e324cd6d234619d14dd51b25f3c3d82dee28791b8f9146b1be0c",
+          "coreQuestions": [
+            "怎样比较硬截断、调节长尾和完整转交对漏选及工时的影响？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-10_ai-consultant_ch06",
+          "title": "换了一家门店，旧名单还能照用吗",
+          "textSha256": "2e9ee677cb8c3a00ffa15db6204e9cdc52e80399baf340dc0916f2422bde590d",
+          "coreQuestions": [
+            "输入、类别或人机分工改变后，哪些保证需要重新验证？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-10_general-knowledge",
+      "workId": "work-39e31cb707c6a258d0284513",
+      "version": 1,
+      "title": "汗流得更多，身體為什麼還是熱",
+      "subtitle": null,
+      "description": "听完能从肌肉产热、皮肤传热和汗液蒸发解释，为什么衣服湿透了，体温还可能继续升高。",
+      "date": "2026-12-10",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch01",
+          "title": "人没挪地方，踩车的热从哪儿来",
+          "textSha256": "6986117ee8141c8de4a923011b1be0786ca1f744809f512911258d5355a1c860",
+          "coreQuestions": [
+            "怎样从消耗的能量和对外做的功认出身体的产热？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch02",
+          "title": "热到了皮肤，接下来往哪儿走",
+          "textSha256": "09452787216964da5a421ec2016a056623bc8dd83b8bdeffc1cf28f9cab6bc5e",
+          "coreQuestions": [
+            "怎样区分热从体内移到皮肤和热跨过皮肤离开人体？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch03",
+          "title": "一身汗里，有多少真的带走了热",
+          "textSha256": "6633aaf8ddd6069dadc870fe533abf53d514d7c04f722a1b78c2101da536cc34",
+          "coreQuestions": [
+            "为什么出汗量和蒸发散热量不成固定比例？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch04",
+          "title": "气温没变，为什么越来越闷",
+          "textSha256": "1fdb7f369d52ea05311e4f4742a187c614385e39602fddec200dc0eb38f72530",
+          "coreQuestions": [
+            "空气里的水汽和皮肤附近的条件怎样限制蒸发？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch05",
+          "title": "同一阵风，为什么有时反而送来热量",
+          "textSha256": "475b6770d1a37a4586bf59a27f2063089dc2d79956da297df5e8e62b62677afe",
+          "coreQuestions": [
+            "气流同时改变对流与蒸发，怎样判断两者的合计方向？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-10_general-knowledge_ch06",
+          "title": "体温升了一截和一直往上走，差在哪儿",
+          "textSha256": "7eb880813afdbf8faecf82019f0c4a4cb38b1b2c1b82c1248451130928b11c20",
+          "coreQuestions": [
+            "在持续活动中，什么证据能区分达到新平衡和继续蓄热？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_general-knowledge_ch06.md"
         }
       ]
     }
