@@ -3710,6 +3710,98 @@
         "detail": "甲在第20分钟和第30分钟都比起点高0.6摄氏度。乙从高0.4摄氏度变为高0.6摄氏度，最后十分钟又升了0.2摄氏度。判断趋势还需核对测量、活动和环境条件，短暂平台不能当作个人安全线。"
       },
       "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
+    },
+    {
+      "bookId": "2026-12-11_ai-consultant",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2026-12-10T17:29:33.919Z",
+      "basis": "User authorized the two December 11 books for publication after acceptance. Codex-authored 2026-12-11 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and exact chapter-owned NotebookLM output.",
+      "coverSha256": "7f1a7db3e63b94038c2b5f90e62794c4a2cf9da929caa371aef59b868dc2efd0",
+      "chapters": [
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch01",
+          "textSha256": "c0ec25a90489e9bb6ff9bc3fcaca2e2735d0d6ca55c9b53c5ddab8e652664209",
+          "audioSha256": "e2c84db967509a2f17e9955f3400f7c634e5ee7111784495f176201bbfa7a7f3"
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch02",
+          "textSha256": "752b547d1e87278f83914420b6fb4c40bcfe5c596e7f5cd4cff68cd1dd2c51a8",
+          "audioSha256": "80c9a7323f84bcbe49e639e4007296c8a665644f47fd7f56f43303202c954d98"
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch03",
+          "textSha256": "61dbbdb086ef403242baf6f2f838a53a73898e202a8f5a538e41be3fa5d52f5b",
+          "audioSha256": "b95a3852d427eb17609689fbe14e4ba48707b01239ad19596cbe9b669444dab4"
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch04",
+          "textSha256": "c422f5187674898e388307f25b2b62910356353efa58a0f6cd50057ce52dee00",
+          "audioSha256": "abe24682ac77e65d85595ee2c4f0037e818e43cfc0526f6abd51218f85494a68"
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch05",
+          "textSha256": "314c6d883f9cbbd122a84bfb2b8bff3daedc8e4420b22c85e501e287dfd71ee5",
+          "audioSha256": "da0366ec20335d0752fd119de1010ec26939302ff6d0808176d5c0bf966d470d"
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch06",
+          "textSha256": "9a891bf422d0e4263a17bbebd3f1c42d09c94643c15bcea6954e9459e3d352a1",
+          "audioSha256": "c7daeaaacb25f0e419085f948c729c300338e424c6b1ea9454925b145b419cc2"
+        }
+      ],
+      "editorialClarification": {
+        "position": 5,
+        "short": "【第五章听读提示】“给原本会买的二十人打折”是算账时的比喻。两套方案的总数只能告诉我们相差多少，无法认出哪些人原价也会买。",
+        "detail": "每百个账户，维持原价预计有二十笔订单，每笔贡献六十元。自动抵扣后预计有三十笔，每笔贡献四十元。两边都是一千二百元，再扣一百元发送费，发券方案少留一百元。"
+      },
+      "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
+    },
+    {
+      "bookId": "2026-12-11_general-knowledge",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2026-12-10T17:29:35.955Z",
+      "basis": "User authorized the two December 11 books for publication after acceptance. Codex-authored 2026-12-11 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and exact chapter-owned NotebookLM output.",
+      "coverSha256": "dcc9da70b159c7bfd342c4b66118516c516aa357abef7d08c5a5227e00f160e1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch01",
+          "textSha256": "347f4d954d9d0f32d1623a6063b0f2c945e17c3fc16cc8c6ee6dcac6198cb53c",
+          "audioSha256": "592b4947077e4636c5718bb163e1588f88e3e83a87f44a461276d909d8ca5e68"
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch02",
+          "textSha256": "d1f6315262c341ff255a349792fb62668f742d2efdfa39054d43bce0b5c0f886",
+          "audioSha256": "c6065f2054cb847b7590738dcdb6fdbff3643fb2a57549699b47288abf866bbd"
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch03",
+          "textSha256": "ee6f7313ef2edea65e0aed5eb1848e3f7281b22fb85e56be28948e4278d9cce2",
+          "audioSha256": "45a1685911710c3a31be9d4a6e18207e78ddeedb57ee1c006d623b8939d07faf"
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch04",
+          "textSha256": "68def8a7fa8e89508d7fe1f691504245cbcc8b36e98a8265135eec4c231ad29a",
+          "audioSha256": "f399e76a9685b643d88d620839164731fea41ec52c6d22afcc039ff49a9ea70c"
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch05",
+          "textSha256": "21c41756d369558207c7ac5b832894f97f36783975db1edf71d94fe6221c634c",
+          "audioSha256": "45b9e50acea024ece8d56012a1a76dbb39b2029a37c25a7fdf8622697e9e3a3f"
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch06",
+          "textSha256": "eab91f1c3a567955d8610e17bcf9596577a76d0aec488df61e36d358360e7158",
+          "audioSha256": "5bc8ba3404e43b30c6075b477f97d89c2431d9beb9921fe73d14f4e659d27d66"
+        }
+      ],
+      "editorialClarification": {
+        "position": 4,
+        "short": "【第四章听读提示】耳朵听“巴”、眼睛看“嘎”时，约四成回答是“搭”，约五成七回答是“巴”。这里数的是回答次数。",
+        "detail": "把搭配反过来，耳朵听“嘎”、眼睛看“巴”，约九成六的回答跟着声音选了“嘎”。这些汉字只标近似读音，比例对应研究中的特定材料与回答选项。"
+      },
+      "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
     }
   ],
   "skipped": []

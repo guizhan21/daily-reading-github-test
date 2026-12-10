@@ -6686,6 +6686,154 @@
           "durationSec": 222.331066
         }
       ]
+    },
+    {
+      "bookId": "2026-12-11_ai-consultant",
+      "title": "用 AI 發優惠券，怎麼找出會因此多買的人",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-11",
+      "description": "最可能购买的人，可能原价也会买。听完能用随机分组的数据估计发券多带来几笔订单，扣掉折扣，再用另一批顾客检验 AI 名单。 【第五章听读提示】“给原本会买的二十人打折”是算账时的比喻。两套方案的总数只能告诉我们相差多少，无法认出哪些人原价也会买。",
+      "version": 1,
+      "cover": "covers/2026-12-11_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-11_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-11-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch01",
+          "title": "最可能买的人，为什么未必该先拿券",
+          "markdown": "chapters/2026-12-11_ai-consultant_ch01.md",
+          "textSha256": "c0ec25a90489e9bb6ff9bc3fcaca2e2735d0d6ca55c9b53c5ddab8e652664209",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-ai-consultant-v1/2026-12-11_ai-consultant_ch01-e2c84db96750.m4a",
+          "sha256": "e2c84db967509a2f17e9955f3400f7c634e5ee7111784495f176201bbfa7a7f3",
+          "bytes": 3320121,
+          "durationSec": 271.13941
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch02",
+          "title": "有券和没券的两组人，怎么比才公平",
+          "markdown": "chapters/2026-12-11_ai-consultant_ch02.md",
+          "textSha256": "752b547d1e87278f83914420b6fb4c40bcfe5c596e7f5cd4cff68cd1dd2c51a8",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-ai-consultant-v1/2026-12-11_ai-consultant_ch02-80c9a7323f84.m4a",
+          "sha256": "80c9a7323f84bcbe49e639e4007296c8a665644f47fd7f56f43303202c954d98",
+          "bytes": 2727592,
+          "durationSec": 222.493605
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch03",
+          "title": "同一个人只能看见一种结果，模型怎么学",
+          "markdown": "chapters/2026-12-11_ai-consultant_ch03.md",
+          "textSha256": "61dbbdb086ef403242baf6f2f838a53a73898e202a8f5a538e41be3fa5d52f5b",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-ai-consultant-v1/2026-12-11_ai-consultant_ch03-b95a3852d427.m4a",
+          "sha256": "b95a3852d427eb17609689fbe14e4ba48707b01239ad19596cbe9b669444dab4",
+          "bytes": 3617658,
+          "durationSec": 295.566803
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch04",
+          "title": "模型挑出的高增量人群，换批人还准吗",
+          "markdown": "chapters/2026-12-11_ai-consultant_ch04.md",
+          "textSha256": "c422f5187674898e388307f25b2b62910356353efa58a0f6cd50057ce52dee00",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-ai-consultant-v1/2026-12-11_ai-consultant_ch04-abe24682ac77.m4a",
+          "sha256": "abe24682ac77e65d85595ee2c4f0037e818e43cfc0526f6abd51218f85494a68",
+          "bytes": 3985620,
+          "durationSec": 325.775964
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch05",
+          "title": "多卖了几单，怎么反倒少赚了钱",
+          "markdown": "chapters/2026-12-11_ai-consultant_ch05.md",
+          "textSha256": "314c6d883f9cbbd122a84bfb2b8bff3daedc8e4420b22c85e501e287dfd71ee5",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-ai-consultant-v1/2026-12-11_ai-consultant_ch05-da0366ec2033.m4a",
+          "sha256": "da0366ec20335d0752fd119de1010ec26939302ff6d0808176d5c0bf966d470d",
+          "bytes": 3731206,
+          "durationSec": 304.878005
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch06",
+          "title": "换个场景，怎么验证整份名单值得用",
+          "markdown": "chapters/2026-12-11_ai-consultant_ch06.md",
+          "textSha256": "9a891bf422d0e4263a17bbebd3f1c42d09c94643c15bcea6954e9459e3d352a1",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-ai-consultant-v1/2026-12-11_ai-consultant_ch06-c7daeaaacb25.m4a",
+          "sha256": "c7daeaaacb25f0e419085f948c729c300338e424c6b1ea9454925b145b419cc2",
+          "bytes": 3356988,
+          "durationSec": 274.158005
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-11_general-knowledge",
+      "title": "看見嘴形，為什麼能在吵雜中聽懂說話",
+      "category": "跨領域知識探索",
+      "date": "2026-12-11",
+      "description": "同一句话，隔着玻璃看见嘴动，竟能多听清几个字。听完能分清嘴形提供的发音和时间线索，解释声画冲突时的错听，也能判断一种错觉能否预测日常听懂多少。 【第四章听读提示】耳朵听“巴”、眼睛看“嘎”时，约四成回答是“搭”，约五成七回答是“巴”。这里数的是回答次数。",
+      "version": 1,
+      "cover": "covers/2026-12-11_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-11_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-11-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch01",
+          "title": "声音没变，看见脸为什么多听懂几个字",
+          "markdown": "chapters/2026-12-11_general-knowledge_ch01.md",
+          "textSha256": "347f4d954d9d0f32d1623a6063b0f2c945e17c3fc16cc8c6ee6dcac6198cb53c",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-general-knowledge-v1/2026-12-11_general-knowledge_ch01-592b4947077e.m4a",
+          "sha256": "592b4947077e4636c5718bb163e1588f88e3e83a87f44a461276d909d8ca5e68",
+          "bytes": 4400246,
+          "durationSec": 359.816417
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch02",
+          "title": "看得见双唇合上，为什么还猜不准那个音",
+          "markdown": "chapters/2026-12-11_general-knowledge_ch02.md",
+          "textSha256": "d1f6315262c341ff255a349792fb62668f742d2efdfa39054d43bce0b5c0f886",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-general-knowledge-v1/2026-12-11_general-knowledge_ch02-c6065f2054cb.m4a",
+          "sha256": "c6065f2054cb847b7590738dcdb6fdbff3643fb2a57549699b47288abf866bbd",
+          "bytes": 2752480,
+          "durationSec": 224.536961
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch03",
+          "title": "嘴先动了一下，听的人提前知道了什么",
+          "markdown": "chapters/2026-12-11_general-knowledge_ch03.md",
+          "textSha256": "ee6f7313ef2edea65e0aed5eb1848e3f7281b22fb85e56be28948e4278d9cce2",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-general-knowledge-v1/2026-12-11_general-knowledge_ch03-45a168591171.m4a",
+          "sha256": "45a1685911710c3a31be9d4a6e18207e78ddeedb57ee1c006d623b8939d07faf",
+          "bytes": 2543469,
+          "durationSec": 207.377415
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch04",
+          "title": "配上另一张嘴，为什么会听出第三个音",
+          "markdown": "chapters/2026-12-11_general-knowledge_ch04.md",
+          "textSha256": "68def8a7fa8e89508d7fe1f691504245cbcc8b36e98a8265135eec4c231ad29a",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-general-knowledge-v1/2026-12-11_general-knowledge_ch04-f399e76a9685.m4a",
+          "sha256": "f399e76a9685b643d88d620839164731fea41ec52c6d22afcc039ff49a9ea70c",
+          "bytes": 3567595,
+          "durationSec": 291.456871
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch05",
+          "title": "画面慢了一点，耳朵还会听眼睛的吗",
+          "markdown": "chapters/2026-12-11_general-knowledge_ch05.md",
+          "textSha256": "21c41756d369558207c7ac5b832894f97f36783975db1edf71d94fe6221c634c",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-general-knowledge-v1/2026-12-11_general-knowledge_ch05-45b9e50acea0.m4a",
+          "sha256": "45b9e50acea024ece8d56012a1a76dbb39b2029a37c25a7fdf8622697e9e3a3f",
+          "bytes": 2690620,
+          "durationSec": 219.451791
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch06",
+          "title": "容易听出错觉的人，在嘈杂中更会听吗",
+          "markdown": "chapters/2026-12-11_general-knowledge_ch06.md",
+          "textSha256": "eab91f1c3a567955d8610e17bcf9596577a76d0aec488df61e36d358360e7158",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-11-general-knowledge-v1/2026-12-11_general-knowledge_ch06-5bc8ba3404e4.m4a",
+          "sha256": "5bc8ba3404e43b30c6075b477f97d89c2431d9beb9921fe73d14f4e659d27d66",
+          "bytes": 2787152,
+          "durationSec": 227.369796
+        }
+      ]
     }
   ]
 }

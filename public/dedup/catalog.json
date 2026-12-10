@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 364,
-  "ledgerSha256": "d566af9b7c004e2084f24ab75beaeb210eb2b4ebffcc398605c387911f241759",
+  "revision": 373,
+  "ledgerSha256": "8f14cfa663759e0901fe5ccbfd0ec7dffa628499f106e7e505b499f04275ee8d",
   "coverage": {
-    "publishedBooks": 89,
-    "publishedChapters": 544,
+    "publishedBooks": 91,
+    "publishedChapters": 556,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 71,
+    "bodySemanticReviewedBooks": 73,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -5902,7 +5902,7 @@
       "version": 1,
       "title": "AI 分類該列幾個候選，才不容易漏掉正解",
       "subtitle": null,
-      "description": "听完能用留出的已知答案确定入选门槛，分清整批覆盖和少数类别的漏选，并核算把名单截短的代价。",
+      "description": "听完能用留出的已知答案确定入选门槛，分清整批覆盖和少数类别的漏选，并核算把名单截短的代价。 【第四章音频勘误，约1分27秒】漏掉的50单除以实际需要专用件的100单，叫类内漏选率。条件覆盖率要用命中的50单除以100单。两者互补，本例恰好各为50%。",
       "date": "2026-12-10",
       "series": "AI 講師與顧問專業養成",
       "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
@@ -5971,7 +5971,7 @@
       "version": 1,
       "title": "汗流得更多，身體為什麼還是熱",
       "subtitle": null,
-      "description": "听完能从肌肉产热、皮肤传热和汗液蒸发解释，为什么衣服湿透了，体温还可能继续升高。",
+      "description": "听完能从肌肉产热、皮肤传热和汗液蒸发解释，为什么衣服湿透了，体温还可能继续升高。 【第六章听读提示】音频首尾说的“升了一截”特指升高后暂时走平。仅凭体温高于起点，无法判断热收支是否平衡。",
       "date": "2026-12-10",
       "series": "跨領域知識探索",
       "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
@@ -6031,6 +6031,144 @@
             "在持续活动中，什么证据能区分达到新平衡和继续蓄热？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-10_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-11_ai-consultant",
+      "workId": "work-9348a03d032ec7acb9a2507c",
+      "version": 1,
+      "title": "用 AI 發優惠券，怎麼找出會因此多買的人",
+      "subtitle": null,
+      "description": "最可能购买的人，可能原价也会买。听完能用随机分组的数据估计发券多带来几笔订单，扣掉折扣，再用另一批顾客检验 AI 名单。",
+      "date": "2026-12-11",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch01",
+          "title": "最可能买的人，为什么未必该先拿券",
+          "textSha256": "c0ec25a90489e9bb6ff9bc3fcaca2e2735d0d6ca55c9b53c5ddab8e652664209",
+          "coreQuestions": [
+            "高购买概率和发券带来的新增购买有什么区别？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch02",
+          "title": "有券和没券的两组人，怎么比才公平",
+          "textSha256": "752b547d1e87278f83914420b6fb4c40bcfe5c596e7f5cd4cff68cd1dd2c51a8",
+          "coreQuestions": [
+            "怎样从随机分配而非实际领券的人估计发券效果？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch03",
+          "title": "同一个人只能看见一种结果，模型怎么学",
+          "textSha256": "61dbbdb086ef403242baf6f2f838a53a73898e202a8f5a538e41be3fa5d52f5b",
+          "coreQuestions": [
+            "看不到同一个人的两种结果，模型怎样估计不同人群的平均增量？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch04",
+          "title": "模型挑出的高增量人群，换批人还准吗",
+          "textSha256": "c422f5187674898e388307f25b2b62910356353efa58a0f6cd50057ce52dee00",
+          "coreQuestions": [
+            "怎样用独立样本检查模型排在前面的人群是否真有更大增量？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch05",
+          "title": "多卖了几单，怎么反倒少赚了钱",
+          "textSha256": "314c6d883f9cbbd122a84bfb2b8bff3daedc8e4420b22c85e501e287dfd71ee5",
+          "coreQuestions": [
+            "怎样把原本就会买的人也拿到的折扣算进有限名额的分配？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-11_ai-consultant_ch06",
+          "title": "换个场景，怎么验证整份名单值得用",
+          "textSha256": "9a891bf422d0e4263a17bbebd3f1c42d09c94643c15bcea6954e9459e3d352a1",
+          "coreQuestions": [
+            "把模型用于续约提醒，怎样用策略试验判断是否值得替换现行做法？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-11_general-knowledge",
+      "workId": "work-ca44c277ad4a3f52798e18b3",
+      "version": 1,
+      "title": "看見嘴形，為什麼能在吵雜中聽懂說話",
+      "subtitle": null,
+      "description": "同一句话，隔着玻璃看见嘴动，竟能多听清几个字。听完能分清嘴形提供的发音和时间线索，解释声画冲突时的错听，也能判断一种错觉能否预测日常听懂多少。",
+      "date": "2026-12-11",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch01",
+          "title": "声音没变，看见脸为什么多听懂几个字",
+          "textSha256": "347f4d954d9d0f32d1623a6063b0f2c945e17c3fc16cc8c6ee6dcac6198cb53c",
+          "coreQuestions": [
+            "怎样区分看脸带来的听懂增益与单靠猜题的好处？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch02",
+          "title": "看得见双唇合上，为什么还猜不准那个音",
+          "textSha256": "d1f6315262c341ff255a349792fb62668f742d2efdfa39054d43bce0b5c0f886",
+          "coreQuestions": [
+            "嘴形怎样缩小候选读音，却常常不能单独定音？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch03",
+          "title": "嘴先动了一下，听的人提前知道了什么",
+          "textSha256": "ee6f7313ef2edea65e0aed5eb1848e3f7281b22fb85e56be28948e4278d9cce2",
+          "coreQuestions": [
+            "说话动作的先后怎样帮助听者利用稍后到来的声音？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch04",
+          "title": "配上另一张嘴，为什么会听出第三个音",
+          "textSha256": "68def8a7fa8e89508d7fe1f691504245cbcc8b36e98a8265135eec4c231ad29a",
+          "coreQuestions": [
+            "相互矛盾的口型和声音为什么可能合成另一个听感？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch05",
+          "title": "画面慢了一点，耳朵还会听眼睛的吗",
+          "textSha256": "21c41756d369558207c7ac5b832894f97f36783975db1edf71d94fe6221c634c",
+          "coreQuestions": [
+            "觉得声画同步和实际上受到嘴形影响是同一件事吗？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-11_general-knowledge_ch06",
+          "title": "容易听出错觉的人，在嘈杂中更会听吗",
+          "textSha256": "eab91f1c3a567955d8610e17bcf9596577a76d0aec488df61e36d358360e7158",
+          "coreQuestions": [
+            "冲突音节上的错觉能否预测一个人借助画面听懂噪声中句子的能力？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_general-knowledge_ch06.md"
         }
       ]
     }
