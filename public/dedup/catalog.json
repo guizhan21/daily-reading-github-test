@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 373,
-  "ledgerSha256": "8f14cfa663759e0901fe5ccbfd0ec7dffa628499f106e7e505b499f04275ee8d",
+  "revision": 382,
+  "ledgerSha256": "7acac9dec171fb4212b04a562c09ebd238aacbb19dd837f0718854ec8e0a89e4",
   "coverage": {
-    "publishedBooks": 91,
-    "publishedChapters": 556,
+    "publishedBooks": 93,
+    "publishedChapters": 568,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 73,
+    "bodySemanticReviewedBooks": 75,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -6040,7 +6040,7 @@
       "version": 1,
       "title": "用 AI 發優惠券，怎麼找出會因此多買的人",
       "subtitle": null,
-      "description": "最可能购买的人，可能原价也会买。听完能用随机分组的数据估计发券多带来几笔订单，扣掉折扣，再用另一批顾客检验 AI 名单。",
+      "description": "最可能购买的人，可能原价也会买。听完能用随机分组的数据估计发券多带来几笔订单，扣掉折扣，再用另一批顾客检验 AI 名单。 【第五章听读提示】“给原本会买的二十人打折”是算账时的比喻。两套方案的总数只能告诉我们相差多少，无法认出哪些人原价也会买。",
       "date": "2026-12-11",
       "series": "AI 講師與顧問專業養成",
       "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
@@ -6109,7 +6109,7 @@
       "version": 1,
       "title": "看見嘴形，為什麼能在吵雜中聽懂說話",
       "subtitle": null,
-      "description": "同一句话，隔着玻璃看见嘴动，竟能多听清几个字。听完能分清嘴形提供的发音和时间线索，解释声画冲突时的错听，也能判断一种错觉能否预测日常听懂多少。",
+      "description": "同一句话，隔着玻璃看见嘴动，竟能多听清几个字。听完能分清嘴形提供的发音和时间线索，解释声画冲突时的错听，也能判断一种错觉能否预测日常听懂多少。 【第四章听读提示】耳朵听“巴”、眼睛看“嘎”时，约四成回答是“搭”，约五成七回答是“巴”。这里数的是回答次数。",
       "date": "2026-12-11",
       "series": "跨領域知識探索",
       "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
@@ -6169,6 +6169,144 @@
             "冲突音节上的错觉能否预测一个人借助画面听懂噪声中句子的能力？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-11_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-12_ai-consultant",
+      "workId": "work-79e142f18260dd13d63228d8",
+      "version": 1,
+      "title": "同一段意思，AI 為什麼需要不同數量的詞元",
+      "subtitle": null,
+      "description": "听完能对同一份多语业务材料实测词元，算出能放多少、在哪一步截断，再用保留原意的配对任务判断换模型是否值得。",
+      "date": "2026-12-12",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch01",
+          "title": "一句话有多长，模型到底数什么",
+          "textSha256": "a281e2a66f4db5e2c8c87106996592a18385a2bf75606573f532e98049c518dc",
+          "coreQuestions": [
+            "怎样区分字符、字节、词元和模型能接收的长度？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch02",
+          "title": "没见过的词，怎么拼成能处理的小块",
+          "textSha256": "53fc1f18e087c33d3c3e391a3943f14822609d8442ba82921707ee3e14c1d7c5",
+          "coreQuestions": [
+            "词表怎样从重复片段学出组合，新词切开后又丢掉了什么保证？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch03",
+          "title": "同一条消息翻成别的语言，还放得下吗",
+          "textSha256": "3661b2f2fe36d96a53a76e60b9856d95d4f8b3b5664040fdfed85e11eb814ce1",
+          "coreQuestions": [
+            "对齐译文以后怎样量出某种语言的长度代价，并计算可保留的上下文？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch04",
+          "title": "长材料漏了一条，怎样查出在哪里丢的",
+          "textSha256": "17ab72cd3619e16a7ef3cda8ed9ae42aaf384d6b66857adabee2bfb2cf2600f9",
+          "coreQuestions": [
+            "怎样用截断前后的同一条条件区分没送到和送到却没用好？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch05",
+          "title": "数字写法变了，算错能归因于分词吗",
+          "textSha256": "3dbe0298ee3f0f4d1900567e8e37e0dc1f25bd015e9618881ab4890c2c80207e",
+          "coreQuestions": [
+            "怎样用数位分组的对照辨认表示敏感，并保留其他可能的解释？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch06",
+          "title": "两种模型处理同一批材料，怎样算总账",
+          "textSha256": "2d00a906dc1a01cce3b98b3eea52ce31e8199da0dd82b7a546d93195ae4cbc69",
+          "coreQuestions": [
+            "在真实的语言比例、重试与质量约束下，两份报价怎样比较？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-12_general-knowledge",
+      "workId": "work-fd4b009e0f244c0b28a41e26",
+      "version": 1,
+      "title": "一圈木紋是哪一年？樹木年輪怎麼定年",
+      "subtitle": null,
+      "description": "听完能用多棵树的宽窄序列辨认漏轮和假轮，并根据树皮、取样位置与生长环境，判断一根老梁能定到哪一年。",
+      "date": "2026-12-12",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch01",
+          "title": "树干上的深浅交界，为什么不一定过了一年",
+          "textSha256": "e5d8a2bceff8cc9bcc102b183e3c44017efb85cf4f9d666c79b4c4965a5afd75",
+          "coreQuestions": [
+            "木材的一圈边界怎样形成，怎样分辨年内变化和年度交替？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch02",
+          "title": "少了一圈，怎样用旁边的树找回来",
+          "textSha256": "fc913e8bb6fd1688b75ef5e4cf2ed31db1ec915b518939c6d369e3172803f0dc",
+          "coreQuestions": [
+            "同地不同半径的宽窄次序怎样揭露局部缺轮和假轮？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch03",
+          "title": "没有树皮的老木头，怎样接到日历上",
+          "textSha256": "915b36e493552615181f8b10401387b72d942c32f3564ae7dd8bbf452578f508",
+          "coreQuestions": [
+            "无已知年份的样本怎样靠重叠接到带绝对年份的参照？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch04",
+          "title": "老梁最外面的一圈，能当成砍树年份吗",
+          "textSha256": "7d469ecfffc0be8819f37790d1927b6dbefbd22cc51ad325f5d54ceb92f64e81",
+          "coreQuestions": [
+            "有无树皮、边材以及木料再用怎样改变可报告的日期？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch05",
+          "title": "同一年都长得窄，能说那年少雨吗",
+          "textSha256": "a7577fffcb1d85875cf7cec2084791c4e5bb4a60d0b1858574c8800c60adf5d9",
+          "coreQuestions": [
+            "怎样区分年龄、地点和共同天气在轮宽里留下的信号？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch06",
+          "title": "没有合适的参照，日期还能说多准",
+          "textSha256": "d27c56e650420f444ef5db9d323ec933e78e2e193e32a03dbb37974090ff4ad7",
+          "coreQuestions": [
+            "当多个位置都对得上或整组样本边界不清，应给出哪种时间结论？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_general-knowledge_ch06.md"
         }
       ]
     }

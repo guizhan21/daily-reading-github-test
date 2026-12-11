@@ -3802,6 +3802,105 @@
         "detail": "把搭配反过来，耳朵听“嘎”、眼睛看“巴”，约九成六的回答跟着声音选了“嘎”。这些汉字只标近似读音，比例对应研究中的特定材料与回答选项。"
       },
       "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
+    },
+    {
+      "bookId": "2026-12-12_ai-consultant",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2026-12-11T17:07:38.023Z",
+      "basis": "User authorized the two December 12 books for publication after acceptance. Codex-authored 2026-12-12 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and exact chapter-owned NotebookLM output.",
+      "coverSha256": "0efab985c9fed9423a9845061041bdb65027e64aa363c29db6fc768edc30869d",
+      "chapters": [
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch01",
+          "textSha256": "a281e2a66f4db5e2c8c87106996592a18385a2bf75606573f532e98049c518dc",
+          "audioSha256": "dcdb0f47d97228f0490b2e3a6bc465a6054c6f37add2430d6fff43e63826edb2"
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch02",
+          "textSha256": "53fc1f18e087c33d3c3e391a3943f14822609d8442ba82921707ee3e14c1d7c5",
+          "audioSha256": "99b746f61e19296404fd0da74af22a8b5472971fa436b9ff5cfbcc27f6088b01"
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch03",
+          "textSha256": "3661b2f2fe36d96a53a76e60b9856d95d4f8b3b5664040fdfed85e11eb814ce1",
+          "audioSha256": "0ec7e06b76dffbedd73403863685488527ac81ed974c461088fc304a7bb2b90a"
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch04",
+          "textSha256": "17ab72cd3619e16a7ef3cda8ed9ae42aaf384d6b66857adabee2bfb2cf2600f9",
+          "audioSha256": "aaa00c0351ccd7e58e1ed3def5d1781dfa554865a075dc44f461641f2631c01d"
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch05",
+          "textSha256": "3dbe0298ee3f0f4d1900567e8e37e0dc1f25bd015e9618881ab4890c2c80207e",
+          "audioSha256": "4965f5158c74cf11d561f9a6cec998109f40e6ed96e353d120d038c477ec352d"
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch06",
+          "textSha256": "2d00a906dc1a01cce3b98b3eea52ce31e8199da0dd82b7a546d93195ae4cbc69",
+          "audioSha256": "20630ea5dbcca1f239daff2a29e5d1790412bb6431f77694d93a4d7a32eb8cab"
+        }
+      ],
+      "editorialClarification": {
+        "position": 1,
+        "short": "【听读提示】第一章的“书”恰好是一个码点，一个看得见的字形也可能由多个码点组成。第五章请区分论文的加法试验与本书的编码测量。",
+        "detail": "第一章约1分10秒，以“书”为例说明计数。像 é 这样的字形可以存成一个码点，也可以存成字母加组合重音。第五章约2分11秒，“离线测量仅测编码”指本书使用两份分词器文件的复算。Singh 和 Strouse 的原研究另有七至九位整数加法的模型答题试验。",
+        "relatedRecordings": [
+          {
+            "chapterId": "2026-12-12_ai-consultant_ch01",
+            "artifactId": "d58e0723-c5be-4f69-aa8e-8542eee533aa",
+            "audioSha256": "dcdb0f47d97228f0490b2e3a6bc465a6054c6f37add2430d6fff43e63826edb2"
+          },
+          {
+            "chapterId": "2026-12-12_ai-consultant_ch05",
+            "artifactId": "c5492b00-5152-4b85-90cc-35fc8cdc0791",
+            "audioSha256": "4965f5158c74cf11d561f9a6cec998109f40e6ed96e353d120d038c477ec352d"
+          }
+        ]
+      },
+      "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
+    },
+    {
+      "bookId": "2026-12-12_general-knowledge",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2026-12-11T17:11:07.662Z",
+      "basis": "User authorized the two December 12 books for publication after acceptance. Codex-authored 2026-12-12 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and exact chapter-owned NotebookLM output.",
+      "coverSha256": "b77119ab48a0b31c410779fd1c4384c2ebb37e113aaedf673284674c7db9d863",
+      "chapters": [
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch01",
+          "textSha256": "e5d8a2bceff8cc9bcc102b183e3c44017efb85cf4f9d666c79b4c4965a5afd75",
+          "audioSha256": "ee458c46099b40ae003573ad6b540900af7eb97892343ef0bd8cf31295941f97"
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch02",
+          "textSha256": "fc913e8bb6fd1688b75ef5e4cf2ed31db1ec915b518939c6d369e3172803f0dc",
+          "audioSha256": "e1cc008381ef4cd5ee7c3fd7df2f74bd92322ea5f38b44f73662357a165aa4db"
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch03",
+          "textSha256": "915b36e493552615181f8b10401387b72d942c32f3564ae7dd8bbf452578f508",
+          "audioSha256": "944f545a5aae71c87ce857dc5d9ad4d3b03ce1aba429ddbf1753b924e26000e1"
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch04",
+          "textSha256": "7d469ecfffc0be8819f37790d1927b6dbefbd22cc51ad325f5d54ceb92f64e81",
+          "audioSha256": "ea0afe3d2b88dc20f14503753425eaa8eefc9d28fdd165f156642e2745c0a416"
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch05",
+          "textSha256": "a7577fffcb1d85875cf7cec2084791c4e5bb4a60d0b1858574c8800c60adf5d9",
+          "audioSha256": "93bfec51ff4367c97b1f4032f547210262ebb9bb87266d7e52a18bb2ab3bf040"
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch06",
+          "textSha256": "d27c56e650420f444ef5db9d323ec933e78e2e193e32a03dbb37974090ff4ad7",
+          "audioSha256": "1bc10c4f1a2ccd9c37b76dde755d243dfaea0e046bea5cfab1b56ea05331b72d"
+        }
+      ],
+      "contentReview": "Paragraph-level source review before generation. The locally decoded full recording and its unprompted Chinese transcript were checked for each chapter. See hash-bound studio-quality.json for findings and listening limits."
     }
   ],
   "skipped": []

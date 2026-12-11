@@ -6834,6 +6834,154 @@
           "durationSec": 227.369796
         }
       ]
+    },
+    {
+      "bookId": "2026-12-12_ai-consultant",
+      "title": "同一段意思，AI 為什麼需要不同數量的詞元",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-12",
+      "description": "听完能对同一份多语业务材料实测词元，算出能放多少、在哪一步截断，再用保留原意的配对任务判断换模型是否值得。 【听读提示】第一章的“书”恰好是一个码点，一个看得见的字形也可能由多个码点组成。第五章请区分论文的加法试验与本书的编码测量。",
+      "version": 1,
+      "cover": "covers/2026-12-12_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-12_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-12-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch01",
+          "title": "一句话有多长，模型到底数什么",
+          "markdown": "chapters/2026-12-12_ai-consultant_ch01.md",
+          "textSha256": "a281e2a66f4db5e2c8c87106996592a18385a2bf75606573f532e98049c518dc",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-ai-consultant-v1/2026-12-12_ai-consultant_ch01-dcdb0f47d972.m4a",
+          "sha256": "dcdb0f47d97228f0490b2e3a6bc465a6054c6f37add2430d6fff43e63826edb2",
+          "bytes": 3913766,
+          "durationSec": 319.878095
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch02",
+          "title": "没见过的词，怎么拼成能处理的小块",
+          "markdown": "chapters/2026-12-12_ai-consultant_ch02.md",
+          "textSha256": "53fc1f18e087c33d3c3e391a3943f14822609d8442ba82921707ee3e14c1d7c5",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-ai-consultant-v1/2026-12-12_ai-consultant_ch02-99b746f61e19.m4a",
+          "sha256": "99b746f61e19296404fd0da74af22a8b5472971fa436b9ff5cfbcc27f6088b01",
+          "bytes": 3633777,
+          "durationSec": 296.89034
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch03",
+          "title": "同一条消息翻成别的语言，还放得下吗",
+          "markdown": "chapters/2026-12-12_ai-consultant_ch03.md",
+          "textSha256": "3661b2f2fe36d96a53a76e60b9856d95d4f8b3b5664040fdfed85e11eb814ce1",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-ai-consultant-v1/2026-12-12_ai-consultant_ch03-0ec7e06b76df.m4a",
+          "sha256": "0ec7e06b76dffbedd73403863685488527ac81ed974c461088fc304a7bb2b90a",
+          "bytes": 3039356,
+          "durationSec": 248.081995
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch04",
+          "title": "长材料漏了一条，怎样查出在哪里丢的",
+          "markdown": "chapters/2026-12-12_ai-consultant_ch04.md",
+          "textSha256": "17ab72cd3619e16a7ef3cda8ed9ae42aaf384d6b66857adabee2bfb2cf2600f9",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-ai-consultant-v1/2026-12-12_ai-consultant_ch04-aaa00c0351cc.m4a",
+          "sha256": "aaa00c0351ccd7e58e1ed3def5d1781dfa554865a075dc44f461641f2631c01d",
+          "bytes": 2580519,
+          "durationSec": 210.419229
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch05",
+          "title": "数字写法变了，算错能归因于分词吗",
+          "markdown": "chapters/2026-12-12_ai-consultant_ch05.md",
+          "textSha256": "3dbe0298ee3f0f4d1900567e8e37e0dc1f25bd015e9618881ab4890c2c80207e",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-ai-consultant-v1/2026-12-12_ai-consultant_ch05-4965f5158c74.m4a",
+          "sha256": "4965f5158c74cf11d561f9a6cec998109f40e6ed96e353d120d038c477ec352d",
+          "bytes": 4402228,
+          "durationSec": 359.978957
+        },
+        {
+          "chapterId": "2026-12-12_ai-consultant_ch06",
+          "title": "两种模型处理同一批材料，怎样算总账",
+          "markdown": "chapters/2026-12-12_ai-consultant_ch06.md",
+          "textSha256": "2d00a906dc1a01cce3b98b3eea52ce31e8199da0dd82b7a546d93195ae4cbc69",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-ai-consultant-v1/2026-12-12_ai-consultant_ch06-20630ea5dbcc.m4a",
+          "sha256": "20630ea5dbcca1f239daff2a29e5d1790412bb6431f77694d93a4d7a32eb8cab",
+          "bytes": 2963829,
+          "durationSec": 241.882268
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-12_general-knowledge",
+      "title": "一圈木紋是哪一年？樹木年輪怎麼定年",
+      "category": "跨領域知識探索",
+      "date": "2026-12-12",
+      "description": "听完能用多棵树的宽窄序列辨认漏轮和假轮，并根据树皮、取样位置与生长环境，判断一根老梁能定到哪一年。",
+      "version": 1,
+      "cover": "covers/2026-12-12_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-12_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-12-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch01",
+          "title": "树干上的深浅交界，为什么不一定过了一年",
+          "markdown": "chapters/2026-12-12_general-knowledge_ch01.md",
+          "textSha256": "e5d8a2bceff8cc9bcc102b183e3c44017efb85cf4f9d666c79b4c4965a5afd75",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-general-knowledge-v1/2026-12-12_general-knowledge_ch01-ee458c46099b.m4a",
+          "sha256": "ee458c46099b40ae003573ad6b540900af7eb97892343ef0bd8cf31295941f97",
+          "bytes": 3423724,
+          "durationSec": 279.637914
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch02",
+          "title": "少了一圈，怎样用旁边的树找回来",
+          "markdown": "chapters/2026-12-12_general-knowledge_ch02.md",
+          "textSha256": "fc913e8bb6fd1688b75ef5e4cf2ed31db1ec915b518939c6d369e3172803f0dc",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-general-knowledge-v1/2026-12-12_general-knowledge_ch02-e1cc008381ef.m4a",
+          "sha256": "e1cc008381ef4cd5ee7c3fd7df2f74bd92322ea5f38b44f73662357a165aa4db",
+          "bytes": 2787918,
+          "durationSec": 227.439456
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch03",
+          "title": "没有树皮的老木头，怎样接到日历上",
+          "markdown": "chapters/2026-12-12_general-knowledge_ch03.md",
+          "textSha256": "915b36e493552615181f8b10401387b72d942c32f3564ae7dd8bbf452578f508",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-general-knowledge-v1/2026-12-12_general-knowledge_ch03-944f545a5aae.m4a",
+          "sha256": "944f545a5aae71c87ce857dc5d9ad4d3b03ce1aba429ddbf1753b924e26000e1",
+          "bytes": 3176810,
+          "durationSec": 259.366893
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch04",
+          "title": "老梁最外面的一圈，能当成砍树年份吗",
+          "markdown": "chapters/2026-12-12_general-knowledge_ch04.md",
+          "textSha256": "7d469ecfffc0be8819f37790d1927b6dbefbd22cc51ad325f5d54ceb92f64e81",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-general-knowledge-v1/2026-12-12_general-knowledge_ch04-ea0afe3d2b88.m4a",
+          "sha256": "ea0afe3d2b88dc20f14503753425eaa8eefc9d28fdd165f156642e2745c0a416",
+          "bytes": 3451071,
+          "durationSec": 281.890249
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch05",
+          "title": "同一年都长得窄，能说那年少雨吗",
+          "markdown": "chapters/2026-12-12_general-knowledge_ch05.md",
+          "textSha256": "a7577fffcb1d85875cf7cec2084791c4e5bb4a60d0b1858574c8800c60adf5d9",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-general-knowledge-v1/2026-12-12_general-knowledge_ch05-93bfec51ff43.m4a",
+          "sha256": "93bfec51ff4367c97b1f4032f547210262ebb9bb87266d7e52a18bb2ab3bf040",
+          "bytes": 4545567,
+          "durationSec": 371.728254
+        },
+        {
+          "chapterId": "2026-12-12_general-knowledge_ch06",
+          "title": "没有合适的参照，日期还能说多准",
+          "markdown": "chapters/2026-12-12_general-knowledge_ch06.md",
+          "textSha256": "d27c56e650420f444ef5db9d323ec933e78e2e193e32a03dbb37974090ff4ad7",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-12-general-knowledge-v1/2026-12-12_general-knowledge_ch06-1bc10c4f1a2c.m4a",
+          "sha256": "1bc10c4f1a2ccd9c37b76dde755d243dfaea0e046bea5cfab1b56ea05331b72d",
+          "bytes": 4576167,
+          "durationSec": 374.259229
+        }
+      ]
     }
   ]
 }
