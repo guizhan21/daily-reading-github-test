@@ -6982,6 +6982,154 @@
           "durationSec": 374.259229
         }
       ]
+    },
+    {
+      "bookId": "2026-12-13_ai-consultant",
+      "title": "混合專家模型每次只用一部分，為什麼還要裝下整個模型",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-13",
+      "description": "听完能分开核算模型常驻权重与单个词元调用的权重，读懂专家拥挤和跨卡传输，给自己的业务设计一次能决定是否换模型的对照试验。 【听读提示】单卡容量决定能否放下全部专家。分派次数相同，还要看实际工作时间才能判断设备利用率。",
+      "version": 1,
+      "cover": "covers/2026-12-13_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-13_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-13-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch01",
+          "title": "八组专家只用两组，另外六组放在哪里",
+          "markdown": "chapters/2026-12-13_ai-consultant_ch01.md",
+          "textSha256": "4ad6f85ce251ccfbd03d7d6476c9b64db549fe923e96570b024bf777b7679308",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-ai-consultant-v1/2026-12-13_ai-consultant_ch01-2962e4b30fef.m4a",
+          "sha256": "2962e4b30fef5819d2485c4495f373661439fa049b9cc6b541e257a4fdd22ad3",
+          "bytes": 2381336,
+          "durationSec": 194.049161
+        },
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch02",
+          "title": "一个词进来，谁来决定走哪两条路",
+          "markdown": "chapters/2026-12-13_ai-consultant_ch02.md",
+          "textSha256": "f214a2252e655635a46dc9408463a7827b51099c0ee1d069da186e88a9b27452",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-ai-consultant-v1/2026-12-13_ai-consultant_ch02-9e1d7f6503ee.m4a",
+          "sha256": "9e1d7f6503ee3ee675530fcf423779404e337af48851993005953065611c6a28",
+          "bytes": 3424969,
+          "durationSec": 279.730794
+        },
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch03",
+          "title": "总空位够用，为什么有些词还是挤不进去",
+          "markdown": "chapters/2026-12-13_ai-consultant_ch03.md",
+          "textSha256": "25bbd44a2d6b5b623f260af5026692b6a374eec45205d454d954557dc7657a48",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-ai-consultant-v1/2026-12-13_ai-consultant_ch03-58f3edd4350b.m4a",
+          "sha256": "58f3edd4350b7de317dae52ebc572e04ef174cb4f78975745a76fdef71aee808",
+          "bytes": 3976896,
+          "durationSec": 325.056145
+        },
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch04",
+          "title": "路由很平均，就能说专家各有所长吗",
+          "markdown": "chapters/2026-12-13_ai-consultant_ch04.md",
+          "textSha256": "f4eb59aa974d876f59ba486fcda3aaf178d1d0c46ac8f9a6e273ce7d58cee50f",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-ai-consultant-v1/2026-12-13_ai-consultant_ch04-2a2be5dd00a4.m4a",
+          "sha256": "2a2be5dd00a46afb2c1f3590445a7032e6e0327f318630cab21e5c32679d0323",
+          "bytes": 3641492,
+          "durationSec": 297.517279
+        },
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch05",
+          "title": "多张卡各算一部分，时间花在哪里",
+          "markdown": "chapters/2026-12-13_ai-consultant_ch05.md",
+          "textSha256": "f8abe2a04720d015b754b0d8afe45cd0f0993a40fe3ae4f4726781098c346173",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-ai-consultant-v1/2026-12-13_ai-consultant_ch05-d324c79214f7.m4a",
+          "sha256": "d324c79214f797502c47758f595c37e32b4278aa217db0f91991528bb6c3e6fb",
+          "bytes": 2716843,
+          "durationSec": 221.611247
+        },
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch06",
+          "title": "同一份测试，怎样决定客服要不要换模型",
+          "markdown": "chapters/2026-12-13_ai-consultant_ch06.md",
+          "textSha256": "6bdd00ff11cd10c7e3ba882fca3a1d8dacfce8a990b7590512143032834f16e9",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-ai-consultant-v1/2026-12-13_ai-consultant_ch06-eab69705140b.m4a",
+          "sha256": "eab69705140b538206f94bebd44a2a4d0ce659b3305578731fb2b8d6bd92f397",
+          "bytes": 2647641,
+          "durationSec": 215.922358
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-13_general-knowledge",
+      "title": "吉尼係數怎麼算，又漏掉了哪些收入差距",
+      "category": "跨領域知識探索",
+      "date": "2026-12-13",
+      "description": "听完能把几户收入排成洛伦兹曲线，算出吉尼系数，用两组同分的收入找回被平均掉的差距，并判断新闻里的两个数能不能直接比较。 【听读提示】本书算的是一段时期内的收入。所有收入同比翻倍，各人的收入份额保持原值。",
+      "version": 1,
+      "cover": "covers/2026-12-13_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-13_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-13-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch01",
+          "title": "同样的平均收入，最低的一半拿到多少",
+          "markdown": "chapters/2026-12-13_general-knowledge_ch01.md",
+          "textSha256": "e530afcd7f4ec01d4a365861bfd16012cc8e143c8db470385a0d4bdf33856a9d",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-general-knowledge-v1/2026-12-13_general-knowledge_ch01-9905cc48e732.m4a",
+          "sha256": "9905cc48e7327227f45d8fd638c17d94eb0992e72c263d4cb2a0a9202b2849b5",
+          "bytes": 3395069,
+          "durationSec": 277.292698
+        },
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch02",
+          "title": "不用看图，怎样算出吉尼系数",
+          "markdown": "chapters/2026-12-13_general-knowledge_ch02.md",
+          "textSha256": "11cf1414e9fb584fff8a096a54f88077c29e86a0f1eae6370d6b0f7b996b275b",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-general-knowledge-v1/2026-12-13_general-knowledge_ch02-d89e9c38e6c0.m4a",
+          "sha256": "d89e9c38e6c04bb78aaa8e8be8a9e410f6762f61435676b7247897fcb502c82f",
+          "bytes": 2795871,
+          "durationSec": 228.089615
+        },
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch03",
+          "title": "每个人多拿一样多，差距究竟变了没有",
+          "markdown": "chapters/2026-12-13_general-knowledge_ch03.md",
+          "textSha256": "5c067668cde63d36bb336cbb98e2c6163d90e036377fb3fe22ead6d36d9ee9fd",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-general-knowledge-v1/2026-12-13_general-knowledge_ch03-c65a4de67c15.m4a",
+          "sha256": "c65a4de67c155f62084825b2a00558ed9eee7d65c36a53c847cf0e8d3df890b9",
+          "bytes": 3919813,
+          "durationSec": 320.365714
+        },
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch04",
+          "title": "两组收入同分，哪一端的人过得更紧",
+          "markdown": "chapters/2026-12-13_general-knowledge_ch04.md",
+          "textSha256": "e7d2cc727ba5c1d4cdc05de156b115cf9f1139736cecb7511a4f1f6a89b7c115",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-general-knowledge-v1/2026-12-13_general-knowledge_ch04-207a39adb344.m4a",
+          "sha256": "207a39adb3448f2618f80774fca55672b1724dd6605b622ba95b78a54554e6ce",
+          "bytes": 3198332,
+          "durationSec": 261.13161
+        },
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch05",
+          "title": "同样是十万元，独居和四口之家怎么比",
+          "markdown": "chapters/2026-12-13_general-knowledge_ch05.md",
+          "textSha256": "93b0bc308e1629228c4d963d86019086665694bd1042121e74ea96716d38588f",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-general-knowledge-v1/2026-12-13_general-knowledge_ch05-7d4c587d5333.m4a",
+          "sha256": "7d4c587d53335c550665c71f274d4dcc80ad1271b6f8d48eebab35fbb3db577a",
+          "bytes": 4098542,
+          "durationSec": 335.040726
+        },
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch06",
+          "title": "税前税后差一截，能说是哪项政策造成的吗",
+          "markdown": "chapters/2026-12-13_general-knowledge_ch06.md",
+          "textSha256": "a9cf13fb8d1f124cfad83708d12b7ec4609349b21d865735a394f214318aa1c1",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-13-general-knowledge-v1/2026-12-13_general-knowledge_ch06-d8d142fbc1c4.m4a",
+          "sha256": "d8d142fbc1c417436d641a92bfa6754c0bcfe100ebe294c5987cd65161e2f40f",
+          "bytes": 2469366,
+          "durationSec": 201.293787
+        }
+      ]
     }
   ]
 }

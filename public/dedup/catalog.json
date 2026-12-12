@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 382,
-  "ledgerSha256": "7acac9dec171fb4212b04a562c09ebd238aacbb19dd837f0718854ec8e0a89e4",
+  "revision": 391,
+  "ledgerSha256": "3d02c832d64afd42976ec2cffad6e579ddb09a935ad738255897d56d6ca1d182",
   "coverage": {
-    "publishedBooks": 93,
-    "publishedChapters": 568,
+    "publishedBooks": 95,
+    "publishedChapters": 580,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 75,
+    "bodySemanticReviewedBooks": 77,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -6178,7 +6178,7 @@
       "version": 1,
       "title": "同一段意思，AI 為什麼需要不同數量的詞元",
       "subtitle": null,
-      "description": "听完能对同一份多语业务材料实测词元，算出能放多少、在哪一步截断，再用保留原意的配对任务判断换模型是否值得。",
+      "description": "听完能对同一份多语业务材料实测词元，算出能放多少、在哪一步截断，再用保留原意的配对任务判断换模型是否值得。 【听读提示】第一章的“书”恰好是一个码点，一个看得见的字形也可能由多个码点组成。第五章请区分论文的加法试验与本书的编码测量。",
       "date": "2026-12-12",
       "series": "AI 講師與顧問專業養成",
       "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
@@ -6307,6 +6307,144 @@
             "当多个位置都对得上或整组样本边界不清，应给出哪种时间结论？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-12_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-13_ai-consultant",
+      "workId": "work-278eedb2e87843896e967f68",
+      "version": 1,
+      "title": "混合專家模型每次只用一部分，為什麼還要裝下整個模型",
+      "subtitle": null,
+      "description": "听完能分开核算模型常驻权重与单个词元调用的权重，读懂专家拥挤和跨卡传输，给自己的业务设计一次能决定是否换模型的对照试验。",
+      "date": "2026-12-13",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch01",
+          "title": "八组专家只用两组，另外六组放在哪里",
+          "textSha256": "4ad6f85ce251ccfbd03d7d6476c9b64db549fe923e96570b024bf777b7679308",
+          "coreQuestions": [
+            "每个词元只用两个专家时，怎样分别算出常驻权重与当次参与计算的权重？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch02",
+          "title": "一个词进来，谁来决定走哪两条路",
+          "textSha256": "f214a2252e655635a46dc9408463a7827b51099c0ee1d069da186e88a9b27452",
+          "coreQuestions": [
+            "怎样从路由分数和专家输出，算出一个词元在一层里的结果？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch03",
+          "title": "总空位够用，为什么有些词还是挤不进去",
+          "textSha256": "25bbd44a2d6b5b623f260af5026692b6a374eec45205d454d954557dc7657a48",
+          "coreQuestions": [
+            "一批词元的总名额够用时，怎样发现局部拥挤并判断溢出后发生了什么？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch04",
+          "title": "路由很平均，就能说专家各有所长吗",
+          "textSha256": "f4eb59aa974d876f59ba486fcda3aaf178d1d0c46ac8f9a6e273ce7d58cee50f",
+          "coreQuestions": [
+            "观察到专家负载均衡或某个领域常走同一路径，能推断什么，怎样再验证？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch05",
+          "title": "多张卡各算一部分，时间花在哪里",
+          "textSha256": "f8abe2a04720d015b754b0d8afe45cd0f0993a40fe3ae4f4726781098c346173",
+          "coreQuestions": [
+            "把专家放到不同设备，怎样判断省下的乘法会不会被传输和等待抵消？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-13_ai-consultant_ch06",
+          "title": "同一份测试，怎样决定客服要不要换模型",
+          "textSha256": "6bdd00ff11cd10c7e3ba882fca3a1d8dacfce8a990b7590512143032834f16e9",
+          "coreQuestions": [
+            "怎样把有代表性的请求、质量底线和峰时延迟合到一份能改变选型的试验里？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-13_general-knowledge",
+      "workId": "work-98a0775bb1a6a306c01c3fd4",
+      "version": 1,
+      "title": "吉尼係數怎麼算，又漏掉了哪些收入差距",
+      "subtitle": null,
+      "description": "听完能把几户收入排成洛伦兹曲线，算出吉尼系数，用两组同分的收入找回被平均掉的差距，并判断新闻里的两个数能不能直接比较。",
+      "date": "2026-12-13",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch01",
+          "title": "同样的平均收入，最低的一半拿到多少",
+          "textSha256": "e530afcd7f4ec01d4a365861bfd16012cc8e143c8db470385a0d4bdf33856a9d",
+          "coreQuestions": [
+            "平均收入相同的两组人，怎样从低到高累计各组拿到的收入份额？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch02",
+          "title": "不用看图，怎样算出吉尼系数",
+          "textSha256": "11cf1414e9fb584fff8a096a54f88077c29e86a0f1eae6370d6b0f7b996b275b",
+          "coreQuestions": [
+            "怎样用两两收入差算出吉尼系数，并和洛伦兹曲线的面积核对？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch03",
+          "title": "每个人多拿一样多，差距究竟变了没有",
+          "textSha256": "5c067668cde63d36bb336cbb98e2c6163d90e036377fb3fe22ead6d36d9ee9fd",
+          "coreQuestions": [
+            "同比例增加、等额增加与从较富者向较穷者转移，会怎样改变相对差距？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch04",
+          "title": "两组收入同分，哪一端的人过得更紧",
+          "textSha256": "e7d2cc727ba5c1d4cdc05de156b115cf9f1139736cecb7511a4f1f6a89b7c115",
+          "coreQuestions": [
+            "两个分配的吉尼系数相同，怎样用底端和顶端的份额识别它漏掉的差别？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch05",
+          "title": "同样是十万元，独居和四口之家怎么比",
+          "textSha256": "93b0bc308e1629228c4d963d86019086665694bd1042121e74ea96716d38588f",
+          "coreQuestions": [
+            "家庭大小不同时，如何选择收入单位、等值尺度及人口权重才可比较？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-13_general-knowledge_ch06",
+          "title": "税前税后差一截，能说是哪项政策造成的吗",
+          "textSha256": "a9cf13fb8d1f124cfad83708d12b7ec4609349b21d865735a394f214318aa1c1",
+          "coreQuestions": [
+            "怎样区分市场收入与可支配收入的算术差异、抽样影响，以及单项政策的因果效果？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_general-knowledge_ch06.md"
         }
       ]
     }
