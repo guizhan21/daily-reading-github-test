@@ -7130,6 +7130,154 @@
           "durationSec": 201.293787
         }
       ]
+    },
+    {
+      "bookId": "2026-12-14_ai-consultant",
+      "title": "AI 搜尋怎麼少比幾次，還找得到最近的資料",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2026-12-14",
+      "description": "听完能用完整搜索找出近似索引漏掉的邻居，分别诊断分区、图搜索和压缩距离的失误，再按业务的查询量与等待上限选择索引。 【听读提示】第四章的短码和原向量可以放在不同设备上。比较内存占用时，请区分常驻内存、磁盘空间和重排时的读盘开销。",
+      "version": 1,
+      "cover": "covers/2026-12-14_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-14_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-14-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch01",
+          "title": "先把所有距离算一遍，能证明什么",
+          "markdown": "chapters/2026-12-14_ai-consultant_ch01.md",
+          "textSha256": "752d13e9420002abbbe042238a55467968a78630b68d19d277aa69e0207ded38",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-ai-consultant-v1/2026-12-14_ai-consultant_ch01-8d53dbe0933d.m4a",
+          "sha256": "8d53dbe0933d8fe869461823c31544a1d6bb980d28405ee5664940aca5f1ef9a",
+          "bytes": 4408614,
+          "durationSec": 360.489796
+        },
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch02",
+          "title": "最近的资料为什么会落在隔壁分区",
+          "markdown": "chapters/2026-12-14_ai-consultant_ch02.md",
+          "textSha256": "3973a9d7b2adcbd7b4bd7ce2ac493f58d460d9e6702954900a813a33a2e2c7d1",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-ai-consultant-v1/2026-12-14_ai-consultant_ch02-fa9c184b8c6d.m4a",
+          "sha256": "fa9c184b8c6dad63bd8135bfa297373df15779131969e35844a3ac9c61b7fcd3",
+          "bytes": 2915671,
+          "durationSec": 237.934875
+        },
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch03",
+          "title": "一张近邻图怎么把查询带进死胡同",
+          "markdown": "chapters/2026-12-14_ai-consultant_ch03.md",
+          "textSha256": "4ca2d7804619ecec067de0f77f308898dbf4b16d6d3d0e2210b191d5c8fa3f15",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-ai-consultant-v1/2026-12-14_ai-consultant_ch03-08943cb8f5cf.m4a",
+          "sha256": "08943cb8f5cf105678df7f3fe3486f989020c4766006820a2a40c6307db2328c",
+          "bytes": 3012323,
+          "durationSec": 245.85288
+        },
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch04",
+          "title": "把距离压成短码，为什么名次会颠倒",
+          "markdown": "chapters/2026-12-14_ai-consultant_ch04.md",
+          "textSha256": "5659afce21789d5211784b114d2ca9514d03b17d32dc02c6b84649f88489cced",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-ai-consultant-v1/2026-12-14_ai-consultant_ch04-70b027f7204b.m4a",
+          "sha256": "70b027f7204bce6546fadd0f5b003ec4987818db55950ebf07fa0800de89f369",
+          "bytes": 3333229,
+          "durationSec": 272.207528
+        },
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch05",
+          "title": "保留十个位置，如何算出到底漏了谁",
+          "markdown": "chapters/2026-12-14_ai-consultant_ch05.md",
+          "textSha256": "c8894c2c7f94f67f7d1f81251ff23da73257d42811ebdfb7ef5bd1db66ac1742",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-ai-consultant-v1/2026-12-14_ai-consultant_ch05-5df1b51071be.m4a",
+          "sha256": "5df1b51071be4b57c0a9fe591db5a659a7dcccd6fb7d5c909ed881314dc25e40",
+          "bytes": 2685733,
+          "durationSec": 219.057052
+        },
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch06",
+          "title": "同一份索引报告，换一种业务还划算吗",
+          "markdown": "chapters/2026-12-14_ai-consultant_ch06.md",
+          "textSha256": "b7ea5762836be618585f2b1ce9c95584ba4cac71656670e51ebcda3fcfcca3d6",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-ai-consultant-v1/2026-12-14_ai-consultant_ch06-99f98e22814d.m4a",
+          "sha256": "99f98e22814dcfe184e6f7f684cf8a9e2b2e85854d277cad694dc2f35e971b88",
+          "bytes": 3765373,
+          "durationSec": 307.687619
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-14_general-knowledge",
+      "title": "碳十四怎麼定年，為什麼一個讀數可能對上幾段年代",
+      "category": "跨領域知識探索",
+      "date": "2026-12-14",
+      "description": "听完能分清碳固定、样本埋藏和人类活动的时间，读懂校准后分成几段的年代，判断海贝、老木或短命种子能给同一处遗址提供什么证据。 【听读提示】第二章提到的 cal BP 指以1950年为基点的校准日历年，kBP 的 k 表示千，两者请分别读。",
+      "version": 1,
+      "cover": "covers/2026-12-14_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2026-12-14_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2026-12-14-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch01",
+          "title": "一块炭记录的是哪一次变化",
+          "markdown": "chapters/2026-12-14_general-knowledge_ch01.md",
+          "textSha256": "176f5b3f7d10ff3462bb4813e9a462c12e0c8eb33be99c20013414615c527e53",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-general-knowledge-v1/2026-12-14_general-knowledge_ch01-32a0230c20a4.m4a",
+          "sha256": "32a0230c20a4d0cf708a433651f04d0e96a640c9963ae70cc9eb7373019fbb77",
+          "bytes": 3249829,
+          "durationSec": 265.357642
+        },
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch02",
+          "title": "报告上的距今年数，应该从哪一年数",
+          "markdown": "chapters/2026-12-14_general-knowledge_ch02.md",
+          "textSha256": "063733760c08d1d11017dd0b23ac2ac6fd7adbfe0912863c0bd62325618a95b3",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-general-knowledge-v1/2026-12-14_general-knowledge_ch02-1cf0b56fe568.m4a",
+          "sha256": "1cf0b56fe568b7350d6742773773783712fbcf4b0ca6cfbdd3b778ae3ddb157e",
+          "bytes": 3872003,
+          "durationSec": 316.441542
+        },
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch03",
+          "title": "一次测量为何对上三段日历年代",
+          "markdown": "chapters/2026-12-14_general-knowledge_ch03.md",
+          "textSha256": "50fb6fc5a82d90a9e36e4399f2a3e3e149fcab362670ba0c320d52200927fe48",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-general-knowledge-v1/2026-12-14_general-knowledge_ch03-c8e71d5c1072.m4a",
+          "sha256": "c8e71d5c10727f92643af1d2d56129773e452499a1e9fcd26f39b7abc2b8835c",
+          "bytes": 3648922,
+          "durationSec": 298.120998
+        },
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch04",
+          "title": "同一层里的贝壳为什么显得更老",
+          "markdown": "chapters/2026-12-14_general-knowledge_ch04.md",
+          "textSha256": "08686a468acaf0643a85dd612ffaecd74ba5285428a1af7941808ff392cca8de",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-general-knowledge-v1/2026-12-14_general-knowledge_ch04-866a5dffb5d9.m4a",
+          "sha256": "866a5dffb5d9c3cbba5eba4b48e07b6a0634de53747c890e67668617f6a87d5c",
+          "bytes": 3846278,
+          "durationSec": 314.328526
+        },
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch05",
+          "title": "木炭和谷粒，哪个更接近生火的那一天",
+          "markdown": "chapters/2026-12-14_general-knowledge_ch05.md",
+          "textSha256": "bd0a15e233167dc86d96f1572e982b8f471647a62d8bbe7702646109631ce3e6",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-general-knowledge-v1/2026-12-14_general-knowledge_ch05-e08abeace4e9.m4a",
+          "sha256": "e08abeace4e9d6e6f6fcae6355ee23f03a56917a384e167eefe9bcabce535c67",
+          "bytes": 2601845,
+          "durationSec": 212.160726
+        },
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch06",
+          "title": "再测一个样本，能把年代缩小多少",
+          "markdown": "chapters/2026-12-14_general-knowledge_ch06.md",
+          "textSha256": "a52aa4c240a16d37fe23adaca21a25315d20dda0a2fdd5300d4654bfb34f4641",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2026-12-14-general-knowledge-v1/2026-12-14_general-knowledge_ch06-a7644d9dce21.m4a",
+          "sha256": "a7644d9dce211674f9e306404aa88e397a727c355f718515454ee2675a32e8a6",
+          "bytes": 3617766,
+          "durationSec": 295.566803
+        }
+      ]
     }
   ]
 }

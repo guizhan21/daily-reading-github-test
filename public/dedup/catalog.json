@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 391,
-  "ledgerSha256": "3d02c832d64afd42976ec2cffad6e579ddb09a935ad738255897d56d6ca1d182",
+  "revision": 400,
+  "ledgerSha256": "4115adbaf02dffbbd49bb28050e7845b4bb358c89bf24c7cd5d31b2cb08e8bbd",
   "coverage": {
-    "publishedBooks": 95,
-    "publishedChapters": 580,
+    "publishedBooks": 97,
+    "publishedChapters": 592,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 77,
+    "bodySemanticReviewedBooks": 79,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -6316,7 +6316,7 @@
       "version": 1,
       "title": "混合專家模型每次只用一部分，為什麼還要裝下整個模型",
       "subtitle": null,
-      "description": "听完能分开核算模型常驻权重与单个词元调用的权重，读懂专家拥挤和跨卡传输，给自己的业务设计一次能决定是否换模型的对照试验。",
+      "description": "听完能分开核算模型常驻权重与单个词元调用的权重，读懂专家拥挤和跨卡传输，给自己的业务设计一次能决定是否换模型的对照试验。 【听读提示】单卡容量决定能否放下全部专家。分派次数相同，还要看实际工作时间才能判断设备利用率。",
       "date": "2026-12-13",
       "series": "AI 講師與顧問專業養成",
       "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
@@ -6385,7 +6385,7 @@
       "version": 1,
       "title": "吉尼係數怎麼算，又漏掉了哪些收入差距",
       "subtitle": null,
-      "description": "听完能把几户收入排成洛伦兹曲线，算出吉尼系数，用两组同分的收入找回被平均掉的差距，并判断新闻里的两个数能不能直接比较。",
+      "description": "听完能把几户收入排成洛伦兹曲线，算出吉尼系数，用两组同分的收入找回被平均掉的差距，并判断新闻里的两个数能不能直接比较。 【听读提示】本书算的是一段时期内的收入。所有收入同比翻倍，各人的收入份额保持原值。",
       "date": "2026-12-13",
       "series": "跨領域知識探索",
       "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
@@ -6445,6 +6445,144 @@
             "怎样区分市场收入与可支配收入的算术差异、抽样影响，以及单项政策的因果效果？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-13_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-14_ai-consultant",
+      "workId": "work-6e568c439b8a0b2d6497beef",
+      "version": 1,
+      "title": "AI 搜尋怎麼少比幾次，還找得到最近的資料",
+      "subtitle": null,
+      "description": "听完能用完整搜索找出近似索引漏掉的邻居，分别诊断分区、图搜索和压缩距离的失误，再按业务的查询量与等待上限选择索引。",
+      "date": "2026-12-14",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch01",
+          "title": "先把所有距离算一遍，能证明什么",
+          "textSha256": "752d13e9420002abbbe042238a55467968a78630b68d19d277aa69e0207ded38",
+          "coreQuestions": [
+            "固定同一批向量，完整搜索的第一名和人真正需要的资料有什么区别？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch02",
+          "title": "最近的资料为什么会落在隔壁分区",
+          "textSha256": "3973a9d7b2adcbd7b4bd7ce2ac493f58d460d9e6702954900a813a33a2e2c7d1",
+          "coreQuestions": [
+            "只查最近的分区中心，能保证找到离查询最近的那条资料吗？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch03",
+          "title": "一张近邻图怎么把查询带进死胡同",
+          "textSha256": "4ca2d7804619ecec067de0f77f308898dbf4b16d6d3d0e2210b191d5c8fa3f15",
+          "coreQuestions": [
+            "从一个入口沿图找近邻，什么时候值得保留看似更远的岔路？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch04",
+          "title": "把距离压成短码，为什么名次会颠倒",
+          "textSha256": "5659afce21789d5211784b114d2ca9514d03b17d32dc02c6b84649f88489cced",
+          "coreQuestions": [
+            "同一份候选用压缩距离和原向量重算，能救回哪一种错排？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch05",
+          "title": "保留十个位置，如何算出到底漏了谁",
+          "textSha256": "c8894c2c7f94f67f7d1f81251ff23da73257d42811ebdfb7ef5bd1db66ac1742",
+          "coreQuestions": [
+            "查询附带筛选条件时，重叠率的分母和参照名单该怎么定？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-14_ai-consultant_ch06",
+          "title": "同一份索引报告，换一种业务还划算吗",
+          "textSha256": "b7ea5762836be618585f2b1ce9c95584ba4cac71656670e51ebcda3fcfcca3d6",
+          "coreQuestions": [
+            "一周只查几十次或每天重建时，哪种索引的质量和总等待值得接受？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2026-12-14_general-knowledge",
+      "workId": "work-bbff0053cbf6c8c8d1cddba7",
+      "version": 1,
+      "title": "碳十四怎麼定年，為什麼一個讀數可能對上幾段年代",
+      "subtitle": null,
+      "description": "听完能分清碳固定、样本埋藏和人类活动的时间，读懂校准后分成几段的年代，判断海贝、老木或短命种子能给同一处遗址提供什么证据。",
+      "date": "2026-12-14",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch01",
+          "title": "一块炭记录的是哪一次变化",
+          "textSha256": "176f5b3f7d10ff3462bb4813e9a462c12e0c8eb33be99c20013414615c527e53",
+          "coreQuestions": [
+            "一块炭的碳十四读数，从什么时候开始记录时间？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch02",
+          "title": "报告上的距今年数，应该从哪一年数",
+          "textSha256": "063733760c08d1d11017dd0b23ac2ac6fd7adbfe0912863c0bd62325618a95b3",
+          "coreQuestions": [
+            "实验室报的距今年数，为什么不能从今年往回减？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch03",
+          "title": "一次测量为何对上三段日历年代",
+          "textSha256": "50fb6fc5a82d90a9e36e4399f2a3e3e149fcab362670ba0c320d52200927fe48",
+          "coreQuestions": [
+            "一份测量为什么可以对应几个互不相连的年代？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch04",
+          "title": "同一层里的贝壳为什么显得更老",
+          "textSha256": "08686a468acaf0643a85dd612ffaecd74ba5285428a1af7941808ff392cca8de",
+          "coreQuestions": [
+            "同一时代的贝壳和种子，为什么可能读出不同年龄？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch05",
+          "title": "木炭和谷粒，哪个更接近生火的那一天",
+          "textSha256": "bd0a15e233167dc86d96f1572e982b8f471647a62d8bbe7702646109631ce3e6",
+          "coreQuestions": [
+            "炉中木炭和谷粒，哪一样能约束生火的时间？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2026-12-14_general-knowledge_ch06",
+          "title": "再测一个样本，能把年代缩小多少",
+          "textSha256": "a52aa4c240a16d37fe23adaca21a25315d20dda0a2fdd5300d4654bfb34f4641",
+          "coreQuestions": [
+            "多测几个样本，什么信息真的能缩紧事件年代？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_general-knowledge_ch06.md"
         }
       ]
     }
