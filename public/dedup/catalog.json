@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 524,
-  "ledgerSha256": "71dc529f336f377eeab9655fc3ec541413482c35add1b36dc8f19d1f45558680",
+  "revision": 533,
+  "ledgerSha256": "993494222b508fe247f57923d2b6e9a2c64f51cc9a5cc845f8ce6dc564610484",
   "coverage": {
-    "publishedBooks": 99,
-    "publishedChapters": 604,
+    "publishedBooks": 101,
+    "publishedChapters": 616,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 81,
+    "bodySemanticReviewedBooks": 83,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -6661,7 +6661,7 @@
       "version": 1,
       "title": "轉動偏光眼鏡，為什麼水面反光會暗、螢幕也會黑",
       "subtitle": null,
-      "description": "听完能用一片或两片偏振片判断光的振动方向，解释水面、屏幕与透明塑料的明暗变化，并说出一次观察还不能确定什么。",
+      "description": "听完能用一片或两片偏振片判断光的振动方向，解释水面、屏幕与透明塑料的明暗变化，并说出一次观察还不能确定什么。 第一章听读提示：转一整圈是方便找出明暗峰谷的操作。",
       "date": "2027-01-01",
       "series": "跨領域知識探索",
       "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
@@ -6721,6 +6721,144 @@
             "应力双折射怎样在交叉偏振片中形成亮暗和颜色，能由一张彩纹照片推出什么？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2027-01-02_ai-consultant",
+      "workId": "work-8613841fcc93c3358b022a58",
+      "version": 1,
+      "title": "品名只差幾個字，AI 怎麼判斷兩筆紀錄是不是同一件商品",
+      "subtitle": null,
+      "description": "听完能从两个目录中找出可能指同一件商品的记录，判断字段吻合究竟有多少分量，并估算错并、漏并后该把哪些记录留给人查。",
+      "date": "2027-01-02",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch01",
+          "title": "两份目录里的同一件商品，到底指什么",
+          "textSha256": "923081beb5c8d664451775b6c449b2f697ec1a8ccb0f491389663c0dc76ecd5c",
+          "coreQuestions": [
+            "先定义商品身份的粒度，会怎样改变训练标注和同一对记录的正确答案？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch02",
+          "title": "第一轮没被放在一起的商品，还找得回来吗",
+          "textSha256": "8f0943c05ae42b4e5a38ef4a529d496f695459c6f6ace28a09db2f4a1a1fbd13",
+          "coreQuestions": [
+            "怎样用多条候选筛选规则在比较量与漏掉真配对之间取舍？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch03",
+          "title": "两对商品都对上一个字段，哪一对更有说服力",
+          "textSha256": "3666fc4eee603af72c01baade366eb0452b36e53dc4454852ec2fa86713b82f9",
+          "coreQuestions": [
+            "如何由真配对与非配对的字段吻合率，连同配对前的机会，解释一个匹配分数？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch04",
+          "title": "一致的线索越多，就越像同一件吗",
+          "textSha256": "a8a29e46cd0c5880cec97d7506dbeb997b06c576455e02009e3284de45fe7a72",
+          "coreQuestions": [
+            "字段相关或缺失时，对证据权重和人工复核应做什么调整？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch05",
+          "title": "两两都很像，能把整组商品合在一起吗",
+          "textSha256": "989c8e533d407f1b01801c3b9237d104653a033cc212d775d18ced5e5174a185",
+          "coreQuestions": [
+            "两两得分怎样变成商品组，什么时候一条错边会令整组误合？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch06",
+          "title": "合并了多少条，能说明系统有多可靠吗",
+          "textSha256": "b71f28dc90adea8d7535f52be35f9ad2e00a0214316e01b3f4d1a07d85c53a2f",
+          "coreQuestions": [
+            "怎样用覆盖被挡在外面的配对的抽样和业务损失来选择上线范围？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2027-01-02_general-knowledge",
+      "workId": "work-5c94bdb35c580d15caf66c5c",
+      "version": 1,
+      "title": "明知是橡膠手，為什麼還會覺得那隻手是自己的",
+      "subtitle": null,
+      "description": "听完能解释为什么有人明知面前是假手，仍然觉得触碰落在它上面，分清手的位置、归属感与控制感，并判断实验到底测到了哪一种。",
+      "date": "2027-01-02",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch01",
+          "title": "眼睛知道是假手，为什么触碰还是像落在上面",
+          "textSha256": "20c997936623cdca9d675982a985bf81c8163d3eae3efb909dcfa5c13ef0d2eb",
+          "coreQuestions": [
+            "看见和摸到同时发生时，为什么明知是假手仍可能有归属感？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch02",
+          "title": "同时刷就会有感觉吗，还要看刷在哪里",
+          "textSha256": "13378f6c70ef3cebcd121fe730c522060f27cb04d2f6a9287a359838d66b8374",
+          "coreQuestions": [
+            "同时、同处与姿势相容怎样分别影响把几种感觉归给同一只手？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch03",
+          "title": "闭眼把位置指偏了，就等于认了那只手吗",
+          "textSha256": "582226c2a0c5f5dd9358229786873d0aab166b9f7c4312ce37d3745b4023de8c",
+          "coreQuestions": [
+            "用手指位置变化来判断归属感，哪些对照会揭示这个指标的局限？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch04",
+          "title": "明明是我让它动的，为什么它不像我的手",
+          "textSha256": "a0a15cffefe3f275132b05fedba1d25b07d36f3a2f19f94e606eac6bd5149b1c",
+          "coreQuestions": [
+            "比较主动、被动和摆放姿势时，怎样区分动作控制感与身体归属感？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch05",
+          "title": "人人都应当被说服吗，怎样解释不同的回答",
+          "textSha256": "19f78d44e21506720361e0a87186190dfe5df69c717c9a409778dbaa572a8826",
+          "coreQuestions": [
+            "问卷、对照题和参与者预期各能解释实验差异的哪一部分？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch06",
+          "title": "换一副虚拟手，原来的实验结论还能用多少",
+          "textSha256": "d1daee767058b8fe85997de800f0e344a36ded9c8b072ff4287e8df11a163cb8",
+          "coreQuestions": [
+            "面对虚拟手实验，怎样分别检验位置、归属与控制三种解释？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-02_general-knowledge_ch06.md"
         }
       ]
     }

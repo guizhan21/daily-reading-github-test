@@ -7426,6 +7426,154 @@
           "durationSec": 249.335873
         }
       ]
+    },
+    {
+      "bookId": "2027-01-02_ai-consultant",
+      "title": "品名只差幾個字，AI 怎麼判斷兩筆紀錄是不是同一件商品",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2027-01-02",
+      "description": "听完能从两个目录中找出可能指同一件商品的记录，判断字段吻合究竟有多少分量，并估算错并、漏并后该把哪些记录留给人查。",
+      "version": 1,
+      "cover": "covers/2027-01-02_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2027-01-02_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2027-01-02-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch01",
+          "title": "两份目录里的同一件商品，到底指什么",
+          "markdown": "chapters/2027-01-02_ai-consultant_ch01.md",
+          "textSha256": "923081beb5c8d664451775b6c449b2f697ec1a8ccb0f491389663c0dc76ecd5c",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-ai-consultant-v1/2027-01-02_ai-consultant_ch01-030bbdaa7a6c.m4a",
+          "sha256": "030bbdaa7a6cf6e1cb0fa67cdaf7647825c54f9e45a367ed28ea9f8537e15780",
+          "bytes": 3291429,
+          "durationSec": 268.770975
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch02",
+          "title": "第一轮没被放在一起的商品，还找得回来吗",
+          "markdown": "chapters/2027-01-02_ai-consultant_ch02.md",
+          "textSha256": "8f0943c05ae42b4e5a38ef4a529d496f695459c6f6ace28a09db2f4a1a1fbd13",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-ai-consultant-v1/2027-01-02_ai-consultant_ch02-cd1b0e5077f6.m4a",
+          "sha256": "cd1b0e5077f610cda083ca2704d73698dacf79119858e3b45e33550f6ec88589",
+          "bytes": 2890479,
+          "durationSec": 235.845079
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch03",
+          "title": "两对商品都对上一个字段，哪一对更有说服力",
+          "markdown": "chapters/2027-01-02_ai-consultant_ch03.md",
+          "textSha256": "3666fc4eee603af72c01baade366eb0452b36e53dc4454852ec2fa86713b82f9",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-ai-consultant-v1/2027-01-02_ai-consultant_ch03-da5731343b06.m4a",
+          "sha256": "da5731343b066bf76929a28b1c8425452d9252e984d04edeaa556324d77c9257",
+          "bytes": 4505993,
+          "durationSec": 368.47746
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch04",
+          "title": "一致的线索越多，就越像同一件吗",
+          "markdown": "chapters/2027-01-02_ai-consultant_ch04.md",
+          "textSha256": "a8a29e46cd0c5880cec97d7506dbeb997b06c576455e02009e3284de45fe7a72",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-ai-consultant-v1/2027-01-02_ai-consultant_ch04-739554994a51.m4a",
+          "sha256": "739554994a512deb197e0f11b3b5a58752279f94c5b7084bf4d3f851f406d545",
+          "bytes": 3290012,
+          "durationSec": 268.654875
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch05",
+          "title": "两两都很像，能把整组商品合在一起吗",
+          "markdown": "chapters/2027-01-02_ai-consultant_ch05.md",
+          "textSha256": "989c8e533d407f1b01801c3b9237d104653a033cc212d775d18ced5e5174a185",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-ai-consultant-v1/2027-01-02_ai-consultant_ch05-8ab4e6dfcab3.m4a",
+          "sha256": "8ab4e6dfcab32b3df034b0ee48e822ffe34aeb509826b2f352fe5f7cc850368c",
+          "bytes": 3764601,
+          "durationSec": 307.617959
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch06",
+          "title": "合并了多少条，能说明系统有多可靠吗",
+          "markdown": "chapters/2027-01-02_ai-consultant_ch06.md",
+          "textSha256": "b71f28dc90adea8d7535f52be35f9ad2e00a0214316e01b3f4d1a07d85c53a2f",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-ai-consultant-v1/2027-01-02_ai-consultant_ch06-8f00887d606e.m4a",
+          "sha256": "8f00887d606e3fddf597cca1a68c82b48ef237e0b8c5dc07af99e002273e86b8",
+          "bytes": 3913752,
+          "durationSec": 319.854875
+        }
+      ]
+    },
+    {
+      "bookId": "2027-01-02_general-knowledge",
+      "title": "明知是橡膠手，為什麼還會覺得那隻手是自己的",
+      "category": "跨領域知識探索",
+      "date": "2027-01-02",
+      "description": "听完能解释为什么有人明知面前是假手，仍然觉得触碰落在它上面，分清手的位置、归属感与控制感，并判断实验到底测到了哪一种。",
+      "version": 1,
+      "cover": "covers/2027-01-02_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2027-01-02_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2027-01-02-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch01",
+          "title": "眼睛知道是假手，为什么触碰还是像落在上面",
+          "markdown": "chapters/2027-01-02_general-knowledge_ch01.md",
+          "textSha256": "20c997936623cdca9d675982a985bf81c8163d3eae3efb909dcfa5c13ef0d2eb",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-general-knowledge-v1/2027-01-02_general-knowledge_ch01-133f8cbcd291.m4a",
+          "sha256": "133f8cbcd291651b7464d85dbd1710a6b6ea25e1d2d819da6dfab2f3d4d42c17",
+          "bytes": 3211491,
+          "durationSec": 262.199728
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch02",
+          "title": "同时刷就会有感觉吗，还要看刷在哪里",
+          "markdown": "chapters/2027-01-02_general-knowledge_ch02.md",
+          "textSha256": "13378f6c70ef3cebcd121fe730c522060f27cb04d2f6a9287a359838d66b8374",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-general-knowledge-v1/2027-01-02_general-knowledge_ch02-f704d56d4ee3.m4a",
+          "sha256": "f704d56d4ee31f6864b17b971661ad6c5c83c81e1ea96a20f0448fdf54ec0b32",
+          "bytes": 3076117,
+          "durationSec": 251.07737
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch03",
+          "title": "闭眼把位置指偏了，就等于认了那只手吗",
+          "markdown": "chapters/2027-01-02_general-knowledge_ch03.md",
+          "textSha256": "582226c2a0c5f5dd9358229786873d0aab166b9f7c4312ce37d3745b4023de8c",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-general-knowledge-v1/2027-01-02_general-knowledge_ch03-18750db486ab.m4a",
+          "sha256": "18750db486abee1d21860e8b7a4357c408474d0ab6c50ded7bda9099d19a2315",
+          "bytes": 3318296,
+          "durationSec": 270.976871
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch04",
+          "title": "明明是我让它动的，为什么它不像我的手",
+          "markdown": "chapters/2027-01-02_general-knowledge_ch04.md",
+          "textSha256": "a0a15cffefe3f275132b05fedba1d25b07d36f3a2f19f94e606eac6bd5149b1c",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-general-knowledge-v1/2027-01-02_general-knowledge_ch04-3329b4e0fc36.m4a",
+          "sha256": "3329b4e0fc3623483bf0a0b0ae429ffe56ae4b0b3b232d8ef3662d5eeb66a1c5",
+          "bytes": 3502510,
+          "durationSec": 286.093061
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch05",
+          "title": "人人都应当被说服吗，怎样解释不同的回答",
+          "markdown": "chapters/2027-01-02_general-knowledge_ch05.md",
+          "textSha256": "19f78d44e21506720361e0a87186190dfe5df69c717c9a409778dbaa572a8826",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-general-knowledge-v1/2027-01-02_general-knowledge_ch05-3f53b4655016.m4a",
+          "sha256": "3f53b4655016e1a35e70c8874fe9eef73547c527f5bdddee48d62bdace780775",
+          "bytes": 3449282,
+          "durationSec": 281.72771
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch06",
+          "title": "换一副虚拟手，原来的实验结论还能用多少",
+          "markdown": "chapters/2027-01-02_general-knowledge_ch06.md",
+          "textSha256": "d1daee767058b8fe85997de800f0e344a36ded9c8b072ff4287e8df11a163cb8",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-02-general-knowledge-v1/2027-01-02_general-knowledge_ch06-373fd505d2a4.m4a",
+          "sha256": "373fd505d2a4b05dccf130ed6fc5ce7e08f09fcd5941723bd018b34545642e84",
+          "bytes": 4050529,
+          "durationSec": 331.093333
+        }
+      ]
     }
   ]
 }

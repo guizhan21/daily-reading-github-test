@@ -4304,6 +4304,88 @@
           "sha256": "335322418d4d37862764df126c379981305c4bab649caf0ff7e8c9c90f6f3452"
         }
       ]
+    },
+    {
+      "bookId": "2027-01-02_ai-consultant",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2027-01-01T17:09:43.069Z",
+      "basis": "User authorized the two January 2 books for publication after acceptance. Codex-authored 2027-01-02 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and exact chapter-owned NotebookLM output.",
+      "coverSha256": "57b147e11a960c5e86ff648c3334728f16b88215b3304f2cc8eead7b23db0780",
+      "chapters": [
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch01",
+          "textSha256": "923081beb5c8d664451775b6c449b2f697ec1a8ccb0f491389663c0dc76ecd5c",
+          "audioSha256": "030bbdaa7a6cf6e1cb0fa67cdaf7647825c54f9e45a367ed28ea9f8537e15780"
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch02",
+          "textSha256": "8f0943c05ae42b4e5a38ef4a529d496f695459c6f6ace28a09db2f4a1a1fbd13",
+          "audioSha256": "cd1b0e5077f610cda083ca2704d73698dacf79119858e3b45e33550f6ec88589"
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch03",
+          "textSha256": "3666fc4eee603af72c01baade366eb0452b36e53dc4454852ec2fa86713b82f9",
+          "audioSha256": "da5731343b066bf76929a28b1c8425452d9252e984d04edeaa556324d77c9257"
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch04",
+          "textSha256": "a8a29e46cd0c5880cec97d7506dbeb997b06c576455e02009e3284de45fe7a72",
+          "audioSha256": "739554994a512deb197e0f11b3b5a58752279f94c5b7084bf4d3f851f406d545"
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch05",
+          "textSha256": "989c8e533d407f1b01801c3b9237d104653a033cc212d775d18ced5e5174a185",
+          "audioSha256": "8ab4e6dfcab32b3df034b0ee48e822ffe34aeb509826b2f352fe5f7cc850368c"
+        },
+        {
+          "chapterId": "2027-01-02_ai-consultant_ch06",
+          "textSha256": "b71f28dc90adea8d7535f52be35f9ad2e00a0214316e01b3f4d1a07d85c53a2f",
+          "audioSha256": "8f00887d606e3fddf597cca1a68c82b48ef237e0b8c5dc07af99e002273e86b8"
+        }
+      ],
+      "contentReview": "逐章正文已查證。每章核對唯一來源、專屬提示、成品身分、完整位元組、格式、時長及全檔解碼。生成後未逐句聽審。"
+    },
+    {
+      "bookId": "2027-01-02_general-knowledge",
+      "version": 1,
+      "decision": "approved",
+      "reviewedAt": "2027-01-01T17:14:45.227Z",
+      "basis": "User authorized the two January 2 books for publication after acceptance. Codex-authored 2027-01-02 original educational text with labeled fictional cases, ordinary source citations, and no private or third-party source files. Reviewed original built-in Image cover and exact chapter-owned NotebookLM output.",
+      "coverSha256": "17d2d4c20276a02abb8ba46bc4adcc13c4dddb6ad31a50f5d43da702096c206a",
+      "chapters": [
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch01",
+          "textSha256": "20c997936623cdca9d675982a985bf81c8163d3eae3efb909dcfa5c13ef0d2eb",
+          "audioSha256": "133f8cbcd291651b7464d85dbd1710a6b6ea25e1d2d819da6dfab2f3d4d42c17"
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch02",
+          "textSha256": "13378f6c70ef3cebcd121fe730c522060f27cb04d2f6a9287a359838d66b8374",
+          "audioSha256": "f704d56d4ee31f6864b17b971661ad6c5c83c81e1ea96a20f0448fdf54ec0b32"
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch03",
+          "textSha256": "582226c2a0c5f5dd9358229786873d0aab166b9f7c4312ce37d3745b4023de8c",
+          "audioSha256": "18750db486abee1d21860e8b7a4357c408474d0ab6c50ded7bda9099d19a2315"
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch04",
+          "textSha256": "a0a15cffefe3f275132b05fedba1d25b07d36f3a2f19f94e606eac6bd5149b1c",
+          "audioSha256": "3329b4e0fc3623483bf0a0b0ae429ffe56ae4b0b3b232d8ef3662d5eeb66a1c5"
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch05",
+          "textSha256": "19f78d44e21506720361e0a87186190dfe5df69c717c9a409778dbaa572a8826",
+          "audioSha256": "3f53b4655016e1a35e70c8874fe9eef73547c527f5bdddee48d62bdace780775"
+        },
+        {
+          "chapterId": "2027-01-02_general-knowledge_ch06",
+          "textSha256": "d1daee767058b8fe85997de800f0e344a36ded9c8b072ff4287e8df11a163cb8",
+          "audioSha256": "373fd505d2a4b05dccf130ed6fc5ce7e08f09fcd5941723bd018b34545642e84"
+        }
+      ],
+      "contentReview": "逐章正文已查證。每章核對唯一來源、專屬提示、成品身分、完整位元組、格式、時長及全檔解碼。生成後未逐句聽審。"
     }
   ],
   "skipped": []
