@@ -7278,6 +7278,154 @@
           "durationSec": 295.566803
         }
       ]
+    },
+    {
+      "bookId": "2027-01-01_ai-consultant",
+      "title": "AI 怎麼從一堆正常紀錄裡挑出少見的異常",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2027-01-01",
+      "description": "听完能用随机切分解释孤立森林的异常分数，认出它会漏掉哪类记录，并根据复核能力和漏报成本决定是否采用。",
+      "version": 1,
+      "cover": "covers/2027-01-01_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2027-01-01_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2027-01-01-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch01",
+          "title": "为什么一条记录可以比别人更早单独留下",
+          "markdown": "chapters/2027-01-01_ai-consultant_ch01.md",
+          "textSha256": "3280ef883e611e852d4553a06f0fc1549f82b30fa007567ad8e58019909e96fb",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-ai-consultant-v1/2027-01-01_ai-consultant_ch01-b44b07878c23.m4a",
+          "sha256": "b44b07878c232b94cc8d2cfa49dbe2e847e4015a25a788d3074df9c1fc170945",
+          "bytes": 2546453,
+          "durationSec": 207.609615
+        },
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch02",
+          "title": "换一棵树，它还是最可疑的吗",
+          "markdown": "chapters/2027-01-01_ai-consultant_ch02.md",
+          "textSha256": "504286c650371d35ff478fb1c8db62ce50bf7fc9e4e3de5a1c9cfecee18292b1",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-ai-consultant-v1/2027-01-01_ai-consultant_ch02-d9f5c19fb662.m4a",
+          "sha256": "d9f5c19fb662c72dff17e7cd503aba6bfed2fd6683ced750fd749cc4ef701117",
+          "bytes": 4031042,
+          "durationSec": 329.491156
+        },
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch03",
+          "title": "训练时少看一些记录，为什么有时更容易看出异常",
+          "markdown": "chapters/2027-01-01_ai-consultant_ch03.md",
+          "textSha256": "6ade192e4a357e3b12a20efe6f0f363c00c5d0af4eeb712728d6e89cc32f58c2",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-ai-consultant-v1/2027-01-01_ai-consultant_ch03-7886b1eebda3.m4a",
+          "sha256": "7886b1eebda3b8a9099aa681710297c7b33629ebbbe04af760ee6cc22fc5b45c",
+          "bytes": 2918163,
+          "durationSec": 238.120635
+        },
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch04",
+          "title": "机器换了量程，异常分数应该变吗",
+          "markdown": "chapters/2027-01-01_ai-consultant_ch04.md",
+          "textSha256": "41cedffc6d9a9ed6b6e2a45ebef1720db841712fe747cd44072a7b71b49ee134",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-ai-consultant-v1/2027-01-01_ai-consultant_ch04-397d7bd9a78e.m4a",
+          "sha256": "397d7bd9a78e5eb48c4049727e3586f94b81563fc035bcaa36cbc83f66acc9c4",
+          "bytes": 2805288,
+          "durationSec": 228.855873
+        },
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch05",
+          "title": "每个读数都常见，组合起来还能算异常吗",
+          "markdown": "chapters/2027-01-01_ai-consultant_ch05.md",
+          "textSha256": "c0779460f533443e5cbb327f75e1ed533abb5f254ed1ebacf3082e37603d03cb",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-ai-consultant-v1/2027-01-01_ai-consultant_ch05-a9a9b3648389.m4a",
+          "sha256": "a9a9b3648389098d2a7e7b146675b7d10979dedfc0bc74553911bded318a2053",
+          "bytes": 3326012,
+          "durationSec": 271.60381
+        },
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch06",
+          "title": "每天只能查三条，怎样决定这个排序值不值得用",
+          "markdown": "chapters/2027-01-01_ai-consultant_ch06.md",
+          "textSha256": "5b8e08e886a61e6d6c04a49fe5a2f1c613023e8ed629aecdc734e3c1d7fe8eb1",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-ai-consultant-v1/2027-01-01_ai-consultant_ch06-692e8b0dce30.m4a",
+          "sha256": "692e8b0dce3025ee8aac5a52eb8982ec76d6987efd2ff9b8bcda52743e37b780",
+          "bytes": 3359743,
+          "durationSec": 274.366984
+        }
+      ]
+    },
+    {
+      "bookId": "2027-01-01_general-knowledge",
+      "title": "轉動偏光眼鏡，為什麼水面反光會暗、螢幕也會黑",
+      "category": "跨領域知識探索",
+      "date": "2027-01-01",
+      "description": "听完能用一片或两片偏振片判断光的振动方向，解释水面、屏幕与透明塑料的明暗变化，并说出一次观察还不能确定什么。 第一章听读提示：转一整圈是方便找出明暗峰谷的操作。",
+      "version": 1,
+      "cover": "covers/2027-01-01_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2027-01-01_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2027-01-01-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch01",
+          "title": "一片灰色镜片，怎样验出光有没有偏振",
+          "markdown": "chapters/2027-01-01_general-knowledge_ch01.md",
+          "textSha256": "3a4fd55a0cfbcff4eff2983160ac71cd8dc90969c2d65498ec0dcf1ef33a6646",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-general-knowledge-v1/2027-01-01_general-knowledge_ch01-4a51eddc5b66.m4a",
+          "sha256": "4a51eddc5b66c16d8d24468eb82b1a01825f430762d9e6ec4e7159b04f412a29",
+          "bytes": 4914403,
+          "durationSec": 402.007075
+        },
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch02",
+          "title": "转过四十五度，透过的光到底剩一半还是四分之一",
+          "markdown": "chapters/2027-01-01_general-knowledge_ch02.md",
+          "textSha256": "cf29432a3a52d569255984cf0751ac6701eee7c7e2f39b88bc1f75aa04762b58",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-general-knowledge-v1/2027-01-01_general-knowledge_ch02-aac81780684c.m4a",
+          "sha256": "aac81780684ce2b3dc088f318ae761c6758e8283225cc2a211c9b24fd240a16f",
+          "bytes": 4325246,
+          "durationSec": 353.639909
+        },
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch03",
+          "title": "为什么水面的亮斑在某个方向特别容易消掉",
+          "markdown": "chapters/2027-01-01_general-knowledge_ch03.md",
+          "textSha256": "0a86410a2a063e5a399cefdc1e68cb746f6d05db821b9455d627b313c2725741",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-general-knowledge-v1/2027-01-01_general-knowledge_ch03-3d467708fbfe.m4a",
+          "sha256": "3d467708fbfede756346f169adfddc2ae623e69cbcdd9462152c5dd35a18dd39",
+          "bytes": 3575465,
+          "durationSec": 292.08381
+        },
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch04",
+          "title": "转动眼镜，为什么有的屏幕会黑、有的不会",
+          "markdown": "chapters/2027-01-01_general-knowledge_ch04.md",
+          "textSha256": "95cbfc8aeabd18e7eea5cc17dfe8def6b36e390f499e82fb51603ce85db4da73",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-general-knowledge-v1/2027-01-01_general-knowledge_ch04-40706efb29d4.m4a",
+          "sha256": "40706efb29d4c5b5f344fa4b3838e65681f7b867474c5891d99d65d2aeffb285",
+          "bytes": 3242330,
+          "durationSec": 264.730703
+        },
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch05",
+          "title": "两片交叉的偏振片之间加一片，怎么反而亮了",
+          "markdown": "chapters/2027-01-01_general-knowledge_ch05.md",
+          "textSha256": "3486def1059b4493f79786d0d229d1c07cc8ff0390cc8c04697911f8d6341781",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-general-knowledge-v1/2027-01-01_general-knowledge_ch05-fad07cd1097f.m4a",
+          "sha256": "fad07cd1097f156cb69c773bcfff39ff9061586ea0899dd3ead78494273fec45",
+          "bytes": 4850951,
+          "durationSec": 396.805805
+        },
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch06",
+          "title": "透明塑料夹进暗场，为什么有的地方冒出颜色",
+          "markdown": "chapters/2027-01-01_general-knowledge_ch06.md",
+          "textSha256": "78a860d2c221cbbbd29ad80b7dc02f411cf3b859490c814fdbc04bf78c47925b",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-01-general-knowledge-v1/2027-01-01_general-knowledge_ch06-335322418d4d.m4a",
+          "sha256": "335322418d4d37862764df126c379981305c4bab649caf0ff7e8c9c90f6f3452",
+          "bytes": 3054880,
+          "durationSec": 249.335873
+        }
+      ]
     }
   ]
 }

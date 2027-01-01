@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 400,
-  "ledgerSha256": "4115adbaf02dffbbd49bb28050e7845b4bb358c89bf24c7cd5d31b2cb08e8bbd",
+  "revision": 524,
+  "ledgerSha256": "71dc529f336f377eeab9655fc3ec541413482c35add1b36dc8f19d1f45558680",
   "coverage": {
-    "publishedBooks": 97,
-    "publishedChapters": 592,
+    "publishedBooks": 99,
+    "publishedChapters": 604,
     "metadataComplete": true,
-    "bodySemanticReviewedBooks": 79,
+    "bodySemanticReviewedBooks": 81,
     "remainingSemanticAnalysis": "unknown"
   },
   "rules": [
@@ -6454,7 +6454,7 @@
       "version": 1,
       "title": "AI 搜尋怎麼少比幾次，還找得到最近的資料",
       "subtitle": null,
-      "description": "听完能用完整搜索找出近似索引漏掉的邻居，分别诊断分区、图搜索和压缩距离的失误，再按业务的查询量与等待上限选择索引。",
+      "description": "听完能用完整搜索找出近似索引漏掉的邻居，分别诊断分区、图搜索和压缩距离的失误，再按业务的查询量与等待上限选择索引。 【听读提示】第四章的短码和原向量可以放在不同设备上。比较内存占用时，请区分常驻内存、磁盘空间和重排时的读盘开销。",
       "date": "2026-12-14",
       "series": "AI 講師與顧問專業養成",
       "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
@@ -6523,7 +6523,7 @@
       "version": 1,
       "title": "碳十四怎麼定年，為什麼一個讀數可能對上幾段年代",
       "subtitle": null,
-      "description": "听完能分清碳固定、样本埋藏和人类活动的时间，读懂校准后分成几段的年代，判断海贝、老木或短命种子能给同一处遗址提供什么证据。",
+      "description": "听完能分清碳固定、样本埋藏和人类活动的时间，读懂校准后分成几段的年代，判断海贝、老木或短命种子能给同一处遗址提供什么证据。 【听读提示】第二章提到的 cal BP 指以1950年为基点的校准日历年，kBP 的 k 表示千，两者请分别读。",
       "date": "2026-12-14",
       "series": "跨領域知識探索",
       "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
@@ -6583,6 +6583,144 @@
             "多测几个样本，什么信息真的能缩紧事件年代？"
           ],
           "textUrl": "https://guizhan21.github.io/chapters/2026-12-14_general-knowledge_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2027-01-01_ai-consultant",
+      "workId": "work-cf2300fbddfceb5c09607b7e",
+      "version": 1,
+      "title": "AI 怎麼從一堆正常紀錄裡挑出少見的異常",
+      "subtitle": null,
+      "description": "听完能用随机切分解释孤立森林的异常分数，认出它会漏掉哪类记录，并根据复核能力和漏报成本决定是否采用。",
+      "date": "2027-01-01",
+      "series": "AI 講師與顧問專業養成",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch01",
+          "title": "为什么一条记录可以比别人更早单独留下",
+          "textSha256": "3280ef883e611e852d4553a06f0fc1549f82b30fa007567ad8e58019909e96fb",
+          "coreQuestions": [
+            "随机选特征和切点时，哪些间隔使一条记录容易先独立？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_ai-consultant_ch01.md"
+        },
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch02",
+          "title": "换一棵树，它还是最可疑的吗",
+          "textSha256": "504286c650371d35ff478fb1c8db62ce50bf7fc9e4e3de5a1c9cfecee18292b1",
+          "coreQuestions": [
+            "怎样把不同树的路径和未完全分开的叶子合起来，并读懂归一化分数？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_ai-consultant_ch02.md"
+        },
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch03",
+          "title": "训练时少看一些记录，为什么有时更容易看出异常",
+          "textSha256": "6ade192e4a357e3b12a20efe6f0f363c00c5d0af4eeb712728d6e89cc32f58c2",
+          "coreQuestions": [
+            "子样本怎样改变小团体与背景的相对可见性，有什么取舍？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_ai-consultant_ch03.md"
+        },
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch04",
+          "title": "机器换了量程，异常分数应该变吗",
+          "textSha256": "41cedffc6d9a9ed6b6e2a45ebef1720db841712fe747cd44072a7b71b49ee134",
+          "coreQuestions": [
+            "单列线性换单位、加入噪声列与旋转坐标分别怎样影响切分？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_ai-consultant_ch04.md"
+        },
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch05",
+          "title": "每个读数都常见，组合起来还能算异常吗",
+          "textSha256": "c0779460f533443e5cbb327f75e1ed533abb5f254ed1ebacf3082e37603d03cb",
+          "coreQuestions": [
+            "怎样判断异常来自总体边缘还是两个传感器之间关系破裂，何时应改用条件残差？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_ai-consultant_ch05.md"
+        },
+        {
+          "chapterId": "2027-01-01_ai-consultant_ch06",
+          "title": "每天只能查三条，怎样决定这个排序值不值得用",
+          "textSha256": "5b8e08e886a61e6d6c04a49fe5a2f1c613023e8ed629aecdc734e3c1d7fe8eb1",
+          "coreQuestions": [
+            "在标签稀缺和核查名额固定时，应怎样用抽查估计误报和漏报，决定部署边界？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_ai-consultant_ch06.md"
+        }
+      ]
+    },
+    {
+      "bookId": "2027-01-01_general-knowledge",
+      "workId": "work-7493e2b38a18fea5428dd670",
+      "version": 1,
+      "title": "轉動偏光眼鏡，為什麼水面反光會暗、螢幕也會黑",
+      "subtitle": null,
+      "description": "听完能用一片或两片偏振片判断光的振动方向，解释水面、屏幕与透明塑料的明暗变化，并说出一次观察还不能确定什么。",
+      "date": "2027-01-01",
+      "series": "跨領域知識探索",
+      "scope": "兩系列完整目錄、未上架工作與同日另書；原文核對範圍為列明選段。比較的是機制與章問題，非以檢索分數或改名判定不同。",
+      "semanticReview": "chapter_questions_and_recorded_comparisons",
+      "relationship": null,
+      "chapters": [
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch01",
+          "title": "一片灰色镜片，怎样验出光有没有偏振",
+          "textSha256": "3a4fd55a0cfbcff4eff2983160ac71cd8dc90969c2d65498ec0dcf1ef33a6646",
+          "coreQuestions": [
+            "怎样用旋转检偏器区分透光量与光振动方向，单次观察有哪些歧义？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_general-knowledge_ch01.md"
+        },
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch02",
+          "title": "转过四十五度，透过的光到底剩一半还是四分之一",
+          "textSha256": "cf29432a3a52d569255984cf0751ac6701eee7c7e2f39b88bc1f75aa04762b58",
+          "coreQuestions": [
+            "怎样从电场投影算两片线偏振片间的透射强度，并说清以哪一束入射光作基准？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_general-knowledge_ch02.md"
+        },
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch03",
+          "title": "为什么水面的亮斑在某个方向特别容易消掉",
+          "textSha256": "0a86410a2a063e5a399cefdc1e68cb746f6d05db821b9455d627b313c2725741",
+          "coreQuestions": [
+            "斜照水面的反射为什么会偏振，哪些条件下转动镜片仍有反光？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_general-knowledge_ch03.md"
+        },
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch04",
+          "title": "转动眼镜，为什么有的屏幕会黑、有的不会",
+          "textSha256": "95cbfc8aeabd18e7eea5cc17dfe8def6b36e390f499e82fb51603ce85db4da73",
+          "coreQuestions": [
+            "怎样区分屏幕自己发出的偏振光与盖板反光，怎样验证暗下来的原因？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_general-knowledge_ch04.md"
+        },
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch05",
+          "title": "两片交叉的偏振片之间加一片，怎么反而亮了",
+          "textSha256": "3486def1059b4493f79786d0d229d1c07cc8ff0390cc8c04697911f8d6341781",
+          "coreQuestions": [
+            "三片偏振片为什么能透光，调换中间片和最后一片会发生什么？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_general-knowledge_ch05.md"
+        },
+        {
+          "chapterId": "2027-01-01_general-knowledge_ch06",
+          "title": "透明塑料夹进暗场，为什么有的地方冒出颜色",
+          "textSha256": "78a860d2c221cbbbd29ad80b7dc02f411cf3b859490c814fdbc04bf78c47925b",
+          "coreQuestions": [
+            "应力双折射怎样在交叉偏振片中形成亮暗和颜色，能由一张彩纹照片推出什么？"
+          ],
+          "textUrl": "https://guizhan21.github.io/chapters/2027-01-01_general-knowledge_ch06.md"
         }
       ]
     }
