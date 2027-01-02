@@ -7574,6 +7574,154 @@
           "durationSec": 331.093333
         }
       ]
+    },
+    {
+      "bookId": "2027-01-03_ai-consultant",
+      "title": "關鍵字和 AI 搜尋各排一份名單，怎麼合成有用的結果",
+      "category": "AI 講師與顧問專業養成",
+      "date": "2027-01-03",
+      "description": "听完能用两张短名单复算名次融合，分清漏在候选外和挤出显示区的答案，并检验合并是否真的帮到了查找者。",
+      "version": 1,
+      "cover": "covers/2027-01-03_ai-consultant.png",
+      "coverKind": "original-image",
+      "references": "references/2027-01-03_ai-consultant.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2027-01-03-ai-consultant-v1",
+      "chapters": [
+        {
+          "chapterId": "2027-01-03_ai-consultant_ch01",
+          "title": "同一句维修请求，两条路线为什么各漏一份手册",
+          "markdown": "chapters/2027-01-03_ai-consultant_ch01.md",
+          "textSha256": "37b0b4f8b54f49a30d6fbf0d63d67cf3b35930531c8d34d1cbe1f9609f9a0d56",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-ai-consultant-v1/2027-01-03_ai-consultant_ch01-a009f652b62e.m4a",
+          "sha256": "a009f652b62e6e1abf431d1547077c278ec8a61ce5933539155a125a1994e1b2",
+          "bytes": 3188573,
+          "durationSec": 260.318912
+        },
+        {
+          "chapterId": "2027-01-03_ai-consultant_ch02",
+          "title": "两份榜单用不同分数，为什么不能直接相加",
+          "markdown": "chapters/2027-01-03_ai-consultant_ch02.md",
+          "textSha256": "91310d6126542618a27fe6393f89d3ceeb4bd4d8a7b23207ef00caba0af9cb15",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-ai-consultant-v1/2027-01-03_ai-consultant_ch02-603618707ee4.m4a",
+          "sha256": "603618707ee4d590756193e9f9d16ed0be3a6d9bd2684fc80c211764a42b8c2b",
+          "bytes": 2990792,
+          "durationSec": 244.088163
+        },
+        {
+          "chapterId": "2027-01-03_ai-consultant_ch03",
+          "title": "两次第二名，什么时候能超过一次第一名",
+          "markdown": "chapters/2027-01-03_ai-consultant_ch03.md",
+          "textSha256": "c12d92215b724c922c922157f58a36557db1052323ecacd779efcb859ceb2d02",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-ai-consultant-v1/2027-01-03_ai-consultant_ch03-a31df9a1cda9.m4a",
+          "sha256": "a31df9a1cda92aecea38a370608cc86bd8e2db765ef793d25804c72557899bf0",
+          "bytes": 3352315,
+          "durationSec": 273.763265
+        },
+        {
+          "chapterId": "2027-01-03_ai-consultant_ch04",
+          "title": "每路只交前两份，扩大名单会改变谁的名次",
+          "markdown": "chapters/2027-01-03_ai-consultant_ch04.md",
+          "textSha256": "cc6cb7debdba46fe5556d918b5f5c510bfd8ea554b06919a12b48e3a741f0acf",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-ai-consultant-v1/2027-01-03_ai-consultant_ch04-751372ed2316.m4a",
+          "sha256": "751372ed23166cde29c8ee6ebcb8feffa6c0861bf31fbb76ddfba5ee6904efec",
+          "bytes": 2674682,
+          "durationSec": 218.128254
+        },
+        {
+          "chapterId": "2027-01-03_ai-consultant_ch05",
+          "title": "两条近乎一样的路线，为什么会把同一份资料推得过高",
+          "markdown": "chapters/2027-01-03_ai-consultant_ch05.md",
+          "textSha256": "29398173291e731a34fde38a04681e68ca645477392d3efc3271fc1ca097d862",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-ai-consultant-v1/2027-01-03_ai-consultant_ch05-75db9cb8fab9.m4a",
+          "sha256": "75db9cb8fab9be1a5a6341f579b7948fa7cbe01c006ab306a545b033290b7bdd",
+          "bytes": 2842294,
+          "durationSec": 231.897687
+        },
+        {
+          "chapterId": "2027-01-03_ai-consultant_ch06",
+          "title": "只显示两条结果，怎样判断合并值不值得",
+          "markdown": "chapters/2027-01-03_ai-consultant_ch06.md",
+          "textSha256": "93ff3feae4d3758cc6c707796f01c8d71cf88a62ebbbcdd63d404ca21755dddc",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-ai-consultant-v1/2027-01-03_ai-consultant_ch06-bdcc6bfc7083.m4a",
+          "sha256": "bdcc6bfc708329d30e538e70220a35ba2b8607872fa0f9ae2ab98c966658b3fa",
+          "bytes": 3624665,
+          "durationSec": 296.124082
+        }
+      ]
+    },
+    {
+      "bookId": "2027-01-03_general-knowledge",
+      "title": "地震波怎麼告訴我們，地球外核是液體",
+      "category": "跨領域知識探索",
+      "date": "2027-01-03",
+      "description": "听完能从不同距离台站的到时和缺波分辨哪些波穿过了地核，解释为什么液态外核与固态内核需要不同的证据。",
+      "version": 1,
+      "cover": "covers/2027-01-03_general-knowledge.png",
+      "coverKind": "original-image",
+      "references": "references/2027-01-03_general-knowledge.md",
+      "releaseUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/tag/audio-2027-01-03-general-knowledge-v1",
+      "chapters": [
+        {
+          "chapterId": "2027-01-03_general-knowledge_ch01",
+          "title": "地表留下一条振动记录，怎样读出地下的线索",
+          "markdown": "chapters/2027-01-03_general-knowledge_ch01.md",
+          "textSha256": "0efca2bcff3c1a4fce6f9ab201a2b1c2fa92f7888259695d78a5013fa081a421",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-general-knowledge-v1/2027-01-03_general-knowledge_ch01-a33f7f7ac778.m4a",
+          "sha256": "a33f7f7ac7784e9189975c2d418575357ae7feae8399dcf22565e22549b962d3",
+          "bytes": 4412085,
+          "durationSec": 360.768435
+        },
+        {
+          "chapterId": "2027-01-03_general-knowledge_ch02",
+          "title": "纵波和横波都能摇动岩石，为什么只有一种能穿过液体",
+          "markdown": "chapters/2027-01-03_general-knowledge_ch02.md",
+          "textSha256": "62e4a6174f4e15a869475ed5d3c0c15e733309a90f613be7f3ee6f422113d74e",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-general-knowledge-v1/2027-01-03_general-knowledge_ch02-c76df36bc299.m4a",
+          "sha256": "c76df36bc299cce307af2f6340091ac0542393b041d20b6fe77c2fc1d4b48543",
+          "bytes": 3575513,
+          "durationSec": 292.08381
+        },
+        {
+          "chapterId": "2027-01-03_general-knowledge_ch03",
+          "title": "离得更远反而又收到纵波，中间那段空白是怎么来的",
+          "markdown": "chapters/2027-01-03_general-knowledge_ch03.md",
+          "textSha256": "6aef1f866c4dfe80949728d6b5d16584e8b3b7bf0658d5df9e3f40319f03dbbd",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-general-knowledge-v1/2027-01-03_general-knowledge_ch03-990b1fcfeb51.m4a",
+          "sha256": "990b1fcfeb51916aafc723853a30eff366d422b18c35d6c1f302feb948cd3271",
+          "bytes": 3248153,
+          "durationSec": 265.218322
+        },
+        {
+          "chapterId": "2027-01-03_general-knowledge_ch04",
+          "title": "横波后来又出现，是不是说明外核也是固体",
+          "markdown": "chapters/2027-01-03_general-knowledge_ch04.md",
+          "textSha256": "08df84dddf4c545b47fe07e313fd6cbb9360519aea6143f393a1bdc22433d0a9",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-general-knowledge-v1/2027-01-03_general-knowledge_ch04-d9a745786538.m4a",
+          "sha256": "d9a745786538982d77c4de4a2930d38ec0a43833310683d85e42d851c14f5f38",
+          "bytes": 2669202,
+          "durationSec": 217.687075
+        },
+        {
+          "chapterId": "2027-01-03_general-knowledge_ch05",
+          "title": "阴影里的一点微弱震动，怎样让人想到还有内核",
+          "markdown": "chapters/2027-01-03_general-knowledge_ch05.md",
+          "textSha256": "d0c6b599dc9e0fc9968915d0a2601237f76e53e3a60bcf5fbcae1e9095ca83e2",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-general-knowledge-v1/2027-01-03_general-knowledge_ch05-ef412722e1ee.m4a",
+          "sha256": "ef412722e1ee6ab44d8bceacd4de947dbf74bab29d00b5785f1be01b600d3e10",
+          "bytes": 3458581,
+          "durationSec": 282.493968
+        },
+        {
+          "chapterId": "2027-01-03_general-knowledge_ch06",
+          "title": "哪些记录支持内核是固体，哪些问题还答不了",
+          "markdown": "chapters/2027-01-03_general-knowledge_ch06.md",
+          "textSha256": "6e9e07a7b7e3d4cea41ba8f566582f394cce1ec1e920f64050fff86aa4213071",
+          "audioUrl": "https://github.com/guizhan21/daily-reading-github-test/releases/download/audio-2027-01-03-general-knowledge-v1/2027-01-03_general-knowledge_ch06-a59487756541.m4a",
+          "sha256": "a59487756541ca482beae2a48e64aa52f5c7fd8a743d396c90d3f84f0d2dc60c",
+          "bytes": 3504401,
+          "durationSec": 286.255601
+        }
+      ]
     }
   ]
 }
